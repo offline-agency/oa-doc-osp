@@ -18,7 +18,7 @@
   "dependencies": {
     "@vuepress/plugin-google-analytics": "^1.8.0",
     "markdown-it-footnote": "^3.0.2",
-    "vue-i18n": "^8.22.4",
+    "vue-i18n": "^11.4.22",
     "vuepress-plugin-clean-urls": "^1.1.2",
     "vuepress-plugin-container": "^2.1.5"
   },
