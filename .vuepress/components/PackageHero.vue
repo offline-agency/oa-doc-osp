@@ -46,7 +46,7 @@ watch(() => page.value.path, load)
       <span v-if="facts.status" class="status-tag" :class="facts.status.toLowerCase().replace(/\s+/g, '-')">{{ facts.status }}</span>
       <span v-if="facts.technology" class="tech-tag">{{ facts.technology }}</span>
     </div>
-    <h1>{{ facts.heading }}</h1>
+    <h1 :id="facts.anchor">{{ facts.heading }}</h1>
     <p v-if="lead" class="package-lead">{{ lead }}</p>
     <div class="package-badges">
       <a v-for="badge in badges" :key="badge.label" class="badge" :class="{ brand: badge.brand, live: badge.live }" :href="badge.href" :title="badge.title">

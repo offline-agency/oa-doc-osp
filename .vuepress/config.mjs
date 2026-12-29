@@ -9,7 +9,7 @@ import { searchPlugin } from '@vuepress/plugin-search'
 import { markdownContainerPlugin } from '@vuepress/plugin-markdown-container'
 import footnote from 'markdown-it-footnote'
 import { pagePolicy } from '../scripts/site-publication.mjs'
-import { headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
+import { headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor, currentOverviews } from '../scripts/site-metadata.mjs'
 
 const require = createRequire(import.meta.url)
 const { versionContext } = require('../scripts/documentation-versions.cjs')
@@ -18,6 +18,7 @@ const root = resolve(directory, '..')
 const sources = JSON.parse(readFileSync(resolve(root, 'maintenance/package-sources.json'), 'utf8'))
 const versions = JSON.parse(readFileSync(resolve(root, 'maintenance/documentation-versions.json'), 'utf8'))
 const history = JSON.parse(readFileSync(resolve(root, 'maintenance/content-history.json'), 'utf8')).pages
+const currentOverviewFiles = new Set(currentOverviews(versions.releases, sources.packages).map(page => page.source))
 // Full-page loader for the first load only (route changes use the theme's progress bar).
 // The class is set by script, so pages without JavaScript never show it; a timeout guarantees it clears.
 // The client re-creates head tags after hydration, which runs the script again once the page has loaded:
@@ -69,7 +70,7 @@ const publication = {
     const source = release && sources.packages.find(item => item.name === release.name)
     page.data.headTitle = title
     page.data.breadcrumbs = crumbs
-    page.data.projectFacts = facts
+    page.data.projectFacts = facts && { ...facts, anchor: page.markdownEnv.overviewAnchor }
     // Sidebar pages, edit target and revision date for the documentation layout.
     const key = Object.keys(sidebars).filter(prefix => route.startsWith(prefix)).sort((a, b) => b.length - a.length)[0]
     page.data.docNav = key ? sidebars[key] : null
@@ -123,9 +124,13 @@ export default defineUserConfig({
     // Package overviews render their H1 in the page hero; drop the Markdown one so each page keeps exactly one H1.
     md.core.ruler.push('overview-heading', state => {
       const frontmatter = state.env.frontmatter || {}
-      if (!frontmatter.documentationSnapshot || !/^\/[^/]+\/[^/]+\/$/.test(frontmatter.permalink || '')) return
+      const versioned = frontmatter.documentationSnapshot && /^\/[^/]+\/[^/]+\/$/.test(frontmatter.permalink || '')
+      if (!versioned && !currentOverviewFiles.has(state.env.filePathRelative)) return
       const index = state.tokens.findIndex(token => token.type === 'heading_open' && token.tag === 'h1')
-      if (index >= 0) state.tokens.splice(index, 3)
+      if (index < 0) return
+      // The hero H1 keeps the removed heading's id, so existing #anchors still resolve.
+      state.env.overviewAnchor = state.tokens[index].attrGet('id')
+      state.tokens.splice(index, 3)
     })
   },
 })

@@ -1,3 +1,6 @@
+import '@fontsource-variable/roboto/wght.css'
+import '@fontsource-variable/roboto/wght-italic.css'
+import '@fontsource-variable/roboto-mono/wght.css'
 import { onMounted } from 'vue'
 import { defineClientConfig, onContentUpdated, resolvers } from 'vuepress/client'
 import Layout from './layouts/Layout.vue'

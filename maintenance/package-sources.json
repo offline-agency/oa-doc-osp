@@ -221,7 +221,7 @@
         "title": "laravel-cart",
         "details": "Shopping carts with VAT, coupons, atomic database mutations and opt-in guest transfer. Checkout tax limits documented.",
         "requirements": "Laravel 12 / 13",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php",
         "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts"
@@ -783,7 +783,7 @@
       "catalog": {
         "title": "laravel-webex",
         "details": "Webex Meetings and Messaging APIs with per-request bearer tokens, typed results and guarded pagination.",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -1100,7 +1100,7 @@
         "title": "laravel-fatture-in-cloud-v2",
         "details": "Fatture in Cloud API v2 wrapper. Company configuration, typed results and implemented endpoint coverage.",
         "requirements": "API v2",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -1316,7 +1316,7 @@
       "catalog": {
         "title": "laravel-aruba-sms",
         "details": "Aruba SMS notification channel, message builder, sandbox mode and credit monitoring.",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -1455,7 +1455,7 @@
         "title": "laravel-mongo-auto-sync",
         "details": "Synchronize configured embedded copies between MongoDB documents through explicit CRUD methods.",
         "requirements": "See requirements",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -2222,7 +2222,7 @@
       "catalog": {
         "title": "laravel-bank-of-italy",
         "details": "Bank of Italy exchange-rate data through the released CSV API wrapper, with explicit query and error handling.",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -2328,7 +2328,7 @@
         "title": "ODPS Validator",
         "details": "Standalone JSON/YAML validation app with bundled schemas, browser-side results and documented schema limitations.",
         "requirements": "Source release",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "javascript"
       },
@@ -2462,7 +2462,7 @@
         "title": "Braintree Vue 3",
         "details": "Vue 3 Braintree composables and hosted fields. No verified published package.",
         "requirements": "Evaluation only",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "next",
         "ecosystem": "javascript"
       },
@@ -2575,7 +2575,7 @@
         "title": "Vue 3 Burger Menu",
         "details": "Off-canvas Vue 3 menus with explicit source setup and a warning about the incomplete npm artifact.",
         "requirements": "GitHub release",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "javascript"
       },
@@ -2685,7 +2685,7 @@
       "catalog": {
         "title": "SPID Laravel Trentino",
         "details": "Laravel login through AAC Trentino OpenID Connect, with PKCE, token middleware and transaction logs.",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -2814,7 +2814,7 @@
         "title": "Filament SPID",
         "details": "SPID SAML 2.0 login for Filament panels, with an installer, a doctor command and a metadata validator adapter.",
         "requirements": "Filament 3–5 · Laravel 12 / 13",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -2990,7 +2990,7 @@
         "title": "Laravel Email Chef",
         "details": "EmailChef API client for Laravel: lists, contacts, campaigns, autoresponders, transactional mail and SMS through typed resource classes.",
         "requirements": "Laravel 12 / 13",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -3142,7 +3142,7 @@
         "title": "Image Puzzle",
         "details": "Split images into puzzle pieces with edge styles and export PNG or JPEG pieces with a JSON manifest.",
         "requirements": "PHP 8.4+ · ext-gd",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php"
       },
@@ -3336,7 +3336,7 @@
         "title": "pgr_dmmsy",
         "details": "PostgreSQL shortest-path extension with explicit targets, build requirements and implementation limits.",
         "requirements": "Research use",
-        "category": "Current project",
+        "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "postgresql"
       },

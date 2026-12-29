@@ -15,6 +15,9 @@ export const socialImage = { url: `${origin}/og-default.png`, width: 1200, heigh
 const versionSuffix = / — (?:stable )?(?:v[\d.]+ · )?v?\d[\w.-]*$/;
 export const baseTitle = title => String(title || '').replace(/^Archived [^ ]+ — /, '').replace(versionSuffix, '').trim();
 export const releaseFor = (route, releases) => releases.find(release => release.pages.some(page => page.route === route));
+// Unversioned overviews (/laravel-webex/) show the selected release; versioned lines redirect instead.
+export const currentOverviews = (releases, sources) => releases.filter(release => !release.documentationKey && sources.some(source => source.name === release.name && source.selectedTag === release.version))
+  .map(release => ({ release, ...release.pages.find(page => page.route === release.route) }));
 const lineLabel = (release, context) => context?.archive ? `${release.version} archive` : context?.key && context.key !== release.version ? context.key : release.version;
 function packageName(release, context) {
   const name = baseTitle(release.pages[0].title), line = lineLabel(release, context);
@@ -43,8 +46,10 @@ export function breadcrumbs({ route, title }, context, releases) {
 }
 
 export function projectFacts(route, context, releases, sources, history = {}) {
-  const release = context?.snapshot && releaseFor(route, releases);
-  if (!release || release.route !== route) return null;
+  const release = context?.snapshot
+    ? releases.find(item => item.route === route)
+    : currentOverviews(releases, sources).find(item => item.currentRoute === route)?.release;
+  if (!release) return null;
   const source = sources.find(item => item.name === release.name);
   if (!source?.trust) return null;
   // Older lines can lack files the current release has; per-version overrides keep links truthful.

@@ -97,7 +97,7 @@ The low-level `docs:version -- --package NAME --refresh` remains available for s
 
 ## Mixed project types and source references
 
-The catalog includes Laravel packages, Vue libraries, a Next.js application and a PostgreSQL extension. The homepage has exactly two sections: `Current project` and `Legacy`. Braintree remains visibly Next/unreleased within the former; filtering does not relabel it as a published release. Dependency age alone does not classify a project as legacy.
+The catalog includes Laravel packages, Vue libraries, a Next.js application and a PostgreSQL extension. The homepage has exactly two sections: `Current projects` and `Legacy`. Braintree remains visibly Next/unreleased within the former; filtering does not relabel it as a published release. Dependency age alone does not classify a project as legacy.
 
 Composer releases use independently checked Packagist source/dist references. ODPS and Burger guides use their GitHub source release: their `package.json` versions differ, and a GitHub release does not establish a usable npm artifact. Braintree has no verified release/tag/npm distribution, so its selector contains only the explicitly labeled next source snapshot. Source checks compare appropriate Composer metadata or immutable npm/C manifest hashes and all recorded source files. Version snapshots preserve that project-specific provenance.
 

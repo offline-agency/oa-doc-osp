@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join, relative, sep, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { currentOverviews } from './site-metadata.mjs';
 const origin = 'https://docs.offlineagency.com';
 const decode = value => value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
 const attr = (tag, name) => tag.match(new RegExp(`\\b${name}=["']([^"']*)["']`))?.[1];
@@ -79,11 +80,11 @@ export async function checkAuthority(root, policies, sitemap) {
   return errors;
 }
 
-export async function packageOverviews(root, releases) {
+export async function packageOverviews(root, releases, sources = []) {
   const missing = [];
-  for (const release of releases) {
-    const html = await readFile(join(root, release.route, 'index.html'), 'utf8');
-    if (!html.includes('class="project-facts"')) missing.push(release.route);
+  for (const route of [...releases.map(release => release.route), ...currentOverviews(releases, sources).map(page => page.currentRoute)]) {
+    const html = await readFile(join(root, route, 'index.html'), 'utf8');
+    if (!html.includes('class="package-hero"') || !html.includes('class="project-facts"') || (html.match(/<h1\b/g) || []).length !== 1) missing.push(route);
   }
   return missing;
 }
@@ -93,7 +94,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const policies = JSON.parse(await readFile(join(root, 'seo.json'), 'utf8'));
   const sitemap = await readFile(join(root, 'sitemap.xml'), 'utf8');
   const releases = JSON.parse(await readFile('maintenance/documentation-versions.json', 'utf8')).releases;
-  const errors = [...await checkMetadata(root, policies), ...await checkAuthority(root, policies, sitemap), ...(await packageOverviews(root, releases)).map(route => `${route}: missing project facts`)];
+  const sources = JSON.parse(await readFile('maintenance/package-sources.json', 'utf8')).packages;
+  const errors = [...await checkMetadata(root, policies), ...await checkAuthority(root, policies, sitemap), ...(await packageOverviews(root, releases, sources)).map(route => `${route}: missing package hero, project facts or single h1`)];
   if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
   else console.log(`Metadata: ${Object.values(policies).filter(policy => policy.robots.startsWith('index,')).length} indexable pages have unique titles, descriptions, lang, canonical, social tags and JSON-LD; philosophy page and project facts verified.`);
 }

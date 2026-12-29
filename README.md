@@ -38,7 +38,7 @@ openSource:
         Open code makes documentation checkable. That is why every guide here
         states its exact release, source and known limits.
 projectTypes:
-  - title: Current project
+  - title: Current projects
   - title: Legacy
 projects:
   - title: laravel-cart
@@ -46,7 +46,7 @@ projects:
     details: >-
       Shopping carts with VAT, coupons, atomic database mutations and opt-in
       guest transfer. Checkout tax limits documented.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v4.2.0
@@ -58,7 +58,7 @@ projects:
     details: >-
       Webex Meetings and Messaging APIs with per-request bearer tokens, typed
       results and guarded pagination.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v2.0.0
@@ -69,7 +69,7 @@ projects:
     details: >-
       Fatture in Cloud API v2 wrapper. Company configuration, typed results and
       implemented endpoint coverage.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v3.0.1
@@ -81,7 +81,7 @@ projects:
     details: >-
       Aruba SMS notification channel, message builder, sandbox mode and credit
       monitoring.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v1.1.0
@@ -92,7 +92,7 @@ projects:
     details: >-
       Synchronize configured embedded copies between MongoDB documents through
       explicit CRUD methods.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v3.1.1
@@ -128,7 +128,7 @@ projects:
     details: >-
       Bank of Italy exchange-rate data through the released CSV API wrapper,
       with explicit query and error handling.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v1.0.1
@@ -139,7 +139,7 @@ projects:
     details: >-
       Standalone JSON/YAML validation app with bundled schemas, browser-side
       results and documented schema limitations.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: javascript
     release: v1.0.1
@@ -150,7 +150,7 @@ projects:
     details: >-
       Vue 3 Braintree composables and hosted fields. No verified published
       package.
-    type: Current project
+    type: Current projects
     maintenanceStatus: next
     ecosystem: javascript
     release: Pinned commit
@@ -161,7 +161,7 @@ projects:
     details: >-
       Off-canvas Vue 3 menus with explicit source setup and a warning about the
       incomplete npm artifact.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: javascript
     release: v1.1.2
@@ -172,7 +172,7 @@ projects:
     details: >-
       Laravel login through AAC Trentino OpenID Connect, with PKCE, token
       middleware and transaction logs.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v2.3.0
@@ -183,7 +183,7 @@ projects:
     details: >-
       SPID SAML 2.0 login for Filament panels, with an installer, a doctor
       command and a metadata validator adapter.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v1.0.0
@@ -195,7 +195,7 @@ projects:
     details: >-
       EmailChef API client for Laravel: lists, contacts, campaigns,
       autoresponders, transactional mail and SMS through typed resource classes.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v2.0.0
@@ -207,7 +207,7 @@ projects:
     details: >-
       Split images into puzzle pieces with edge styles and export PNG or JPEG
       pieces with a JSON manifest.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
     release: v1.0.0
@@ -219,7 +219,7 @@ projects:
     details: >-
       PostgreSQL shortest-path extension with explicit targets, build
       requirements and implementation limits.
-    type: Current project
+    type: Current projects
     maintenanceStatus: maintained
     ecosystem: postgresql
     release: v0.1.0

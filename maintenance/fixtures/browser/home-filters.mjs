@@ -18,7 +18,7 @@ for(const [state,ecosystem,count] of cases){
  assert.equal(await chip(page,'Status',state).getAttribute('aria-pressed'),'true');
  await page.waitForFunction(expected=>document.querySelectorAll('.project').length===expected,count,{timeout:5000}).catch(async error=>{console.error(JSON.stringify({state,ecosystem,expected:count,actual:await page.locator('.project').count(),text:await page.locator('.project-filters').innerText(),errors}));throw error});
  assert.equal(await page.locator('.project').count(),count);
- assert.ok((await page.locator('.project-type > h2').allTextContents()).every(title=>/^(Current project \d+|Legacy)$/.test(title.trim())));
+ assert.ok((await page.locator('.project-type > h2').allTextContents()).every(title=>/^(Current projects \d+|Legacy)$/.test(title.trim())));
  assert.equal((await page.getByRole('status').innerText()).trim(),`${count} of 16 projects`);
  assert.equal(await page.locator('.empty-projects').count(),count?0:1);
  assert.ok((await page.locator('.project-type').evaluateAll(nodes=>nodes.map(node=>node.querySelectorAll('.project').length))).every(count=>count>0));
