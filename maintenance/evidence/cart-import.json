@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "verifiedOn": "2026-11-23",
+  "verifiedOn": "2026-12-29",
   "repository": "https://github.com/offline-agency/laravel-cart",
-  "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+  "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
   "documentation": {
     "key": "v4",
-    "packageVersion": "4.2.0",
+    "packageVersion": "4.3.0",
     "strategy": "compatibility"
   },
   "inputs": [
@@ -15,15 +15,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "fa3009c2d59b55ccfd86796da451208c23eca6c16bb16d07bece40db63a23555"
+      "sha256": "bebf6acf3511d15a047bd69846551f1865f573e53bfa1b65790be9a6952f5af8"
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "13930868927440d0c6336165ec7f684c5fbc0289657755af1c3f0c111976bdd0"
+      "sha256": "2e6328d85cfa479fbfc6048b466762c97f8770d512762fc33fad7a411bb30822"
     },
     {
       "path": "LARASTAN.md",
-      "sha256": "e2e44e96447abaed0fb3cade0fbc5fb6e0771fadc44be98b16f8659d3ace7878"
+      "sha256": "7e24675a4a7ea72b639cf03649666854471d09b4bf904b1bc7de5d0217dde396"
     },
     {
       "path": "LICENSE",
@@ -31,15 +31,23 @@
     },
     {
       "path": "README.md",
-      "sha256": "6b3c265d0cc658902024a0fa6ffe516d71df21e0c8cc1a17cd64774fd2006a9b"
+      "sha256": "2634669b270750612cdedf8f9635916760f2d5363b9f9fec247217610b5227b2"
     },
     {
       "path": "UPGRADE.md",
-      "sha256": "fbf9f97ac096e1b15546fe6a849ead0eda5333657929fd285b6afac5492b75e6"
+      "sha256": "0261eb6c316c57f8ac3c3fa7e7b0bc2df37b845f1e756cfc01a0df9766656fd2"
+    },
+    {
+      "path": "benchmarks/cart-read.php",
+      "sha256": "e401a6f40ec601afbc327809c2df1f47d0faa501477bb1a4d5888f301cc1a9bf"
+    },
+    {
+      "path": "benchmarks/results/2026-10-16-php85-array-session.json",
+      "sha256": "7887b45b9b67eaf8a222bdd888daf5f38c968032b5abcdef3fb3edae97b2b6e3"
     },
     {
       "path": "composer.json",
-      "sha256": "ce9963bb334825a265e6ac0d774b46fdd60cdc0cde3d4b84b27c3bd5f35bb7ab"
+      "sha256": "2478ba587fd1d47e901bdf87e208a96cabf00c79873bc94f259a47b4f5f2e14a"
     },
     {
       "path": "config/cart.php",
@@ -66,12 +74,20 @@
       "sha256": "e8f3e28b935afffb434d41d825b12cec4a71ba17cbf697a58b61c755ac997671"
     },
     {
+      "path": "docs/proposals/exact-money.md",
+      "sha256": "57b8ab88850e8bced9299ca2db2331a5404021bac6220337b5ad194cff34c019"
+    },
+    {
+      "path": "docs/proposals/redis-cart-storage.md",
+      "sha256": "420a54ead3bd44fc04ac289ab3d41ea94a7d3ff73beaa5a88070a0bc89684771"
+    },
+    {
       "path": "docs/v4/agents.md",
       "sha256": "3d3eb01ff95bc9d1c5e0e5fb686598d3a4e5f943d6b599ca54e12ff9ecede859"
     },
     {
       "path": "docs/v4/alternatives.md",
-      "sha256": "ebb0de69cf6f617b384ebc6e0d4979e76e2f24ba54d525093bc40a1c68a006a3"
+      "sha256": "bf5c8747a8d3c0ce8747e78dc33df149ad2edab8a4033926d3934167a893c359"
     },
     {
       "path": "docs/v4/authentication.md",
@@ -79,7 +95,7 @@
     },
     {
       "path": "docs/v4/capabilities.md",
-      "sha256": "efb82e50068353fa78edbd3d54140ab018b5dda9ed4e74b4b0c610474ed56518"
+      "sha256": "7a044e11aa13dae31fb966cfed39930bb510cc5f9c41d517fc8c6ffaa8a76950"
     },
     {
       "path": "docs/v4/configuration.md",
@@ -87,51 +103,63 @@
     },
     {
       "path": "docs/v4/coupons.md",
-      "sha256": "6892806f161fd6b9b1addbe472ae5eba7ea2980b1c185a999c0d89f4ea599040"
+      "sha256": "a545c63724c04249cac63d0a70d16e6ff226711fc5a0f31d3344253f991fb2c5"
     },
     {
       "path": "docs/v4/index.md",
-      "sha256": "7abb21366770470029c756666df19723c5d005d5d6e390cc310f3a1b2b72826b"
+      "sha256": "c4a6372e31ed14af22ec8d6cd3b8f36d198687219c2ef9c0712fd096802e9bcd"
     },
     {
       "path": "docs/v4/installation.md",
-      "sha256": "ccc59c99b022caf1f2ca9b30111a6086a6d9b31e166fb9ef630dc9206ffbce2d"
+      "sha256": "83f5c465da173492acd5f59ed4c0bf9b62d8dc93e80c0060d73973965cb8c1d7"
     },
     {
       "path": "docs/v4/money-and-tax.md",
-      "sha256": "9df41263539f006fe1e30a513ce097cf4e9db193e873d3e6d5211aa912ff406c"
+      "sha256": "7b1fb26553454dfe74ec9c88a52ad167596ca32da64f3745430356e9779ef7ce"
+    },
+    {
+      "path": "docs/v4/performance.md",
+      "sha256": "8de4844ccbefa3db8f1123c1e0b4c0a359fcac2f3a6b845436576980b5e94654"
     },
     {
       "path": "docs/v4/post-discount-tax.md",
-      "sha256": "8f26f7a8f96d47d567a83e89cf431b510c1ece6a096e5a0d0aeb2f3bb54c3888"
+      "sha256": "863d6931700b19fd2257db5ad9fb90f5a65a7347542d886539776b95dc19306a"
+    },
+    {
+      "path": "docs/v4/product-identity.md",
+      "sha256": "4da77cd16eb11372b389c1eff6e58dec1e65e0442ed0026785fa7afe033c6761"
     },
     {
       "path": "docs/v4/recipes/api-mobile.md",
-      "sha256": "4bbb9ba37ca1bba28f6c3329ecc0da3b18c823d6267134589b78e0f8fd15aa9a"
+      "sha256": "a5a84e0caab3bc951ec2fb1e47c72ac6ea99346985690b14d94ffd14ddfb20fd"
+    },
+    {
+      "path": "docs/v4/recipes/coupons-checkout.md",
+      "sha256": "872181f4ab103f7291800580e84339967e89d362c98f054e715c678ce4cd7112"
     },
     {
       "path": "docs/v4/recipes/index.md",
-      "sha256": "54e98a3ec16929677cc276348413979edbcf603011fde0bf5de16fd87f070464"
+      "sha256": "541466353cd8f8a77ff1173642f83861afd672b45652d5fba57eb2227eb555e0"
     },
     {
       "path": "docs/v4/recipes/inertia-vue.md",
-      "sha256": "0db68684ab3003e9262cee82bb00721d17bb10e79b28f6c7747e3a4b657ecc9c"
+      "sha256": "a05a88a8b77d3f07bd1dada633cf7086f4eb43344af1670b943aa52e538bcbd8"
     },
     {
       "path": "docs/v4/recipes/livewire.md",
-      "sha256": "ab73f307508bbc61701df70a9dc67f8a925602155e0abfb691ab6e1681fcd31b"
+      "sha256": "66b2fe03d8883e8d3234d436ea36d6cb01e9fcdb2e2ead8a847b04aad485edb5"
     },
     {
       "path": "docs/v4/recipes/redis-sessions.md",
-      "sha256": "3c6e0ba5f514e65fbc8d7b54f25a8df82e2ee250d75c6bf7c27c63bfb0fa33a6"
+      "sha256": "d25410b8b658ff4d393f1fadfa32dd287aaba810406c33a2c7cb4f50f262f10f"
     },
     {
       "path": "docs/v4/recipes/variants-wishlist.md",
-      "sha256": "466ba1672b8c3e1da3898746324d1761a7519fe1e880ab818b895140fb389d38"
+      "sha256": "8c6118fbb8ac417740cff0d029d1d52c824cff7ae7a11bd84bbc3c0de4959abf"
     },
     {
       "path": "docs/v4/reference.md",
-      "sha256": "5ea2f54e7103209a5102f1f5f8981cf29e409763e9bb73c70f5ac1aacfe0abdc"
+      "sha256": "ac6cbb7992f6c3c17f327cb21dfd652159eb5cd2d5a8c630dfbb020a5fcc34d1"
     },
     {
       "path": "docs/v4/storage.md",
@@ -139,11 +167,11 @@
     },
     {
       "path": "docs/v4/testing.md",
-      "sha256": "e26f613d7f1c35bc355e8909d0211d1c613c26d3e12dafe1876352490d6211c0"
+      "sha256": "46a4fadaf09b4139e021543dac6aa5ea6e79de035ff64208822c80119726cec7"
     },
     {
       "path": "docs/v4/troubleshooting.md",
-      "sha256": "1115bc910a22211e9a329b6931efe6122b3d1f798f202626236279f7314172f9"
+      "sha256": "c9c76dfc2189cad4c106e49ac22a818fc27dca3eaefff1bfc703230c3408171a"
     },
     {
       "path": "docs/v4/upgrading.md",
@@ -156,6 +184,10 @@
     {
       "path": "examples/CartActions.php",
       "sha256": "ca828afb41c014e0e6bcd554e75623cb2216c5f52edd91607b137a74435ac8c6"
+    },
+    {
+      "path": "examples/CheckoutValidation.php",
+      "sha256": "85cd4b92211734de9c326d2d4866a2c7c4be57a93c0a1c5abddc1ae24be03d46"
     },
     {
       "path": "examples/RedisSessionExample.php",
@@ -171,11 +203,11 @@
     },
     {
       "path": "resources/boost/guidelines/core.blade.php",
-      "sha256": "e22463c63f0dfa0eab0605c344389f7a93e17fbc030f9dc6a25eadba08b886a4"
+      "sha256": "f892668831b5a2d0321585c1eb7b2060c8fee10b827f07515e0b5734d1c1d20a"
     },
     {
       "path": "resources/boost/skills/laravel-cart-development/SKILL.md",
-      "sha256": "54eac70a533b7ff87e04ee7582776833823844305a60544def12a0f003bdd130"
+      "sha256": "d836b3de08bab24470d31d7e9d5b4ef2677111ed270af79abb80aca46e74965f"
     },
     {
       "path": "scripts/boost-smoke.php",
@@ -183,19 +215,23 @@
     },
     {
       "path": "scripts/consumer-smoke.mjs",
-      "sha256": "9b7ed3d2935b312716f26baf0b18d9f06e4de897fcba329ef0d71fd93588e852"
+      "sha256": "7f7579c33fdb53cda5b783294c9966acaf81b9ab632db67f2aa253cb405ab462"
     },
     {
       "path": "scripts/docs.mjs",
-      "sha256": "ce28ef46dcb724efabc0fcb7776c2e5484ae3785a6281f7332560f3619f85207"
+      "sha256": "a54252bb057f09c09d820b3815e02d4a62976bd97dca5d4573c3b3d2952b88da"
     },
     {
       "path": "scripts/release-dry-run.mjs",
       "sha256": "488b2883a915cad8b03f69985c3ea56622de9494df02a125f2bfe6f29ddd0bce"
     },
     {
+      "path": "scripts/test/benchmark.test.mjs",
+      "sha256": "cc6942d8d761a1b2c340a58468db5821a0640b509826b7dd2ed16664c7a46a0f"
+    },
+    {
       "path": "scripts/test/docs.test.mjs",
-      "sha256": "408be8182ca3149f5d5c10131a43b7618147883729d8aa845d92a439e4b42114"
+      "sha256": "940da370ec3830af4c08a96f8691eb5e13f2a7066b93f4e2eb8f21748a015356"
     },
     {
       "path": "src/CanBeBought.php",
@@ -203,7 +239,7 @@
     },
     {
       "path": "src/Cart.php",
-      "sha256": "c157def5da6e306cdafe3efb8958cbf8ca78adf360b96b631047a7f79b944e1a"
+      "sha256": "80ad69a897900567285f6ab22247cdeb87be7592aa5dd05e936e220732586b19"
     },
     {
       "path": "src/CartCoupon.php",
@@ -211,7 +247,7 @@
     },
     {
       "path": "src/CartItem.php",
-      "sha256": "9aacc910c543b7026d83c6744208a02d6250458816d2248d0b3f4f898766ed21"
+      "sha256": "6489f50b605777134c2c0d08b2d163b4dc6167e7ac36fd27a390b0cb82bf888a"
     },
     {
       "path": "src/CartItemOptions.php",
@@ -239,7 +275,7 @@
     },
     {
       "path": "src/Console/CartMigrateDriverCommand.php",
-      "sha256": "8ad4eac6fd8e932cfb2c3b0517ff59e6e48918b062d7dd0c91845646466ca5f7"
+      "sha256": "da4188fa545e53d1f3f5fc2910031c3c5f8ca4f21080ef614f2ba22c5ad47cfe"
     },
     {
       "path": "src/Console/CartPruneCommand.php",
@@ -586,6 +622,10 @@
       "sha256": "252326b35bb1adae326852b9307088a7cab15eb9b9ea08138ad2e5b709929896"
     },
     {
+      "path": "tests/Feature/CheckoutValidationRecipeTest.php",
+      "sha256": "7a6d341933710dc252da32d9c735ba88176dab6778b23ddaa922cc1e811fe72e"
+    },
+    {
       "path": "tests/Feature/DocumentationExamplesTest.php",
       "sha256": "ab51a2c5fd52e73b40a8db17e2abf73a9d0697f3f615c0119462ab0f3e6d66a5"
     },
@@ -600,6 +640,10 @@
     {
       "path": "tests/Feature/PayableTaxBreakdownTest.php",
       "sha256": "70f52532e502fe0bc6ac3bc01775d9e0adeb8734bed9196358fd9f6da793fad8"
+    },
+    {
+      "path": "tests/Feature/StatelessApiOwnershipTest.php",
+      "sha256": "91ea3406b42e43505c8dd453b859cf3861f89ac6ef2157b5a40ae53290d6ca00"
     },
     {
       "path": "tests/FeatureTestCase.php",
@@ -624,6 +668,10 @@
     {
       "path": "tests/Fixtures/Codec/WakeupGadget.php",
       "sha256": "a808857f8bfa32ee058efba2b28c51a74373572b699bcf94dcea2a0b279df4ff"
+    },
+    {
+      "path": "tests/Fixtures/IdentityLookupModel.php",
+      "sha256": "f9c625b359e8455388704b1632c634b83b26a4b203e809b40d10b2d136671f1f"
     },
     {
       "path": "tests/Fixtures/LegacyStorage.php",
@@ -694,6 +742,10 @@
       "sha256": "447f6d66d051db015f9baf88947a720214be782ca3b28c5480ca466b88dc5efc"
     },
     {
+      "path": "tests/Regression/ProductIdentityTest.php",
+      "sha256": "077edde465e97374f6ad9a2cd32cde410afcfd535328f9e836f357e855222296"
+    },
+    {
       "path": "tests/Regression/PruneInstanceFilterTest.php",
       "sha256": "7424418955cc2fdff24b2a50db38b493317994f15eb0d6b8acd661f41a654e85"
     },
@@ -733,139 +785,149 @@
   "adapters": [
     {
       "path": "maintenance/cart-adapters/api-and-mobile.md",
-      "sha256": "3c8759161181842f51d45600c24630b440a4220db6a00507afc70c5c12ee7b0f"
+      "sha256": "2ec074473ee208f106f543005d72057066c9316fb481ed61073e68e5014de13f"
     },
     {
       "path": "maintenance/cart-adapters/choosing.md",
-      "sha256": "707d9a82be2ca03f4411c88a44c482d35078faedd6bd6131782fb139a1c657e5"
+      "sha256": "5d06a630bd7b2de2ee2b7ddf47bd274f07f532a8d5d9d26a6edcb42e74452da6"
     },
     {
       "path": "maintenance/cart-adapters/integrations.md",
-      "sha256": "7f5925093eb8c0d47ad9b04b929126ef9d51b4217992a156080fa003c90e2851"
+      "sha256": "3481955bcc9e983163401e3a20fdde3d5b3c5b12725295e5f15b47795d674dbd"
     },
     {
       "path": "maintenance/cart-adapters/redis-sessions.md",
-      "sha256": "d3c0f8ded9deeb911612a01c1971d7529f5d0df8459d6b0b76043b22ed228671"
+      "sha256": "3a759351dc5d66f48e76569d97474469d168ddae2247cc515c7b546832a21791"
     },
     {
       "path": "maintenance/cart-adapters/variants-and-wishlist.md",
-      "sha256": "f03a8684c439023038a9ca769ea7bb60a04e0dbe1949d017079b503c81284534"
+      "sha256": "adc0264fead583a5d5d6e820163dfb7d1b946a554e4efb55f5b85371c083216f"
     }
   ],
   "outputs": [
     {
       "path": "laravel-cart/agents.md",
       "sourcePath": "docs/v4/agents.md",
-      "sha256": "9c8a2342ae84a3c982530463093b3db27eb9952a49de3c67589960df2932c88b"
+      "sha256": "edb55772221fa227285d7666451c070058b63e0f066aedb7a0b96c37a054b7eb"
     },
     {
       "path": "laravel-cart/alternatives.md",
       "sourcePath": "docs/v4/alternatives.md",
-      "sha256": "3aa70e3e1d13e9f45abb41eab477517897d52cfb6794ea172e55cf93cfe3a397"
+      "sha256": "a715a128b1ece31f0129b632699a6d1e7f63ac2c850fad4d41775d59ef0b4da8"
     },
     {
       "path": "laravel-cart/authentication.md",
       "sourcePath": "docs/v4/authentication.md",
-      "sha256": "0b363cafc3648e4e0405ea95461ffab2a7ce440b90a40bf1cf0d0cf48261048c"
+      "sha256": "f8cb144fb808ea716002231e42017d2ec77054df575f2b948ddb9f0307344b21"
     },
     {
       "path": "laravel-cart/capabilities.md",
       "sourcePath": "docs/v4/capabilities.md",
-      "sha256": "68b9d06ddcbc727ec4901764a17bf562b42410baa7845505aafe45ab63b3b7bb"
+      "sha256": "bc3b9168604353ece77cfddf9b3de332cc0d0e26c3579a90d1538d7c1401ba74"
     },
     {
       "path": "laravel-cart/configuration.md",
       "sourcePath": "docs/v4/configuration.md",
-      "sha256": "44cc1ccaa9bf2fb71174456f170c442d4d67707782f8282adfd0c1d54cf2adab"
+      "sha256": "ce012fa51641c5c4b0c0b1d5b34bba93d4bde7a28cbcc99e2d918ea59e66b80a"
     },
     {
       "path": "laravel-cart/coupons.md",
       "sourcePath": "docs/v4/coupons.md",
-      "sha256": "aedf7f1b758eb8ed8506d5f3000cafdc3e11d86978a8f07ccc7850c89847f3c8"
+      "sha256": "fa4a34f6996527ad9bbec5cb2e67dc930a73492f9f7bff7540cb4095000fae05"
     },
     {
       "path": "laravel-cart.md",
       "sourcePath": "docs/v4/index.md",
-      "sha256": "28a80d390b6665bbd83c69f968ad587a4df0197d39734252841cdc801fe2abf5"
+      "sha256": "a7726dbce3d9d7aacb3465f8e9d946c5fdf52a60f4fb8211d5de270f73ae649e"
     },
     {
       "path": "laravel-cart/installation.md",
       "sourcePath": "docs/v4/installation.md",
-      "sha256": "bec8f75dbf3ea0616c214e5d8b6ca199b2ba7173d2b79773e607ac85c1795dd2"
+      "sha256": "1884fc274fee9a3fe80d00b0fbba6f41d82be1deb05d7c755ea9086c53518151"
     },
     {
       "path": "laravel-cart/money-and-tax.md",
       "sourcePath": "docs/v4/money-and-tax.md",
-      "sha256": "b5824dac8d65dd4dcd4f62339cacf273fa51a5b488ca0005c5e556958611fa0d"
+      "sha256": "b4d7a7022423c44a30ef9e6174e79b1a7e8959cc50d1beba3a391db279df8439"
+    },
+    {
+      "path": "laravel-cart/performance.md",
+      "sourcePath": "docs/v4/performance.md",
+      "sha256": "42740cc1d0a860e306f468b98818b36ffed090620e538aa472abf618c7fbcee0"
     },
     {
       "path": "laravel-cart/post-discount-tax.md",
       "sourcePath": "docs/v4/post-discount-tax.md",
-      "sha256": "8cb18a4292cc8fb3e89adab69dd927e31f03384d3a0fea3d228fc7108ee0b0e6"
+      "sha256": "988cc1602b241dcba654e33d365c9e86d89410c4c3d62c39d1be0260195a803f"
+    },
+    {
+      "path": "laravel-cart/product-identity.md",
+      "sourcePath": "docs/v4/product-identity.md",
+      "sha256": "a6288dd8eadcada8b6b8183d551ef90c8c1ea0316136591773685364df580413"
     },
     {
       "path": "laravel-cart/reference.md",
       "sourcePath": "docs/v4/reference.md",
-      "sha256": "0e919fa938d307d7f21d216b0c3f117b0541d1b13e12c71aee8150af9df9e132"
+      "sha256": "cce29acfed3b1c542d215ff6c3ad8e47abda1ead01157e483c53d894f68e24fb"
     },
     {
       "path": "laravel-cart/storage.md",
       "sourcePath": "docs/v4/storage.md",
-      "sha256": "3f859efb2e9f0441817fca633ffc31d2973dd110d76f837b331408b90e16eb23"
+      "sha256": "4a7b2fb957679827fc07a5b1db41c6dcb0ad2e9607a2600effb29e07393882e8"
     },
     {
       "path": "laravel-cart/testing.md",
       "sourcePath": "docs/v4/testing.md",
-      "sha256": "0f30107a783002e82d80f0f3f12f4cbf8a690987f67575c0158d2f5bf363c392"
+      "sha256": "cc292c25253225ee5e6e3526478decd89a65aa87aa83c44d8fc13d046886a909"
     },
     {
       "path": "laravel-cart/troubleshooting.md",
       "sourcePath": "docs/v4/troubleshooting.md",
-      "sha256": "bca00a8fa8042c30124020208193654e62a62bd57881a61043f0b67543940449"
+      "sha256": "2f7b5c506d22a8c1692bf7b0ace12001ff7ebbe47ab95fe0bb4b682373d79ca6"
     },
     {
       "path": "laravel-cart/upgrading.md",
       "sourcePath": "docs/v4/upgrading.md",
-      "sha256": "8a7121eb019648ab9aa97596ec0c1b74373bf32c913407b54b899928afcc8842"
+      "sha256": "bb56c909229ff923ce456bdc75dd96fd5b76850bebafb90d97ae6f3739338595"
     },
     {
       "path": "laravel-cart/usage.md",
       "sourcePath": "docs/v4/usage.md",
-      "sha256": "0e907df55cb8bed5c23042ee0cb85959e50b2aa5354c8a2b0742af5cdda1c1b3"
+      "sha256": "4edb326b2977df5be24f0d1f1e68db7c8d5f336ba70e2a7802f3d4f2f69756b5"
     },
     {
       "path": "laravel-cart/api-and-mobile.md",
       "adapterPath": "maintenance/cart-adapters/api-and-mobile.md",
-      "sha256": "3c8759161181842f51d45600c24630b440a4220db6a00507afc70c5c12ee7b0f"
+      "sha256": "2ec074473ee208f106f543005d72057066c9316fb481ed61073e68e5014de13f"
     },
     {
       "path": "laravel-cart/choosing.md",
       "adapterPath": "maintenance/cart-adapters/choosing.md",
-      "sha256": "707d9a82be2ca03f4411c88a44c482d35078faedd6bd6131782fb139a1c657e5"
+      "sha256": "5d06a630bd7b2de2ee2b7ddf47bd274f07f532a8d5d9d26a6edcb42e74452da6"
     },
     {
       "path": "laravel-cart/integrations.md",
       "adapterPath": "maintenance/cart-adapters/integrations.md",
-      "sha256": "7f5925093eb8c0d47ad9b04b929126ef9d51b4217992a156080fa003c90e2851"
+      "sha256": "3481955bcc9e983163401e3a20fdde3d5b3c5b12725295e5f15b47795d674dbd"
     },
     {
       "path": "laravel-cart/redis-sessions.md",
       "adapterPath": "maintenance/cart-adapters/redis-sessions.md",
-      "sha256": "d3c0f8ded9deeb911612a01c1971d7529f5d0df8459d6b0b76043b22ed228671"
+      "sha256": "3a759351dc5d66f48e76569d97474469d168ddae2247cc515c7b546832a21791"
     },
     {
       "path": "laravel-cart/variants-and-wishlist.md",
       "adapterPath": "maintenance/cart-adapters/variants-and-wishlist.md",
-      "sha256": "f03a8684c439023038a9ca769ea7bb60a04e0dbe1949d017079b503c81284534"
+      "sha256": "adc0264fead583a5d5d6e820163dfb7d1b946a554e4efb55f5b85371c083216f"
     }
   ],
   "assets": [],
   "upstreamRuntimeMounted": false,
   "transformations": [
-    "Preserve all 16 top-level docs/v4 Markdown guides and executable snippets; link recipes to immutable GitHub blobs.",
+    "Preserve all 18 top-level docs/v4 Markdown guides and executable snippets; link recipes to immutable GitHub blobs.",
     "Add English site metadata, exact release provenance and compatibility boundary.",
     "Resolve guide links and fragments to site routes; source-only links to immutable GitHub blobs.",
-    "Correct stale unreleased/follow-up labels written before the 4.2.0 tag (index, capability map, post-discount tax, money, reference, troubleshooting, guide banners); retain dated alternatives and monetary limitations.",
+    "Correct labels written before the 4.3.0 tag (guide banners, index, capability map, dated alternatives row); retain dated alternatives and monetary limitations.",
     "Copy reviewed maintenance/cart-adapters Markdown with pinned metadata.",
     "Correct source reference sync identity from product-only to ID plus options using released runtime/tests.",
     "Extract the marked executable quick-start snippet into the landing and link all site recipes.",

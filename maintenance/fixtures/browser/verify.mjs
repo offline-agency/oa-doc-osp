@@ -52,8 +52,8 @@ for(const route of ['/', '/laravel-webex/coverage/', '/laravel-fatture-in-cloud-
 await mobile.goto(root+'/laravel-mongo-auto-sync/',{waitUntil:'networkidle'});
 await mobile.getByRole('button',{name:'Toggle navigation'}).click();await mobile.waitForFunction(()=>Math.abs(document.querySelector('.doc-sidebar').getBoundingClientRect().left)<1);
 const mobileVersion=mobile.getByRole('combobox',{name:'Documentation version'});await mobileVersion.focus();await mobileVersion.press('ArrowDown');await mobileVersion.press('Enter');
-await mobile.waitForURL('**/laravel-mongo-auto-sync/3.1.1/');
-assert.ok(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));results.mobile.versionSelector='Native keyboard selection to Mongo 3.1.1, no horizontal page overflow';
+await mobile.waitForURL('**/laravel-mongo-auto-sync/v4.6.0/');
+assert.ok(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));results.mobile.versionSelector='Native keyboard selection to Mongo v4.6.0, no horizontal page overflow';
 const nojs=await browser.newContext({javaScriptEnabled:false});await nojs.route('**/*',localOnly);const staticPage=await nojs.newPage();await staticPage.goto(root+'/laravel-aruba-sms/');assert.match(await staticPage.locator('body').innerText(),/aruba-sms-config/);results.serverRenderedContentWithoutJS=true;
 const generated=new URL('../../../.vuepress/dist/',import.meta.url);
 const html=(await readdir(generated,{recursive:true})).filter(file=>file.endsWith('.html') && file!=='404.html');

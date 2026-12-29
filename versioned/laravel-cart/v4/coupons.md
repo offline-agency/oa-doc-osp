@@ -1,10 +1,10 @@
 ---
-title: Coupons — v4 · 4.2.0
+title: Coupons — v4 · 4.3.0
 description: >-
   Once-per-row item discounts and ordered cart coupons: eligibility, caps and
   redemption limits.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/coupons/
 documentationSnapshot: true
 documentationKey: v4
@@ -34,6 +34,9 @@ in the [reference](/laravel-cart/v4/reference/). Legacy negative global discount
 getCoupons() represents their amount as a fixed CartCoupon with isGlobal=true, while
 coupons() retains the legacy row metadata. See [tax limitations](/laravel-cart/v4/money-and-tax/).
 
+For an executed server-catalog/customer-policy integration, use the
+[coupon and checkout revalidation recipe](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/coupons-checkout.md).
+
 ---
 
-Imported from [docs/v4/coupons.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/coupons.md) at `e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2` (release `4.2.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE) retained in the frozen import.
+Imported from [docs/v4/coupons.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/coupons.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.

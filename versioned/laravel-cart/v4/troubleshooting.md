@@ -1,10 +1,10 @@
 ---
-title: Troubleshooting — v4 · 4.2.0
+title: Troubleshooting — v4 · 4.3.0
 description: >-
   Diagnose invalid prices, cart limits, contention, failed transfer, missing
   rows and VAT discrepancies.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/troubleshooting/
 documentationSnapshot: true
 documentationKey: v4
@@ -29,7 +29,7 @@ documentationChannel: stable
 - VAT breakdown differs from payable total: cart coupons have no final VAT allocation.
   See [money and tax](/laravel-cart/v4/money-and-tax/).
 
-`TaxAllocationException` (since 4.2.0) means payableTaxBreakdown() cannot provide its
+`TaxAllocationException` means payableTaxBreakdown() cannot provide its
 documented reconciliation for the supplied amounts, precision or adjustment rows.
 Inspect the [supported allocation domain](/laravel-cart/v4/post-discount-tax/), revalidate catalog
 amounts and handle legacy adjustments explicitly. Do not label the legacy
@@ -37,4 +37,4 @@ vatBreakdown() as an equivalent final payable-tax fallback.
 
 ---
 
-Imported from [docs/v4/troubleshooting.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/troubleshooting.md) at `e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2` (release `4.2.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE) retained in the frozen import.
+Imported from [docs/v4/troubleshooting.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/troubleshooting.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.

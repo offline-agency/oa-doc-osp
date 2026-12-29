@@ -30,16 +30,16 @@ for(const redirect of redirects){
  const first=Object.entries(redirect.anchors)[0];
  if(first){await page.goto(base+redirect.route+'#'+encodeURIComponent(first[0]),{waitUntil:'networkidle'});const expectedAnchor=new URL(first[1],base);assert.equal(new URL(page.url()).pathname,expectedAnchor.pathname);assert.equal(new URL(page.url()).hash,expectedAnchor.hash);}
 }
-await page.goto(base+'/spid-laravel-trentino/v2/?missing-topic=Old%20topic',{waitUntil:'networkidle'});
+await page.goto(base+'/spid-laravel-trentino/v3/?missing-topic=Old%20topic',{waitUntil:'networkidle'});
 assert.match(await page.getByRole('status').innerText(),/Old topic.*unavailable/);
-const link=page.locator('[vp-content] a[href^="/spid-laravel-trentino/v2/"]').first();
+const link=page.locator('[vp-content] a[href^="/spid-laravel-trentino/v3/"]').first();
 if(await link.count()){await link.click();await page.waitForLoadState('networkidle');assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://docs.offlineagency.com'+new URL(page.url()).pathname);}
 await page.goto(base+'/braintree-vue3/next/',{waitUntil:'networkidle'});
 await page.locator('[vp-content] a[href="/braintree-vue3/next/installation/"]').first().click();await page.waitForURL('**/braintree-vue3/next/installation/');
 assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://docs.offlineagency.com/braintree-vue3/next/installation/');assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex, follow');
 await page.goto(base+'/');
 const search=page.locator('.search-box input');await search.fill('Braintree');await page.locator('.suggestion').first().waitFor();assert.ok((await page.locator('.suggestion a').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href')))).every(route=>route.startsWith('/braintree-vue3/next/')));
-await search.fill('Trentino');await page.locator('.suggestion').first().waitFor();assert.match(await page.locator('.suggestion a').first().innerText(),/v2/);
+await search.fill('Trentino');await page.locator('.suggestion').first().waitFor();assert.match(await page.locator('.suggestion a').first().innerText(),/v3/);
 const selected=await page.locator('.suggestion a').first().getAttribute('href');await page.locator('.suggestion').first().dispatchEvent('mousedown');await page.waitForURL(url=>url.pathname+url.hash===selected);
 assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://docs.offlineagency.com'+new URL(page.url()).pathname);assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'index, follow');results.spaSeo=true;
 const sitemap=await (await fetch(base+'/sitemap.xml')).text();assert.ok(!sitemap.includes('/braintree-vue3/'));for(const release of releases.filter(item=>item.version!=='next'))assert.ok(sitemap.includes('https://docs.offlineagency.com'+release.route));

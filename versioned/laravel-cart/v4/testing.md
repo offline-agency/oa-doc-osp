@@ -1,10 +1,10 @@
 ---
-title: Testing and documentation checks — v4 · 4.2.0
+title: Testing and documentation checks — v4 · 4.3.0
 description: >-
   CartFake, executable examples, regression tests and contributing checks for
   Laravel Cart.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/testing/
 documentationSnapshot: true
 documentationKey: v4
@@ -22,6 +22,8 @@ composer test
 composer test:coverage
 composer docs:check
 composer examples:check
+composer bench:smoke
+node --test scripts/test/*.test.mjs
 node --test .github/scripts/release/test/*.test.mjs
 ```
 
@@ -40,14 +42,17 @@ Stop the same compose project with `down` afterwards. Never reuse an application
 
 Use [testing helpers](/laravel-cart/v4/reference/) for facade fakes, typed event assertions and
 CartAssertions. Fakes do not prove transaction/concurrency behavior; use real drivers
-for those contracts. The workflow tests PHP 8.4/8.5 and Laravel 12/13; lowest jobs
+for those contracts. The workflow tests PHP 8.4/8.5/8.6 and Laravel 12/13 (Laravel 12 is not tested on
+PHP 8.6: its Pest 4 / Testbench 10 tooling does not support it yet); lowest jobs
 are PHP 8.4 only, with actual versions printed in each job.
 
 The examples command now executes the canonical quick start, payable-tax fixture and
-shared adoption service. Six Node negative checks catch stale quick-start, recipe
-and tax snippets, invalid links/anchors and wrong publish tags. Optional real Redis
-session/lock verification is documented in [the Redis session recipe](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/recipes/redis-sessions.md).
+shared adoption service, checkout policy and stateless authenticated routes. Seven
+Node negative checks catch stale quick-start, recipe, checkout and tax snippets,
+invalid links/anchors and wrong publish tags. Two harness tests check meaningful
+output and invalid arguments without timing thresholds. Optional real Redis
+session/lock verification is documented in [the Redis session recipe](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/redis-sessions.md).
 
 ---
 
-Imported from [docs/v4/testing.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/testing.md) at `e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2` (release `4.2.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE) retained in the frozen import.
+Imported from [docs/v4/testing.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/testing.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
