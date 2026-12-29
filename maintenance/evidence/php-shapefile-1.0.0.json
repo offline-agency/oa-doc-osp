@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-30",
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02"
+  },
+  "environment": {
+    "php": "8.5.4",
+    "gdal": "3.13.3"
+  },
+  "upstreamSuite": "204 passed (902 assertions)",
+  "upstreamExamples": "read-records and write-and-verify: ok",
+  "findings": [
+    "CHANGELOG.md labels v1.0.0 as Unreleased although it is published."
+  ],
+  "guideFixture": "maintenance/fixtures/php-shapefile: 20 checks passed against the Packagist release"
+}

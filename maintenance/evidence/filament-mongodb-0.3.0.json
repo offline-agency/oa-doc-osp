@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-30",
+  "release": {
+    "tag": "v0.3.0",
+    "commit": "1344e9d7af2f1b27a991af958a0252d7726c682c"
+  },
+  "environment": {
+    "php": "8.5 (Docker)",
+    "ext-mongodb": "2.6.0",
+    "laravel": "13.50.0",
+    "filament": "5.12.7",
+    "livewire": "4.4.14",
+    "mongodb/laravel-mongodb": "5.13.1",
+    "mongodb": "8.0 standalone"
+  },
+  "upstreamSuite": {
+    "autoSync 4083c96f5c64193189405c8d8110790a7364f3de": "339 passed, 2 failed, 1 skipped",
+    "autoSync v4.0.0": "300 passed, 41 failed, 1 skipped",
+    "autoSync v4.1.0": "291 passed, 50 failed, 1 skipped",
+    "autoSync v4.2.0": "300 passed, 41 failed, 1 skipped",
+    "autoSync v4.3.0": "300 passed, 41 failed, 1 skipped",
+    "autoSync v4.4.0": "300 passed, 41 failed, 1 skipped",
+    "autoSync v4.5.0": "300 passed, 41 failed, 1 skipped",
+    "autoSync v4.6.0": "300 passed, 41 failed, 1 skipped"
+  },
+  "findings": [
+    "Two failures are common to all runs: ResolvedVersionsTest (version listing of the local install) and the SearchAndKeysTest case expecting an exception from Filament's own SQL search.",
+    "PendingDeletion::finish() calls destroyWithSync() on a record already deleted (exists = false). From 4.0.0 Auto Sync cascades to referenced children only for an existing parent, so children with onParentDelete = delete stay and IncompleteDeletionException is raised. A local patch that deletes the children explicitly, together with removing the exists check in ReferencedWritePlanner::owned(), reduced the 4.6.0 failures from 41 to 4.",
+    "The other two (ParityTest, unchanged save) expect a write that 4.6.0 skips.",
+    "The upstream README command (dev-develop#4083c96) fails: the develop branch no longer exists. dev-master#4083c96 resolves to the same commit.",
+    "The weekly \"Auto Sync compatibility\" workflow has failed since 2026-12-14 for the same missing branch."
+  ],
+  "guideFixture": "maintenance/fixtures/filament-mongodb: 3 tests, 22 assertions, passed with 4083c96 and with v4.6.0"
+}

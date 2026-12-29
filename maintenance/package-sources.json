@@ -3353,6 +3353,471 @@
         "ciResult": null,
         "supportPolicy": null
       }
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "docsPage": "filament-mongodb.md",
+      "route": "/filament-mongodb/",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "defaultBranch": "main",
+      "selectedTag": "v0.3.0",
+      "commit": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+      "status": "current-release",
+      "projectType": "composer-library",
+      "verifiedOn": "2026-12-30",
+      "sourcePaths": [
+        ".github/workflows/ci.yml",
+        "README.md",
+        "composer.json",
+        "docs/README.md",
+        "docs/deletions.md",
+        "docs/development.md",
+        "docs/releases.md",
+        "docs/standard-path.md",
+        "docs/synchronised-resources.md",
+        "src/Actions/SyncedDeleteAction.php",
+        "src/Actions/SyncedDeleteBulkAction.php",
+        "src/AutoSync/Guards.php",
+        "src/AutoSync/MongoAutoSyncDriver.php",
+        "src/AutoSync/PendingDeletion.php",
+        "src/AutoSync/RelationshipPayload.php",
+        "src/Commands/ResumeDeletionsCommand.php",
+        "src/Contracts/SyncsWithMongoAutoSync.php",
+        "src/Exceptions/AutoSyncConfigurationException.php",
+        "src/Exceptions/DeletionInProgressException.php",
+        "src/Exceptions/IncompleteDeletionException.php",
+        "src/FilamentMongoDBPlugin.php",
+        "src/FilamentMongoDBServiceProvider.php",
+        "src/Resources/Pages/Concerns/CreatesWithMongoAutoSync.php",
+        "src/Resources/Pages/Concerns/EditsWithMongoAutoSync.php",
+        "src/Tables/MongoSearch.php"
+      ],
+      "unavailableChecks": [
+        "Auto Sync 4.0.0-4.6.0 fail 41 or more upstream tests; see maintenance/evidence/filament-mongodb-0.3.0.json",
+        "No license file in the repository; composer.json declares MIT"
+      ],
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.12.1",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.3.0",
+        "sourceReference": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+        "distReference": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "documentation": {
+        "strategy": "compatibility",
+        "category": "Laravel / Filament / MongoDB",
+        "supportStatus": "Pre-1.0; support policy not documented.",
+        "landing": "static-redirect",
+        "discoveryEvidence": "maintenance/evidence/filament-mongodb-0.3.0.json",
+        "provenanceDate": "2026-12-30"
+      },
+      "catalog": {
+        "title": "Filament MongoDB",
+        "details": "Filament 5 panels on MongoDB: working table search and optional writes that keep embedded copies in sync.",
+        "requirements": "Filament 5 · Laravel 12 / 13",
+        "category": "Current projects",
+        "maintenanceStatus": "maintained",
+        "ecosystem": "php"
+      },
+      "trust": {
+        "verifiedOn": "2026-12-30",
+        "publisher": "OFFLINE Agency",
+        "issues": "https://github.com/offline-agency/filament-mongodb/issues",
+        "license": null,
+        "changelog": null,
+        "contributing": null,
+        "security": null,
+        "privateVulnerabilityReporting": false,
+        "workflows": ".github/workflows",
+        "ciResult": {
+          "status": "passed",
+          "checkedOn": "2026-12-30",
+          "url": "https://github.com/offline-agency/filament-mongodb/actions/runs/48188083856",
+          "summary": "CI passed on the release commit (PHP 8.4–8.6, Laravel 12/13, MongoDB 8.0)"
+        },
+        "supportPolicy": null,
+        "releases": {
+          "v0.1.0": {
+            "license": null,
+            "changelog": null,
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.2.0": {
+            "license": null,
+            "changelog": null,
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.2.1": {
+            "license": null,
+            "changelog": null,
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.2.2": {
+            "license": null,
+            "changelog": null,
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          }
+        }
+      }
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "docsPage": "laravel-mapserver.md",
+      "route": "/laravel-mapserver/",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "defaultBranch": "main",
+      "selectedTag": "v0.0.8",
+      "commit": "1c2fe3e6588379d9f170340130607420ee494bff",
+      "status": "current-release",
+      "projectType": "composer-library",
+      "verifiedOn": "2026-12-30",
+      "sourcePaths": [
+        ".github/workflows/ci.yml",
+        "CHANGELOG.md",
+        "Dockerfile",
+        "LICENSE",
+        "README.md",
+        "UPGRADING.md",
+        "composer.json",
+        "config/mapserver.php",
+        "docs/api-reference.md",
+        "docs/configuration.md",
+        "docs/docker.md",
+        "docs/filament-plugin.md",
+        "docs/index.md",
+        "docs/installation.md",
+        "docs/layer-management.md",
+        "docs/map-rendering.md",
+        "docs/mapscript-setup.md",
+        "docs/ogc-services.md",
+        "docs/openapi.yaml",
+        "docs/quick-start.md",
+        "docs/rest-api.md",
+        "docs/testing.md",
+        "docs/upgrade-guide.md",
+        "routes/api.php",
+        "routes/mapserver.php",
+        "routes/openapi.php",
+        "src/Console/InstallCommand.php",
+        "src/Console/ListLayersCommand.php",
+        "src/Console/ValidateMapFileCommand.php",
+        "src/Contracts/LayerManagerInterface.php",
+        "src/Contracts/MapFileLoaderInterface.php",
+        "src/Contracts/MapIntrospectorInterface.php",
+        "src/Contracts/MapRendererInterface.php",
+        "src/Contracts/OgcHandlerInterface.php",
+        "src/Data/BoundingBox.php",
+        "src/Data/ClassInfo.php",
+        "src/Data/FeatureCollection.php",
+        "src/Data/LayerInfo.php",
+        "src/Data/MapImage.php",
+        "src/Data/MapInfo.php",
+        "src/Data/OgcCapabilities.php",
+        "src/Data/OutputFormat.php",
+        "src/Data/Projection.php",
+        "src/Enums/ConnectionType.php",
+        "src/Enums/ImageMode.php",
+        "src/Enums/LayerType.php",
+        "src/Enums/MapUnit.php",
+        "src/Enums/OgcService.php",
+        "src/Enums/OutputFormatType.php",
+        "src/Enums/Status.php",
+        "src/Enums/WmsImageFormat.php",
+        "src/Enums/WmsVersion.php",
+        "src/Events/LayerToggled.php",
+        "src/Events/MapFileLoaded.php",
+        "src/Events/MapRendered.php",
+        "src/Events/OgcRequestHandled.php",
+        "src/Exceptions/ExtensionNotLoadedException.php",
+        "src/Exceptions/IntrospectionException.php",
+        "src/Exceptions/InvalidProjectionException.php",
+        "src/Exceptions/LayerNotFoundException.php",
+        "src/Exceptions/MapFileInvalidException.php",
+        "src/Exceptions/MapFileNotFoundException.php",
+        "src/Exceptions/MapServerException.php",
+        "src/Exceptions/OgcRequestException.php",
+        "src/Exceptions/RenderException.php",
+        "src/Facades/MapServer.php",
+        "src/Filament/MapServerPlugin.php",
+        "src/Filament/Pages/MapViewer.php",
+        "src/Filament/Widgets/LayerStatsWidget.php",
+        "src/Filament/Widgets/MapPreviewWidget.php",
+        "src/Filament/Widgets/OgcRequestsWidget.php",
+        "src/Http/Controllers/MapApiController.php",
+        "src/Http/Controllers/MapServerController.php",
+        "src/Http/Controllers/OpenApiController.php",
+        "src/Http/Middleware/ValidateOgcRequest.php",
+        "src/Http/Requests/RenderMapRequest.php",
+        "src/Http/Requests/UpdateLayerRequest.php",
+        "src/Http/Requests/WfsRequest.php",
+        "src/Http/Requests/WmsRequest.php",
+        "src/Http/Resources/FeatureResource.php",
+        "src/Http/Resources/LayerResource.php",
+        "src/Http/Resources/MapResource.php",
+        "src/MapServerManager.php",
+        "src/MapServerServiceProvider.php",
+        "src/Services/LayerManager.php",
+        "src/Services/MapFileLoader.php",
+        "src/Services/MapIntrospector.php",
+        "src/Services/MapObjects.php",
+        "src/Services/MapRenderer.php",
+        "src/Services/MapScriptExtension.php",
+        "src/Services/OgcRequestFactory.php",
+        "src/Services/OwsDispatcher.php",
+        "src/Services/RequestedMapFile.php",
+        "src/Services/WfsHandler.php",
+        "src/Services/WmsGetMapTileCache.php",
+        "src/Services/WmsHandler.php",
+        "src/WmsUrlBuilder.php",
+        "src/WmtsUrlBuilder.php",
+        "src/helpers.php"
+      ],
+      "unavailableChecks": [
+        "QGIS connection and production Docker image not run",
+        "Filament plugin checked only by the upstream suite"
+      ],
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.8",
+        "sourceReference": "1c2fe3e6588379d9f170340130607420ee494bff",
+        "distReference": "1c2fe3e6588379d9f170340130607420ee494bff",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "documentation": {
+        "strategy": "compatibility",
+        "category": "Laravel / GIS",
+        "supportStatus": "Pre-1.0; support policy not documented.",
+        "landing": "static-redirect",
+        "discoveryEvidence": "maintenance/evidence/laravel-mapserver-0.0.8.json",
+        "provenanceDate": "2026-12-30"
+      },
+      "catalog": {
+        "title": "laravel-mapserver",
+        "details": "Render MapServer maps, serve WMS and WFS, and inspect layers from Laravel, with an optional Filament 5 plugin.",
+        "requirements": "PHP 8.5+ · MapServer 8.4",
+        "category": "Current projects",
+        "maintenanceStatus": "maintained",
+        "ecosystem": "php"
+      },
+      "trust": {
+        "verifiedOn": "2026-12-30",
+        "publisher": "OFFLINE Agency",
+        "issues": "https://github.com/offline-agency/laravel-mapserver/issues",
+        "license": {
+          "spdx": "MIT",
+          "path": "LICENSE"
+        },
+        "changelog": "CHANGELOG.md",
+        "contributing": null,
+        "security": null,
+        "privateVulnerabilityReporting": false,
+        "workflows": ".github/workflows",
+        "ciResult": {
+          "status": "passed",
+          "checkedOn": "2026-12-30",
+          "url": "https://github.com/offline-agency/laravel-mapserver/actions/runs/48820620837",
+          "summary": "CI passed on the release commit (PHP 8.5/8.6, Laravel 12/13, MapServer 8.4.0)"
+        },
+        "supportPolicy": null,
+        "releases": {
+          "v0.0.1": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.2": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.3": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.4": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.5": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.6": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v0.0.7": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": null,
+            "security": null,
+            "workflows": ".github/workflows"
+          }
+        }
+      }
+    },
+    {
+      "name": "offline-agency/php-shapefile",
+      "docsPage": "php-shapefile.md",
+      "route": "/php-shapefile/",
+      "repository": "https://github.com/offline-agency/php-shapefile",
+      "defaultBranch": "main",
+      "selectedTag": "v1.0.0",
+      "commit": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+      "status": "current-release",
+      "projectType": "composer-library",
+      "verifiedOn": "2026-12-30",
+      "sourcePaths": [
+        ".github/workflows/ci.yml",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "composer.json",
+        "docs/DATA-CONTRACT.md",
+        "docs/FORK.md",
+        "docs/LARAVEL-HANDOFF.md",
+        "docs/MIGRATION.md",
+        "docs/README.md",
+        "docs/RELEASE-POLICY.md",
+        "examples/fixtures/places.cpg",
+        "examples/fixtures/places.dbf",
+        "examples/fixtures/places.prj",
+        "examples/fixtures/places.shp",
+        "examples/fixtures/places.shx",
+        "examples/read-records.expected.txt",
+        "examples/read-records.php",
+        "examples/write-and-verify.expected.txt",
+        "examples/write-and-verify.php",
+        "src/Shapefile/Geometry/Geometry.php",
+        "src/Shapefile/Geometry/GeometryCollection.php",
+        "src/Shapefile/Geometry/Linestring.php",
+        "src/Shapefile/Geometry/MultiLinestring.php",
+        "src/Shapefile/Geometry/MultiPoint.php",
+        "src/Shapefile/Geometry/MultiPolygon.php",
+        "src/Shapefile/Geometry/Point.php",
+        "src/Shapefile/Geometry/Polygon.php",
+        "src/Shapefile/Shapefile.php",
+        "src/Shapefile/ShapefileAutoloader.php",
+        "src/Shapefile/ShapefileException.php",
+        "src/Shapefile/ShapefileReader.php",
+        "src/Shapefile/ShapefileWriter.php"
+      ],
+      "unavailableChecks": [
+        "The upstream suite was run locally on PHP 8.5 only"
+      ],
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-iconv": "*"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v1.0.0",
+        "sourceReference": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+        "distReference": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+        "url": "https://repo.packagist.org/p2/offline-agency/php-shapefile.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "documentation": {
+        "strategy": "compatibility",
+        "category": "PHP / GIS",
+        "supportStatus": "Support policy not documented.",
+        "landing": "static-redirect",
+        "discoveryEvidence": "maintenance/evidence/php-shapefile-1.0.0.json",
+        "provenanceDate": "2026-12-30"
+      },
+      "catalog": {
+        "title": "php-shapefile",
+        "details": "Read and write ESRI Shapefiles in plain PHP, with WKT and GeoJSON conversion and DBF attributes.",
+        "requirements": "PHP 8.4+",
+        "category": "Current projects",
+        "maintenanceStatus": "maintained",
+        "ecosystem": "php"
+      },
+      "trust": {
+        "verifiedOn": "2026-12-30",
+        "publisher": "OFFLINE Agency",
+        "issues": "https://github.com/offline-agency/php-shapefile/issues",
+        "license": {
+          "spdx": "MIT",
+          "path": "LICENSE"
+        },
+        "changelog": "CHANGELOG.md",
+        "contributing": null,
+        "security": null,
+        "privateVulnerabilityReporting": false,
+        "workflows": ".github/workflows",
+        "ciResult": {
+          "status": "passed",
+          "checkedOn": "2026-12-30",
+          "url": "https://github.com/offline-agency/php-shapefile/actions/runs/48448552799",
+          "summary": "CI passed on the release commit (PHP 8.4–8.6)"
+        },
+        "supportPolicy": null
+      }
     }
   ],
   "historicalDemo": {

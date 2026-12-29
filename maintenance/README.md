@@ -65,6 +65,9 @@ The registry `package-sources.json` drives homepage cards/categories, navigation
 | AWS Blockchain Laravel | `v0.0` | `0.0.4` | Legacy: pre-1.0, only the mock driver works; AWS drivers target retired or retiring services |
 | Vue 3 Burger Menu | `v1` | `1.1.2` | Source release; npm artifact warning remains |
 | pgr_dmmsy | `v0.1` | `v0.1.0` | Pre-1.0 minor compatibility line |
+| Filament MongoDB | `v0.3` | `v0.3.0` | Pre-1.0 minor compatibility line; Auto Sync 4.0–4.6 breaks child deletion (see evidence) |
+| Laravel MapServer | `v0.0` | `v0.0.8` | Pre-1.0 minor compatibility line |
+| PHP Shapefile | `v1` | `v1.0.0` | Current stable |
 | Braintree Vue 3 | `next` | Immutable commit in manifest | Unreleased; noindex, excluded from sitemap |
 
 No earlier major is invented. The existing Cart4.0.3 tree remains a frozen, visibly archived reference with its own canonical; it is not a second current v4 tree. Other sibling release routes retain their exact-tag scheme. Every tree displays its exact source release/SHA and support status; tag existence does not establish a support policy. A selector lists only that project's actual content, preserves a matching topic and links to the target overview with an explicit `missing-topic` notice when absent.
