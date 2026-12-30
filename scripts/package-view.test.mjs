@@ -7,7 +7,9 @@ import { groupedNav, homeProjects, installCommand, isBehind, isLastOfLine, isRec
 const { versionContext } = createRequire(import.meta.url)('./documentation-versions.cjs');
 const read = file => JSON.parse(readFileSync(new URL(`../maintenance/${file}`, import.meta.url)));
 const { releases } = read('documentation-versions.json'), { packages } = read('package-sources.json'), signals = read('package-signals.json');
-const view = (route, extra = signals) => packageView(versionContext(route, releases, packages), packages, extra, Date.parse('2026-12-30'));
+// Fixed figures: a refresh of the real file must never break these tests.
+const fixed = structuredClone(signals); Object.assign(fixed.packages['laravel-mongo-auto-sync'], { latest: packages.find(item => item.name === 'offline-agency/laravel-mongo-auto-sync').selectedTag, releasedOn: '2026-12-16' });
+const view = (route, extra = fixed) => packageView(versionContext(route, releases, packages), packages, extra, Date.parse('2026-12-30'));
 
 test('versions are grouped once each, and the selected route is always offered', () => {
   for (const release of releases) for (const page of release.pages) {
@@ -24,7 +26,7 @@ test('a delay appears only when a newer stable release is known', () => {
   assert.equal(isBehind('v4.6.0', '4.6.0'), false);
   assert.equal(isBehind('v4.6.0', 'v5.0.0-beta.1'), false);
   assert.equal(isBehind('v4.6.0', undefined), false);
-  const newer = structuredClone(signals); newer.packages['laravel-mongo-auto-sync'].latest = 'v4.7.0';
+  const newer = structuredClone(fixed); newer.packages['laravel-mongo-auto-sync'].latest = 'v4.7.0';
   assert.equal(view('/laravel-mongo-auto-sync/', newer).behind, true);
   assert.equal(view('/laravel-mongo-auto-sync/3.1.1/', newer).behind, false);
 });
@@ -74,7 +76,7 @@ test('release lines and Laravel ranges', () => {
   assert.equal(laravelRange(['5', '6', '7', '8']), '5 to 8'); assert.equal(laravelRange(['12', '13']), '12 / 13'); assert.equal(laravelRange(['5', '7', '8']), '5 / 7 / 8'); assert.equal(laravelRange(null), null);
 });
 test('a delayed guide hides the news and shows the newer release date', () => {
-  const newer = structuredClone(signals); Object.assign(newer.packages['laravel-mongo-auto-sync'], { latest: 'v4.7.0', releasedOn: '2026-12-29' });
+  const newer = structuredClone(fixed); Object.assign(newer.packages['laravel-mongo-auto-sync'], { latest: 'v4.7.0', releasedOn: '2026-12-29' });
   const delayed = view('/laravel-mongo-auto-sync/', newer);
   assert.equal(delayed.news, null); assert.equal(delayed.latest, 'v4.7.0'); assert.equal(delayed.releasedOn, '2026-12-29');
 });

@@ -34,7 +34,7 @@ async function load() {
   Object.assign(live, { downloads: view.value?.downloads ?? null, stars: view.value?.stars ?? null })
   if (!overview.value || view.value?.state !== 'current') return
   const { name } = view.value
-  const [total, repo] = await Promise.all([view.value.packagist ? downloads(view.value.packagist) : null, repository(`offline-agency/${name}`)])
+  const [total, repo] = await Promise.all([view.value.packagist ? downloads(view.value.packagist) : null, repository(view.value.repository.replace('https://github.com/', ''))])
   if (view.value?.name !== name) return
   if (typeof total === 'number') live.downloads = total
   if (typeof repo?.stars === 'number') live.stars = repo.stars
