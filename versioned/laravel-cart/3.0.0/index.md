@@ -9,7 +9,7 @@ documentationArchive: generated-tag
 ---
 # Laravel Cart v4 3.0.0
 
-This archived page describes tag `3.0.0` of [offline-agency/laravel-cart](https://github.com/offline-agency/laravel-cart). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-cart/) for the maintained release (4.2.0).
+This archived page describes tag `3.0.0` of [offline-agency/laravel-cart](https://github.com/offline-agency/laravel-cart). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-cart/) for the maintained release (4.3.0).
 
 ## Release
 
@@ -19,7 +19,7 @@ This archived page describes tag `3.0.0` of [offline-agency/laravel-cart](https:
 | Commit | [`4150de7f14bb528a526ebabae949318ae2a5e2ed`](https://github.com/offline-agency/laravel-cart/tree/4150de7f14bb528a526ebabae949318ae2a5e2ed) |
 | Commit date | 2022-01-13 |
 | Composer package | `offline-agency/laravel-cart` |
-| Packagist | Version `3.0.0`, source reference matches this commit (checked 2026-11-23) |
+| Packagist | Version `3.0.0`, source reference matches this commit (checked 2026-12-29) |
 | Declared license | MIT |
 
 ## Requirements

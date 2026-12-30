@@ -14,6 +14,9 @@ against their requirements when the package has not yet been selected.
 | --- | --- |
 | Install / tables / publish tags | docs/v4/installation.md |
 | Working named-argument example | examples/quick-start.php and docs/v4/usage.md |
+| Product keys / variants / model lookup | docs/v4/product-identity.md |
+| Server coupon / checkout revalidation | docs/v4/recipes/coupons-checkout.md |
+| Stateless API guard and ownership | docs/v4/recipes/api-mobile.md |
 | Repricing / quantities / precision | docs/v4/money-and-tax.md |
 | Coupon eligibility / metadata limits | docs/v4/coupons.md |
 | Owners / transactions / custom drivers | docs/v4/storage.md |
@@ -23,7 +26,7 @@ against their requirements when the package has not yet been selected.
 
 Use the facade `OfflineAgency\LaravelCart\Facades\Cart` or inject the Cart service.
 Amounts must come from a trusted server catalog. Preserve once-per-row item discounts;
-reprice via update(), never by editing current price properties. Use the additive unreleased payableTaxBreakdown() for its documented post-discount
+reprice via update(), never by editing current price properties. Use the additive payableTaxBreakdown() (4.2.0) for its documented post-discount
 allocation; legacy vatBreakdown stays before cart coupons. Read docs/v4/capabilities.md
 for actual release availability and docs/v4/recipes/index.md for adoption examples.
 usageLimit does not enforce redemption counts.

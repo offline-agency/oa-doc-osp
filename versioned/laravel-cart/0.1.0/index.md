@@ -9,7 +9,7 @@ documentationArchive: generated-tag
 ---
 # Laravel Cart v4 0.1.0
 
-This archived page describes tag `0.1.0` of [offline-agency/laravel-cart](https://github.com/offline-agency/laravel-cart). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-cart/) for the maintained release (4.2.0).
+This archived page describes tag `0.1.0` of [offline-agency/laravel-cart](https://github.com/offline-agency/laravel-cart). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-cart/) for the maintained release (4.3.0).
 
 ## Release
 
@@ -19,7 +19,7 @@ This archived page describes tag `0.1.0` of [offline-agency/laravel-cart](https:
 | Commit | [`1f521df76b569f3f330764c2ab9c2d4c20523fde`](https://github.com/offline-agency/laravel-cart/tree/1f521df76b569f3f330764c2ab9c2d4c20523fde) |
 | Commit date | 2021-11-12 |
 | Composer package | `gloudemans/shoppingcart` |
-| Packagist | Version `0.1.0`, source reference matches this commit (checked 2026-11-23) |
+| Packagist | Version `0.1.0`, source reference matches this commit (checked 2026-12-29) |
 | Declared license | MIT |
 
 ## Requirements

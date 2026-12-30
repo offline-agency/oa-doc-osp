@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-29",
+  "repository": {
+    "fullName": "offline-agency/spid-laravel-trentino",
+    "url": "https://github.com/offline-agency/spid-laravel-trentino",
+    "defaultBranch": "master",
+    "archived": false
+  },
+  "release": {
+    "tag": "v3.0.0",
+    "commit": "c5b86032295010509aa16f847fd56f0760598c7e",
+    "githubRelease": "https://github.com/offline-agency/spid-laravel-trentino/releases/tag/v3.0.0",
+    "publishedAt": "2026-12-16T08:20:33Z",
+    "prerelease": false
+  },
+  "packagist": {
+    "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
+    "version": "v3.0.0",
+    "sourceReference": "c5b86032295010509aa16f847fd56f0760598c7e",
+    "distReference": "c5b86032295010509aa16f847fd56f0760598c7e",
+    "time": "2026-12-16T08:20:18+00:00"
+  },
+  "ci": {
+    "commit": "c5b86032295010509aa16f847fd56f0760598c7e",
+    "runs": [
+      {
+        "workflow": "Tests",
+        "run": 49752251637,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "localRun": {
+    "php": "8.5.4",
+    "laravel": "13.49.0",
+    "suite": "479 passed (1465 assertions)",
+    "siteFixture": "maintenance/fixtures/spid-laravel-trentino/verify.php passed with v2.3.0 and v3.0.0"
+  },
+  "upstreamWordingIssues": [
+    "CHANGELOG lists 3.0.0 changes under Unreleased",
+    "SECURITY.md lists only 2.x as supported"
+  ],
+  "notRun": [
+    "Login against a real AAC service; upstream KI-01 records that claim names are unconfirmed"
+  ]
+}
