@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-29",
+  "repository": {
+    "fullName": "offline-agency/laravel-mongo-auto-sync",
+    "url": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+    "defaultBranch": "master",
+    "archived": false
+  },
+  "release": {
+    "tag": "v4.6.0",
+    "commit": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+    "githubRelease": "https://github.com/offline-agency/laravel-mongo-auto-sync/releases/tag/v4.6.0",
+    "publishedAt": "2026-12-16T09:34:17Z",
+    "prerelease": false
+  },
+  "packagist": {
+    "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+    "version": "v4.6.0",
+    "sourceReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+    "distReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+    "time": "2026-12-16T09:28:56+00:00"
+  },
+  "ci": {
+    "commit": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+    "runs": [
+      {
+        "workflow": "CI",
+        "run": 49764291461,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "localRun": {
+    "php": "8.4.29",
+    "extMongodb": "2.5.10",
+    "laravel": "13.49.0",
+    "laravelMongodb": "5.13.1",
+    "server": "mongo:8.0 standalone",
+    "suite": "1228 passed, 69 skipped",
+    "guideExamples": "PHP examples of Model setup and Operations executed in one test: 20 assertions passed"
+  },
+  "upstreamWordingIssues": [
+    "README, CHANGELOG, UPGRADE-4.2.md and docs/4.x still label features released in 4.2.0-4.6.0 as Unreleased",
+    "docs/4.x/known-limitations.md says stale-write protection, outbox, change streams and nested targets are not implemented; they shipped in 4.2.0-4.6.0",
+    "README says the documentation site covers 3.x only",
+    "mongo-sync:watch fails without ext-pcntl (Undefined constant SIGTERM, src/Console/WatchChangeStreams.php); docs/4.x/change-streams.md presents pcntl as optional and composer.json does not require it. 39 tests of the suite fail without the extension"
+  ],
+  "notRun": [
+    "Replica-set tests: transactions, strict outbox, real change streams"
+  ]
+}

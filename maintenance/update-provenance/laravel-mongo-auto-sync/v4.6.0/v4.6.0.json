@@ -1,0 +1,578 @@
+{
+  "name": "offline-agency/laravel-mongo-auto-sync",
+  "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+  "reference": "v4.6.0",
+  "commit": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+  "version": "v4.6.0",
+  "documentationKey": "v4.6.0",
+  "verifiedOn": "2026-12-29",
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/build-ci.yml",
+      "sha256": "cca1e42239077dc52823efcdb13458358f1fe3fbaf4a5d62d7e5be24a7bc591c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f7e5029362497a9f55d5c8e208476de58bd064eddfe819fc11913356982bea44"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "46291cf091527de5e006ccec863ba82a9ec18ec88a333ea30d5b7088ed606ebf"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "5175451d5f746e5836e89f04b630568127cdc4771cb1a660ae346b122aeb7165"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2bc9f39be3fac0b4df88c33cafb57f031f42872f5820b3bef98f13b0ddbb8e85"
+    },
+    {
+      "path": "UPGRADE-4.0.md",
+      "sha256": "0e30ab1ef2852c18dc98376f017bca9a1e0c11841d5a494e1263ff8f313fb65e"
+    },
+    {
+      "path": "UPGRADE-4.1.md",
+      "sha256": "a6f6c32bac62a3b1fb39ea61bce96dff4502a4d578f6f47d36e36cd871d23e39"
+    },
+    {
+      "path": "UPGRADE-4.2.md",
+      "sha256": "f088bb824b670e3da34523a98a4693bdadbbd8320362d5eb29bb2416d0408135"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "636d35e46dea91783cf791df39d27efc1e6656b3395f1ba09ab6d07121f7335f"
+    },
+    {
+      "path": "config/laravel-mongo-auto-sync.php",
+      "sha256": "2b551dba67f8c90d6be5430d437eb3e193a96d83ee96f65710f83fd56e0fb0f4"
+    },
+    {
+      "path": "docs/4.x/README.md",
+      "sha256": "d66a3dca4749c476a9dbd3aee4b95eb719cfcb25ebb984cfbca7685752ca7026"
+    },
+    {
+      "path": "docs/4.x/alternatives.md",
+      "sha256": "92f019f179746ef67b219d95b2149a92687ab5bf13dbf280430230b06738b7c6"
+    },
+    {
+      "path": "docs/4.x/api-reference.md",
+      "sha256": "90f11a3d1e77d6fb0788d0ba046a4b61489fb3e3359ba12984d2b1deabfb4085"
+    },
+    {
+      "path": "docs/4.x/change-streams.md",
+      "sha256": "7033eeeb766d96a2a7eaf47caea20b44566030b8dc79b90bd4966b5e2b6fb258"
+    },
+    {
+      "path": "docs/4.x/compatibility.md",
+      "sha256": "61f3069dda7fe75b188e877ef0d230603bbe7ae22f4df2378ed5f7e6d0ecf5a2"
+    },
+    {
+      "path": "docs/4.x/concurrency.md",
+      "sha256": "372eac7be5ea5379aa5f8ee20d2c04b27461cc0637f29b8ee77794c439b5e12d"
+    },
+    {
+      "path": "docs/4.x/configuration.md",
+      "sha256": "f72a15e14e244516fe5c6fc1b10e4f725ce8f9149ffa8be870509e60891b91c9"
+    },
+    {
+      "path": "docs/4.x/consistency.md",
+      "sha256": "ec21f3b1a8bf78c884d981f070214d34ef3a3be7515ca48a1e2e545a3db49f83"
+    },
+    {
+      "path": "docs/4.x/console-commands.md",
+      "sha256": "7ef4867c01f7f55803d8f008231342df70765ea4383c27e021e4858f0f6637fe"
+    },
+    {
+      "path": "docs/4.x/denormalized-read-models.md",
+      "sha256": "8c16e958c54e35a27fccbef262d642845c3093234e17336f23b545bbb3dacddd"
+    },
+    {
+      "path": "docs/4.x/durable-sync.md",
+      "sha256": "694e995bc335f0f741c4e8dcfb4e8054ccb934fbd319e315f71da02095b5c7ef"
+    },
+    {
+      "path": "docs/4.x/embedded-relationships.md",
+      "sha256": "95524107d316124d4e635b34b5fe218d409724a5d6249cdf214a81efe5f93319"
+    },
+    {
+      "path": "docs/4.x/embedsone-embedsmany-propagation.md",
+      "sha256": "a2dbeafb3977be2a1c7868c41270e7feb7b479d7af4493d1caee01859c946911"
+    },
+    {
+      "path": "docs/4.x/error-handling.md",
+      "sha256": "37ca557ef3f017e5f171f4c2bd35def8a1ade605445528379740dbc1282d9bc8"
+    },
+    {
+      "path": "docs/4.x/faq.md",
+      "sha256": "be906e7553572e1ae175be7a3de4d74946d57f600e2b08efdd9b22d6a8496bfd"
+    },
+    {
+      "path": "docs/4.x/getting-started.md",
+      "sha256": "f6013ef7e12e0bf8ec520e4e9d1399aee3fb82cda6005809ba3eef3c20a99c94"
+    },
+    {
+      "path": "docs/4.x/installation.md",
+      "sha256": "e66ed361fed6156154cf67dc44aea58036954e56e15a3829cf49a0bd33d3c0a5"
+    },
+    {
+      "path": "docs/4.x/inverse-embedded-relationship-sync.md",
+      "sha256": "9144e95775fb38f72b7fbefdb867c5258bc983d5dda9306857276c9f7d6e38bc"
+    },
+    {
+      "path": "docs/4.x/inverse-sync.md",
+      "sha256": "b9d88399be4170812abb6be8984f3376bbeb8e034156ea83c3f8912539a03f20"
+    },
+    {
+      "path": "docs/4.x/known-limitations.md",
+      "sha256": "45680c9cc719926e3ff0a448e2cbfbb753518df3ccc33eeb8f29c75bf28a2316"
+    },
+    {
+      "path": "docs/4.x/migration-3x-to-4x.md",
+      "sha256": "3fd9ca054c392bc26025721748dbdbf4644229931887e7cba60185e382695ff7"
+    },
+    {
+      "path": "docs/4.x/multi-tenancy.md",
+      "sha256": "5b8e2f49baaa7243d2db5c8fd91307d538281bc2a29111752de62d2f5efff8a6"
+    },
+    {
+      "path": "docs/4.x/native-interoperability.md",
+      "sha256": "e2f9b510525981b0d11c2cac96d3f3b46b8f55a95d6a3576ec1fd9ff54856cae"
+    },
+    {
+      "path": "docs/4.x/nested-targets.md",
+      "sha256": "c8ad6ed314ffa009128fd136a505b0719f926d615a4670ecf5d7c1cd9c6fab04"
+    },
+    {
+      "path": "docs/4.x/operations.md",
+      "sha256": "2e23b63ce5f3687d15ba05ef78e137b5295a02e4a95d34b7c5eb34a1629cb119"
+    },
+    {
+      "path": "docs/4.x/performance.md",
+      "sha256": "7819332199e7ff01e328f8f03838e9e9fe1c162483a7f8d498ee4d1853447563"
+    },
+    {
+      "path": "docs/4.x/queue-workers.md",
+      "sha256": "d80e6683c53cff51d02d0b17fd0395b0ac4900201ba4af60103448ecbcc9bb65"
+    },
+    {
+      "path": "docs/4.x/queued-denormalized-sync.md",
+      "sha256": "e3b3df4d48333a3bcb572dffc44a358b51079d712e25b4592a7e21912253701c"
+    },
+    {
+      "path": "docs/4.x/referenced-relationships.md",
+      "sha256": "971fe77385a37334d54f979850f71e00dd16da1cd87794391335e9671630dbd8"
+    },
+    {
+      "path": "docs/4.x/security.md",
+      "sha256": "4c7ea580eb1d7e91d1162d291cc46b0082fc17e7ebd5863679d353cefa4ad5fc"
+    },
+    {
+      "path": "docs/4.x/sync-modes.md",
+      "sha256": "1755d175de00214c67aff63aad2ebf8f2193c20d23f7111804da2fcffa6416a7"
+    },
+    {
+      "path": "docs/4.x/transactions.md",
+      "sha256": "b335f0d2cc60e180dc3f5f697b8f80aa3fcbe35a204d78bdc053f8a42d79d116"
+    },
+    {
+      "path": "docs/4.x/troubleshooting.md",
+      "sha256": "4983c3619e8a8f4677d6bc396f35971abfd2dd0d3e94f5f1cfd953dd32ad46f1"
+    },
+    {
+      "path": "docs/compatibility/test-matrix.md",
+      "sha256": "d2ba0a9380df4032ad52502d63ae8f45e57066dc970627f442c31c2fed96d5f7"
+    },
+    {
+      "path": "docs/upgrade/extracted_methods.php",
+      "sha256": "d5385b427b21bc43f3f399ff842fb06a536b7026b38fbb83e1d489f545ffa194"
+    },
+    {
+      "path": "phpunit.xml.dist",
+      "sha256": "d7e0aa748dab71174a65e9ea03c8c2a41dc9798b30a80d8bd8d6da9d6f10ac48"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeEventFailed.php",
+      "sha256": "9a1852a7dd2eee0f0f5432e52f8f6b5409e856dc42c78360d5a476baa53a8332"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeEventSynced.php",
+      "sha256": "9f679d4eae50737b4912664e91db5f4149e13d9fdbf52c431dce345902d35870"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeStreamOpener.php",
+      "sha256": "dc1ff33ccf9bfb67c4fd615819ac558c96e59bb8a8b496a145fa3f6239c7ce42"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeStreamReconnecting.php",
+      "sha256": "2e714257d87ce0e22065b5ee40a2b725f034df4e50d60892abb24fd52df9393f"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeStreamState.php",
+      "sha256": "2b8e4a77dfb50543119e4e4260167df6b2b5e01652a5b1e8efad0fceeb0450d0"
+    },
+    {
+      "path": "src/ChangeStreams/ChangeStreamWorker.php",
+      "sha256": "7d363be8889434fcf195bb5f3e063eb7552b9a6aab724ef5a476971c434465fc"
+    },
+    {
+      "path": "src/Console/Analyse/TargetReader.php",
+      "sha256": "f76ea1aa6e21edd6aea4e7ffcd031c1610117432711e59f6fa0daa5779af3900"
+    },
+    {
+      "path": "src/Console/AnalyseDatabase.php",
+      "sha256": "56b01486f0e37656dccfe69c8096482ea33a92d350873194f382d8cd1855059e"
+    },
+    {
+      "path": "src/Console/BenchmarkCommand.php",
+      "sha256": "af7b5832a7f6f63a664994f5ea77dc209bdcac0f43b8e4ab1c6ba68b3d06abdd"
+    },
+    {
+      "path": "src/Console/CheckModelConfig.php",
+      "sha256": "b33f0810efb7e3fce7018fd862ed09b7318a3b4e8f19d6bdbe863e55a8c023cb"
+    },
+    {
+      "path": "src/Console/DropCollection.php",
+      "sha256": "ebe331a649c9add541dbd5d2376d08c7c7d11c2f35a76e2268afd8f55e3e6a46"
+    },
+    {
+      "path": "src/Console/GenerateModelDocumentation.php",
+      "sha256": "f116c1c76dc20dbe075ce8e5db1967736e166a289ffe56e9c98932c8b662155c"
+    },
+    {
+      "path": "src/Console/OutboxCommand.php",
+      "sha256": "23367937013781ac94d830d641f407de2691ae67a133fc3c7e9c899b94906717"
+    },
+    {
+      "path": "src/Console/SyncCollection.php",
+      "sha256": "d8f964bba6b6226bd97a2751d6bbd781afc37c2c759e20843a1e63d35a5106e2"
+    },
+    {
+      "path": "src/Console/WatchChangeStreams.php",
+      "sha256": "d294a3e85e3214ba88f805ea4317108d10a2d59b969071ef7a7ff3645ccf051c"
+    },
+    {
+      "path": "src/Context/SyncContext.php",
+      "sha256": "a8385a756bffe1ba9a0005d6241d85f1ff7e6b89946ccb3f294c533db3bcd1e8"
+    },
+    {
+      "path": "src/Context/SyncContextResolver.php",
+      "sha256": "7dff00f9be3742d4049b40b7dfff9dd8fc8b7e59f01e943dee30e56a4c41fd4c"
+    },
+    {
+      "path": "src/Eloquent/Builder.php",
+      "sha256": "16ba577e5c47902b8e4b14be6d0945ae48cedf2d96e5667391ca000154403870"
+    },
+    {
+      "path": "src/Eloquent/EmbedsRelationships.php",
+      "sha256": "99c6d9a754bca90a9d258daa4edf57cca434b9054735c447e9165b647928b2eb"
+    },
+    {
+      "path": "src/Eloquent/Model.php",
+      "sha256": "ee634cddb08150e78ed0a6cdb8c72d716ddd0ecf11769e5e5a9ccfe1f1f6185d"
+    },
+    {
+      "path": "src/Exceptions/ChangeStreamLeaseException.php",
+      "sha256": "42c6dc378b47a11c5e907201181355fd124c73703c0e380b1f5d63c166af99e9"
+    },
+    {
+      "path": "src/Exceptions/ChangeStreamResyncRequiredException.php",
+      "sha256": "6f7853c52872f6d6d782f4878ac847d16d7d3c0b08ac320c7780257817ca150d"
+    },
+    {
+      "path": "src/Exceptions/ConstrainedWriteMissedException.php",
+      "sha256": "1f80b9ce1b7c29bfc129e70466cef1f7c8c4b9e448b6ea6e7b9a22a60d9277f9"
+    },
+    {
+      "path": "src/Exceptions/DurableSyncException.php",
+      "sha256": "8f6cbc2f7bfa9fe82e42a528da5e6f53c7e05e42570bfacb0b7ff4412bfeb915"
+    },
+    {
+      "path": "src/Exceptions/InvalidConfigurationException.php",
+      "sha256": "7e1295fee31650f0bb7dc4e01545d94825da9c71a465b81b294e13d9b7dffd99"
+    },
+    {
+      "path": "src/Exceptions/InvalidRelationshipException.php",
+      "sha256": "4dfe927bc395e5eddd11eac64012e977b6e72e38ba6510b0caeba2c125f8cf48"
+    },
+    {
+      "path": "src/Exceptions/InvalidRequestException.php",
+      "sha256": "7f6944e4c13f36bc26f1d57d9b8ce077d6867aaaa8f3b0823ea2d7a0f3784c26"
+    },
+    {
+      "path": "src/Exceptions/ModelNotFoundException.php",
+      "sha256": "8c0b5e12fe56fa4ead881b2a5103c116a9f1353b5208b36de13733e6b26e4c91"
+    },
+    {
+      "path": "src/Exceptions/MongoAutoSyncException.php",
+      "sha256": "4be15760bf64c3344fd56bd68857096b2c025b532be32a9272ee94782e2731d4"
+    },
+    {
+      "path": "src/Exceptions/NestedTargetBudgetExceededException.php",
+      "sha256": "db93d0147b07f9168d8ef55b0912205ad95ed33591842a76d8827019a7fa9bdb"
+    },
+    {
+      "path": "src/Exceptions/ReferencedConflictException.php",
+      "sha256": "4ef40e0932f033a5b61a1e565fe95a83dfab522b3a9a2f16fc564c35b68dc683"
+    },
+    {
+      "path": "src/Exceptions/SyncContextException.php",
+      "sha256": "7b3bcfc3080c7769ada35dfd2a84f83094cce22dd0d23fa645e2aacec20e0d35"
+    },
+    {
+      "path": "src/Exceptions/SyncLimitExceededException.php",
+      "sha256": "83cfe34c1a076f2bc0ab6bfca6d59d5f77b10df32de46199f06b0938bb6be6fd"
+    },
+    {
+      "path": "src/Extensions/MongoCollection.php",
+      "sha256": "c51bfe10395d3eca93000b32dd30a9a937a2a4409c873b1b5222e74913acd9a5"
+    },
+    {
+      "path": "src/Helpers/IdBatch.php",
+      "sha256": "ae780b00741e28c39982ae851a4b995774870dde28d6d3e60d8f06da2c8572a4"
+    },
+    {
+      "path": "src/Helpers/RandomSampler.php",
+      "sha256": "2391506b1355cf732cc2edde0b09302abcf47c8fea5375c6ff7048c0b4c4b05c"
+    },
+    {
+      "path": "src/Helpers/SyncHelper.php",
+      "sha256": "c644bbcbd992e9c4a1be91cf06ffd53f0a79f1eeb29054e6134d3f77ce4a506c"
+    },
+    {
+      "path": "src/Helpers/SyncLimits.php",
+      "sha256": "e84f1b56bf46e3e2f1630c6ef886114c6c6b33a916ecc99ddc48fe7065568254"
+    },
+    {
+      "path": "src/Http/Models/DefaultGeo.php",
+      "sha256": "c76128a01f9d8b1b2cd4b6761c64f7b6cc39416cc2814d5b5561ae901d84c126"
+    },
+    {
+      "path": "src/Http/Models/DefaultMini.php",
+      "sha256": "799fa56e1cdd749ccd27feb342ae91ed73d199e243ed05de16fd33f02aa2df59"
+    },
+    {
+      "path": "src/Http/Models/MDModel.php",
+      "sha256": "947cd53a5a73aaa760012d55c32dbf122f4b835c76003d25550b7c5e11c6358c"
+    },
+    {
+      "path": "src/Http/Models/MSModel.php",
+      "sha256": "d08e696f9d8ccbfe419d1f44dd42b54e0d082afe99f4df683b289ecd351fd164"
+    },
+    {
+      "path": "src/Jobs/SyncTargetJob.php",
+      "sha256": "9cc229b34117d24dc2c95388dc95f4ad2f67b4c8adf4d71bb092ffbaa66d9337"
+    },
+    {
+      "path": "src/MongoAutoSyncServiceProvider.php",
+      "sha256": "2bef12ef698c6768d3e7058c09f5612b40af49f950f615dd6d604b0ce8ab8436"
+    },
+    {
+      "path": "src/Nested/NestedTargetPath.php",
+      "sha256": "6efa324853f0ddaccbaff77511e7d75c868a08eca6b53aa92c0bdfd5b859923e"
+    },
+    {
+      "path": "src/Nested/NestedTargetSyncJob.php",
+      "sha256": "6dd9af04b97c094258756ace5a4f88ce03d5086ea6f0fd584bb992cceb24c1db"
+    },
+    {
+      "path": "src/Nested/NestedTargets.php",
+      "sha256": "c9413eaffd8af9cbbe6a8210f39b570dfeff0a4e4839d631214f30b777039952"
+    },
+    {
+      "path": "src/Observers/MongoAutoSyncObserver.php",
+      "sha256": "dda818be976fc3ab42ad434a7107de3184291dfe3d69c9c72405a78b616beb36"
+    },
+    {
+      "path": "src/Outbox/DurableSync.php",
+      "sha256": "bd8d1a355b2b1fadb313d1d1b51b713e8a9e0d72c78b8e41a1379cced1735418"
+    },
+    {
+      "path": "src/Outbox/OutboxWorker.php",
+      "sha256": "e94f246536e67426617b45d65580d6f3c15d6d67034279026bcdc2571f382520"
+    },
+    {
+      "path": "src/Relationships/EmbedsMany.php",
+      "sha256": "9a5eddb88dc55ee300ce873eb2f5c508e234bcf46b98e59bf552aa1d66ca020e"
+    },
+    {
+      "path": "src/Relationships/EmbedsOne.php",
+      "sha256": "e54b8a5c6c88d7be3e016930242fceed4afb39334b2f03e798cf6418cc710793"
+    },
+    {
+      "path": "src/Relationships/EmbedsOneOrMany.php",
+      "sha256": "91bcfaf7cc52cec565c1a525fadf665457fd9f3014824ec5300046681ebb1c54"
+    },
+    {
+      "path": "src/Relationships/ReferencedWritePlan.php",
+      "sha256": "b27f59cb9a90e0c09b9d854f62a1c50b761f51074492f0e098d147bc95698191"
+    },
+    {
+      "path": "src/Relationships/ReferencedWritePlanner.php",
+      "sha256": "4c8e555e371872032fdc51d5c4d23195f35631e2d6df0620e715638eb6f9a732"
+    },
+    {
+      "path": "src/Relationships/SyncStamp.php",
+      "sha256": "f5ea8082922d9c246786d83be1b62c8f0e9c7e8d1326e2980d4015452fcf22e8"
+    },
+    {
+      "path": "src/Relationships/TargetWriter.php",
+      "sha256": "773c3cec7dfa268e68fdaeec35c36b635939af76b87d0f7343200391247a2ab0"
+    },
+    {
+      "path": "src/Traits/Helper.php",
+      "sha256": "11891438aea6b132f9ed44b66a3986df11e435ac43a8f7b6d9c00dd48dcd3591"
+    },
+    {
+      "path": "src/Traits/MainMongoTrait.php",
+      "sha256": "cf63bb556362da00fa89e1f4bdadbdfae4ccb9a989b0e6517f8883d14c9cf31e"
+    },
+    {
+      "path": "src/Traits/ModelAdditionalMethod.php",
+      "sha256": "cfb0f08bca55b4a6271c528e579d635764c37185d5f5eed13c06f0ed0cda4c3e"
+    },
+    {
+      "path": "src/Traits/PlainMongoTrait.php",
+      "sha256": "62b0be3316fd80496f611728025228d6733e00fb89c3d352276593a0fcf0a564"
+    },
+    {
+      "path": "src/Traits/RelationshipMongoTrait.php",
+      "sha256": "f25370f8dc8d589106898b38f56830350c632e82f35e66f3cea76aed5af1bb0c"
+    },
+    {
+      "path": "src/syncUtils.php",
+      "sha256": "86b163248692db910c195168ac1389358e8186b04f0901505841ddb2e2cf6b34"
+    },
+    {
+      "path": "tests/Console/ConsoleReadmeQuickstartTest.php",
+      "sha256": "b15603ab93a4e27e90b1422ae6b2d5a36d8b091a5bc17ceef241695f73b26de7"
+    },
+    {
+      "path": "tests/Docs/ArtisanCommandsTest.php",
+      "sha256": "e865e8fd10240bc4e7cb50b5c430e3b420d897346cc96653613c81de3026db5b"
+    },
+    {
+      "path": "tests/Docs/BadgesTest.php",
+      "sha256": "cafd6534b0d315ce1ed75e0fa30ca1350aadd857f2a683fce3c51a8aa8cc6f30"
+    },
+    {
+      "path": "tests/Docs/BenchmarkResultsCheckerTest.php",
+      "sha256": "fa0606b8adc4dc36bd40f05bd5cc04d9d825ded7a63fd362d0b93a93e8212bf2"
+    },
+    {
+      "path": "tests/Docs/BenchmarkResultsTest.php",
+      "sha256": "16ad46bdfd4f88863f2f207ef470f8b63cb389e5b69fdc3407045e0ecf1208e3"
+    },
+    {
+      "path": "tests/Docs/BenchmarkSummaryTest.php",
+      "sha256": "8623e257cab4497ac02b8eb08faf9a49f049a0718c41d4dd4a966ca500bd0870"
+    },
+    {
+      "path": "tests/Docs/ComposerCommandsTest.php",
+      "sha256": "26d1af9084a5910a6d7eaea2b6723dd079eceaf29f24b773420c1290407cf7fb"
+    },
+    {
+      "path": "tests/Docs/ConfigurationDocsTest.php",
+      "sha256": "48645c7ea1f8cc700ba166e9187baf7a15ecd2124e940be8058f2e8ecacb2638"
+    },
+    {
+      "path": "tests/Docs/ExamplesTest.php",
+      "sha256": "bfc3158b3c8004deb7efc44cddd65e4bff7e8a8ce096a2815181d7f37f46ef84"
+    },
+    {
+      "path": "tests/Docs/LlmsTxtTest.php",
+      "sha256": "d6f8ec329ead181d0aa0cd172e2998dbc2685ea288784002638478b064387547"
+    },
+    {
+      "path": "tests/Docs/PhpSnippetsTest.php",
+      "sha256": "14f89dd25beaa152e8be3e69aaa7726bcd9a053de0f9ab42da1470b21646b851"
+    },
+    {
+      "path": "tests/Docs/SecretsTest.php",
+      "sha256": "af7a7e837db591cfe8ab436dc6037df00ede57893acbd2c2c46b27d678f145c8"
+    },
+    {
+      "path": "tests/Docs/Support/BenchmarkResultsChecker.php",
+      "sha256": "8cfed74cb69e9816ae348ff55421626a4abc0e3bc5fd122ae405cd892fa734d8"
+    },
+    {
+      "path": "tests/Docs/Support/DocsExamples.php",
+      "sha256": "cef73e25a664118dfeb9004e5a0bc3e76d36786feb9fb99775670d82f982f70e"
+    },
+    {
+      "path": "tests/Docs/Support/Markdown.php",
+      "sha256": "8f1a49a0267bef764481ad9e5b2d9e94b8dd747123b105976d5cb5eb6c2fd0f8"
+    },
+    {
+      "path": "tests/Docs/Support/SecretScanner.php",
+      "sha256": "88623bf6664361621fbddb3d3cb365db4eb4130c0b02eafa70f1337da63e92cd"
+    },
+    {
+      "path": "tests/Docs/VersionsTest.php",
+      "sha256": "8825f6ffedbe7c3a9e7956b6baeb8a4d39e782e7737c121d7320f21a9afa1d4d"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark-summary/BENCHMARK.md",
+      "sha256": "e9ca424996641ec3be4cc2d72d653cf94c8ed808d1516f2a09b930b0eecf4402"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark-summary/README.md",
+      "sha256": "3f1543fdb3ed37fcd970bc97bad5ddf78c22ada97f0e03679c996fb3aa28cd6d"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark-summary/docs/benchmarks/v4.1.0-smoke.json",
+      "sha256": "d911b7b760a23e69a22154af908f2e2113166ff180d287e955dde9777f0cf383"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/README.md",
+      "sha256": "c85b9b4510ed12bb370ac91279f59fe5879d315000aeb544b76e9fe9517e2ade"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/bad-json.md",
+      "sha256": "f3365d267671e680bd4b6e48dcd0d23a024ca030442c41d98258c81f75e06aca"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/docs/benchmarks/incomplete.json",
+      "sha256": "27178fdbab690291722911f3ebc28dff86bdc3827ceac057239d00ef719149ee"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/docs/benchmarks/results.json",
+      "sha256": "ad06e516ec87d90d380d3fd608c4d1d96e0f61a446aa54254f80beaea9eba6f4"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/pending.md",
+      "sha256": "246f8704b70349c140de58ec514d2fbc7739c1d35feeb8d730b12729b56d78af"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/stray.md",
+      "sha256": "b2d9c755f9456bd32c3c9741df015e4ab77bbab300109b80a4b6e4a393e74d68"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/unknown-value.md",
+      "sha256": "be885d1fe4a7cd29cc1935c89bbb57b0ecb0e7591aa3410c8a75554c35d7005b"
+    },
+    {
+      "path": "tests/Docs/fixtures/benchmark/unreferenced.md",
+      "sha256": "11f8c3ffb48359ee3753b441ab2f2427fa4bcd3f9c5dbd3991fd584ef1424474"
+    },
+    {
+      "path": "tests/Limits/SyncLimitsTest.php",
+      "sha256": "24f521b4007ad2667587d53b2ea116a9643e498b173bade408ece08de7311067"
+    },
+    {
+      "path": "tests/Pest.php",
+      "sha256": "e5bb06ad3008020cf0c62a9a38cce4040938b21f6961608641684fc0d343f7d8"
+    },
+    {
+      "path": "tests/TestCase.php",
+      "sha256": "70e688c43050d16495d7dfdf8cab0f8f5280015e0ac348dff1e72cc1f3d7fdb8"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/laravel-mongo-auto-sync/v4.6.0/index.md",
+      "route": "/laravel-mongo-auto-sync/v4.6.0/",
+      "sha256": "5967b5b23f543bc7ab8b2da93f5404d6925f67a4999eea5e697c9dd816904d49"
+    }
+  ]
+}

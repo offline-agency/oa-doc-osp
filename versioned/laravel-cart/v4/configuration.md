@@ -1,10 +1,10 @@
 ---
-title: Configuration — v4 · 4.2.0
+title: Configuration — v4 · 4.3.0
 description: >-
   Laravel Cart configuration for drivers, owners, TTL, rounding, limits, events
   and guest transfer.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/configuration/
 documentationSnapshot: true
 documentationKey: v4
@@ -13,7 +13,7 @@ documentationChannel: stable
 
 # Configuration
 
-The canonical defaults are [config/cart.php](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/config/cart.php). Configure the
+The canonical defaults are [config/cart.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/config/cart.php). Configure the
 storage driver, connection, `carts_table`, `cart_items_table`, snapshot `table`,
 user foreign key column/type, TTL in minutes, format decimals/rounding, tax defaults,
 limits and optional guest transfer. Use distinct instances for distinct carts;
@@ -218,4 +218,4 @@ return [
 
 ---
 
-Imported from [docs/v4/configuration.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/configuration.md) at `e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2` (release `4.2.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE) retained in the frozen import.
+Imported from [docs/v4/configuration.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/configuration.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.

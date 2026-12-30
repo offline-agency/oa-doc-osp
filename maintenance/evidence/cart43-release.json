@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-29",
+  "repository": {
+    "fullName": "offline-agency/laravel-cart",
+    "url": "https://github.com/offline-agency/laravel-cart",
+    "defaultBranch": "main",
+    "archived": false
+  },
+  "release": {
+    "tag": "4.3.0",
+    "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+    "githubRelease": "https://github.com/offline-agency/laravel-cart/releases/tag/4.3.0",
+    "publishedAt": "2026-12-24T21:55:15Z",
+    "prerelease": false
+  },
+  "packagist": {
+    "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
+    "version": "4.3.0",
+    "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+    "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+    "time": "2026-12-24T21:51:27+00:00"
+  },
+  "ci": {
+    "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+    "runs": [
+      {
+        "workflow": "CI",
+        "run": 51673318933,
+        "conclusion": "success"
+      },
+      {
+        "workflow": "Release",
+        "run": 51673560915,
+        "conclusion": "failure"
+      },
+      {
+        "workflow": "Release (workflow_dispatch)",
+        "run": 51673786670,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "localRun": {
+    "php": "8.5.4",
+    "laravel": "13.49.0",
+    "suite": "715 passed, 2 skipped (2091 assertions)"
+  },
+  "upstreamWordingIssues": [
+    "docs/v4/capabilities.md says 4.3.0 is published when its pull request is merged",
+    "Six guide banners still mention unreleased additions",
+    "docs/v4/index.md says the public website deployment is pending"
+  ],
+  "notRun": [
+    "Livewire/Inertia UI, external mobile clients and a real Redis service"
+  ]
+}
