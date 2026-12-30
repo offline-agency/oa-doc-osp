@@ -2,11 +2,13 @@
 // Every fact comes from the tagged source in a local clone (manifest, history, README)
 // and, for Composer packages, from saved Packagist p2 metadata; links are kept only
 // when their target exists at that tag. Usage:
-//   node scripts/archive-tags.mjs --references DIR [--packagist DIR] [--check]
+//   node scripts/archive-tags.mjs --references DIR [--packagist DIR] [--package NAME] [--check]
+// --package regenerates one project only and keeps the dates of its unchanged tags.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 import { resolve, dirname, posix } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
+import { expandPackagist, trustFor } from './release-facts.mjs';
 const require = createRequire(import.meta.url);
 const { compareVersions, parseVersion } = require('./documentation-versions.cjs');
 const root = resolve(import.meta.dirname, '..');
@@ -14,6 +16,7 @@ const args = process.argv.slice(2);
 const option = name => { const index = args.indexOf(name); return index >= 0 ? args[index + 1] : null; };
 const references = option('--references');
 const packagistDir = option('--packagist');
+const only = option('--package');
 if (!references) throw new Error('--references DIR is required');
 const sourcesPath = resolve(root, 'maintenance/package-sources.json');
 const versionsPath = resolve(root, 'maintenance/documentation-versions.json');
@@ -31,22 +34,10 @@ const git = (repo, ...rest) => execFileSync('git', ['-C', repo, ...rest], { enco
 const tryGit = (repo, ...rest) => { try { return git(repo, ...rest); } catch { return null; } };
 const sortTags = tags => [...tags].sort((a, b) => compareVersions(a, b));
 
-// Packagist p2 files are minified: each version repeats only changed keys.
 function packagistVersions(slug) {
   if (!packagistDir) return null;
   const file = resolve(packagistDir, `${slug}.json`);
-  if (!existsSync(file)) return null;
-  const data = JSON.parse(readFileSync(file, 'utf8'));
-  const list = Object.values(data.packages || {})[0] || [];
-  const expanded = [];
-  let previous = {};
-  for (const entry of list) {
-    const current = { ...previous };
-    for (const [key, value] of Object.entries(entry)) { if (value === '__unset') delete current[key]; else current[key] = value; }
-    expanded.push(current);
-    previous = current;
-  }
-  return expanded;
+  return existsSync(file) ? expandPackagist(JSON.parse(readFileSync(file, 'utf8'))) : null;
 }
 
 const escapeText = text => String(text).replace(/[<>&|*_`[\]\\]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c] || '\\' + c));
@@ -119,27 +110,19 @@ function readmeMarkdown(repo, commit, files, repository, path) {
   }).join('\n').replace(/\n{3,}/g, '\n\n').trim();
 }
 
-function trustFor(files, declared) {
-  const first = (...paths) => paths.find(path => files.has(path)) || null;
-  const license = first('LICENSE', 'LICENSE.md', 'LICENSE.txt', 'license.md');
-  return {
-    license: license ? { spdx: declared || 'License file', path: license } : null,
-    changelog: first('CHANGELOG.md', 'changelog.md'),
-    contributing: first('CONTRIBUTING.md', '.github/CONTRIBUTING.md'),
-    security: first('SECURITY.md', '.github/SECURITY.md'),
-    workflows: [...files].some(file => file.startsWith('.github/workflows/')) ? '.github/workflows' : null,
-  };
-}
-
+if (only && !sourcesFile.packages.some(source => source.name === only)) throw new Error(`Unknown package: ${only}`);
 const generated = [];
 const keep = registry.releases.filter(release => release.archiveKind !== KIND);
-for (const source of sourcesFile.packages) {
+for (const source of sourcesFile.packages.filter(item => !only || item.name === only)) {
   if (!source.repository || !source.name.startsWith('offline-agency/')) continue;
   const repoName = source.repository.split('/').pop();
   const repo = resolve(references, repoName);
   if (!existsSync(repo)) { console.warn(`No clone for ${source.name}; skipped`); continue; }
   const slug = source.name.split('/')[1];
-  const tags = sortTags(git(repo, 'tag').split('\n').filter(Boolean).filter(tag => parseVersion(tag)));
+  // With --package, a second tag for a documented version (v3.1.1 next to 3.1.1) is not another release.
+  const documented = registry.releases.filter(release => release.name === source.name).flatMap(release => [release.version, ...(release.pinHistory || []).map(pin => pin.version)]);
+  const duplicate = tag => !documented.includes(tag) && documented.some(version => parseVersion(version) && !compareVersions(version, tag));
+  const tags = sortTags(git(repo, 'tag').split('\n').filter(Boolean).filter(tag => parseVersion(tag) && !(only && duplicate(tag))));
   const reviewed = keep.filter(release => release.name === source.name);
   const current = reviewed.find(release => release.commit === source.commit) || reviewed[0];
   const displayName = (current?.pages[0].title || slug).replace(/^Archived [^ ]+ — /, '').replace(/ — .*$/, '').trim();
@@ -147,6 +130,10 @@ for (const source of sourcesFile.packages) {
   for (const [index, tag] of tags.entries()) {
     if (reviewed.some(release => release.version === tag)) continue;
     const commit = git(repo, 'rev-parse', `${tag}^{commit}`).trim();
+    const archived = only && registry.releases.find(release => release.archiveKind === KIND && release.name === source.name && release.version === tag && release.commit === commit);
+    // One project at a time: a tag above the documented release is not superseded yet.
+    if (only && !archived && source.selectedTag && compareVersions(tag, source.selectedTag) > 0) continue;
+    const checkedOn = archived?.verifiedOn || today;
     const date = git(repo, 'log', '-1', '--format=%cs', commit).trim();
     const previous = index ? tags[index - 1] : null;
     const files = new Set(git(repo, 'ls-tree', '-r', '--name-only', commit).split('\n').filter(Boolean));
@@ -176,7 +163,7 @@ for (const source of sourcesFile.packages) {
     if (control) lines.push(`| PostgreSQL extension control file | [${code(control)}](${source.repository}/blob/${commit}/${control}) |`);
     if (packagist) {
       const reference = listed?.source?.reference;
-      lines.push(`| Packagist | ${!listed ? 'Not listed on Packagist' : reference === commit ? `Version ${code(listed.version)}, source reference matches this commit` : `Version ${code(listed.version)} points to ${code(reference || 'no source reference')}, not this commit`} (checked ${today}) |`);
+      lines.push(`| Packagist | ${!listed ? 'Not listed on Packagist' : reference === commit ? `Version ${code(listed.version)}, source reference matches this commit` : `Version ${code(listed.version)} points to ${code(reference || 'no source reference')}, not this commit`} (checked ${checkedOn}) |`);
     }
     if (composer?.license || npm?.license) lines.push(`| Declared license | ${escapeText([].concat(composer?.license || npm?.license).join(', ')).replaceAll('\\|', '/')} |`);
     lines.push('');
@@ -204,11 +191,11 @@ for (const source of sourcesFile.packages) {
     const description = `Archived ${displayName} ${tag} (commit ${shortCommit}, ${date}): requirements, changes${previous ? ` since ${previous}` : ''} and the README shipped with the tag.`;
     const front = ['---', `title: ${JSON.stringify(title)}`, `description: ${JSON.stringify(description)}`, `permalink: ${route}`, `packageVersion: ${JSON.stringify(tag)}`, `sourceCommit: ${commit}`, 'documentationSnapshot: true', `documentationArchive: ${KIND}`, '---', ''];
     const release = {
-      name: source.name, version: tag, commit, repository: source.repository, verifiedOn: today, archive: true, archiveKind: KIND,
+      name: source.name, version: tag, commit, repository: source.repository, verifiedOn: checkedOn, archive: true, archiveKind: KIND,
       supportStatus: `Archived tag ${tag}, generated from the repository; superseded by ${supersededBy}.`,
       archiveNote: `Archived ${tag}: generated from the repository at this tag (manifest, history and README), not a reviewed guide.`,
       ...(composer?.require ? { composerRequirements: composer.require } : {}),
-      ...(listed?.source?.reference === commit ? { distribution: { registry: 'Packagist', version: listed.version, sourceReference: listed.source.reference, distReference: listed.dist?.reference || null, url: `https://repo.packagist.org/p2/${source.name}.json`, verifiedOn: today } } : {}),
+      ...(listed?.source?.reference === commit ? { distribution: { registry: 'Packagist', version: listed.version, sourceReference: listed.source.reference, distReference: listed.dist?.reference || null, url: `https://repo.packagist.org/p2/${source.name}.json`, verifiedOn: checkedOn } } : {}),
       route, pages: [{ source: file, file, currentRoute: source.route, route, title }],
     };
     const declared = [].concat(composer?.license || npm?.license || []).join(' OR ');
@@ -226,10 +213,17 @@ for (const item of generated) {
 }
 if (check) { if (drift) process.exitCode = 1; else console.log(`Archive pages: ${generated.length} tag pages match their tagged sources.`); process.exit(); }
 // Remove archive pages that no longer correspond to an undocumented tag.
-for (const release of registry.releases.filter(release => release.archiveKind === KIND)) {
+const stale = release => release.archiveKind === KIND && (!only || release.name === only);
+for (const release of registry.releases.filter(stale)) {
   if (!generated.some(item => item.release.route === release.route)) rmSync(resolve(root, dirname(release.pages[0].file)), { recursive: true, force: true });
 }
-registry.releases = [...keep, ...generated.map(item => item.release)];
+if (only) {
+  // Existing entries stay in place, so the registry diff shows only this project.
+  const pending = new Map(generated.map(item => [item.release.route, item.release]));
+  const take = route => { const release = pending.get(route); pending.delete(route); return release; };
+  registry.releases = registry.releases.flatMap(release => stale(release) ? take(release.route) || [] : [release]);
+  registry.releases.push(...pending.values());
+} else registry.releases = [...keep, ...generated.map(item => item.release)];
 writeFileSync(versionsPath, JSON.stringify(registry, null, 2) + '\n');
 for (const item of generated) {
   const trust = item.source.trust;
