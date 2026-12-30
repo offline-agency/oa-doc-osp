@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "note": "Last known public figures. The browser refreshes downloads and stars; \"latest\" newer than the documented release shows the delay notice. Downloads above 1000 were recorded rounded. null means unknown and is never displayed.",
+  "collectedOn": "2026-12-29",
+  "packages": {
+    "laravel-cart": {
+      "latest": "4.3.0",
+      "releasedOn": "2026-12-24",
+      "downloads": 2000,
+      "stars": 2
+    },
+    "laravel-webex": {
+      "latest": "2.0.0",
+      "releasedOn": "2026-10-13",
+      "downloads": 188,
+      "stars": 2
+    },
+    "laravel-fatture-in-cloud-v2": {
+      "latest": "3.0.1",
+      "releasedOn": "2026-04-02",
+      "downloads": 5000,
+      "stars": 4
+    },
+    "laravel-aruba-sms": {
+      "latest": "1.1.0",
+      "releasedOn": "2026-04-07",
+      "downloads": 299,
+      "stars": null
+    },
+    "laravel-mongo-auto-sync": {
+      "latest": "v4.6.0",
+      "releasedOn": "2026-12-16",
+      "downloads": 719,
+      "stars": 16
+    },
+    "laravel-bank-of-italy": {
+      "latest": "1.0.1",
+      "releasedOn": "2025-04-09",
+      "downloads": 24,
+      "stars": null
+    },
+    "odps-validator": {
+      "latest": "1.0.1",
+      "releasedOn": "2025-05-20",
+      "downloads": null,
+      "stars": null
+    },
+    "vue3-burger-menu": {
+      "latest": "1.1.2",
+      "releasedOn": "2023-02-07",
+      "downloads": null,
+      "stars": null
+    },
+    "spid-laravel-trentino": {
+      "latest": "v3.0.0",
+      "releasedOn": "2026-12-16",
+      "downloads": 55,
+      "stars": null
+    },
+    "filament-spid": {
+      "latest": "1.0.0",
+      "releasedOn": "2026-10-16",
+      "downloads": 78,
+      "stars": 1
+    },
+    "laravel-email-chef": {
+      "latest": "2.0.0",
+      "releasedOn": "2026-04-07",
+      "downloads": 302,
+      "stars": null
+    },
+    "image-puzzle": {
+      "latest": "1.0.0",
+      "releasedOn": "2026-02-02",
+      "downloads": 5,
+      "stars": null
+    },
+    "pgr_dmmsy": {
+      "latest": "v0.1.0",
+      "releasedOn": "2026-03-01",
+      "downloads": null,
+      "stars": null
+    }
+  }
+}

@@ -2,11 +2,9 @@ import '@fontsource-variable/roboto/wght.css'
 import '@fontsource-variable/roboto/wght-italic.css'
 import '@fontsource-variable/roboto-mono/wght.css'
 import { onMounted } from 'vue'
-import { defineClientConfig, onContentUpdated, resolvers } from 'vuepress/client'
+import { defineClientConfig, resolvers } from 'vuepress/client'
 import Layout from './layouts/Layout.vue'
-function labelSearch() {
-  document.querySelectorAll('.search-box input[type="search"]').forEach(input => input.setAttribute('aria-label', 'Search documentation'))
-}
+import NotFound from './layouts/NotFound.vue'
 // Copy buttons are rendered with each code block; one delegated listener copies the block's code.
 function copyCode(event) {
   const button = event.target.closest?.('.copy-code')
@@ -19,9 +17,8 @@ function copyCode(event) {
 const defaultHeadTitle = resolvers.resolvePageHeadTitle
 resolvers.resolvePageHeadTitle = (page, site) => page.headTitle || defaultHeadTitle(page, site)
 export default defineClientConfig({
-  layouts: { Layout },
+  layouts: { Layout, NotFound },
   setup() {
-    onMounted(() => { labelSearch(); document.addEventListener('click', copyCode) })
-    onContentUpdated(labelSearch)
+    onMounted(() => { document.addEventListener('click', copyCode) })
   },
 })

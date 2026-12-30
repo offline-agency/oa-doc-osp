@@ -250,7 +250,17 @@
         "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php",
-        "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts"
+        "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts",
+        "topic": "Payments",
+        "contact": "Building a shop on Laravel?",
+        "news": {
+          "version": "4.3.0",
+          "text": "PHP 8.6 support, with Laravel 13."
+        },
+        "upgrade": {
+          "from": "an earlier version",
+          "target": "/laravel-cart/v4/upgrading/"
+        }
       },
       "documentation": {
         "strategy": "compatibility",
@@ -834,7 +844,13 @@
         "details": "Webex Meetings and Messaging APIs with per-request bearer tokens, typed results and guarded pagination.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Building with Webex on Laravel?",
+        "upgrade": {
+          "from": "1.x",
+          "target": "#upgrading-from-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1151,7 +1167,14 @@
         "requirements": "API v2",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Payments",
+        "contact": "Connecting your software to Fatture in Cloud?",
+        "upgrade": {
+          "from": "1.x or 2.x",
+          "target": "#upgrading-from-older-releases"
+        },
+        "replaces": "offline-agency/laravel-fatture-in-cloud"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1367,7 +1390,9 @@
         "details": "Aruba SMS notification channel, message builder, sandbox mode and credit monitoring.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Sending SMS from a Laravel application?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1590,7 +1615,17 @@
         "requirements": "Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Building on Laravel and MongoDB?",
+        "news": {
+          "version": "v4.6.0",
+          "text": "Experimental nested targets, off by default."
+        },
+        "upgrade": {
+          "from": "3.x",
+          "target": "#upgrade-from-3-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-12-29",
@@ -2027,7 +2062,8 @@
         "details": "Wrapper for API v1, retired by the provider from 31 January 2023. Migration reference only; use the API v2 guide for new work.",
         "category": "Legacy",
         "maintenanceStatus": "legacy",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Payments"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2318,7 +2354,8 @@
         "requirements": "Laravel 11 / 12 · pre-1.0",
         "category": "Legacy",
         "maintenanceStatus": "legacy",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data"
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -2432,7 +2469,9 @@
         "details": "Bank of Italy exchange-rate data through the released CSV API wrapper, with explicit query and error handling.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Working with exchange rates in Laravel?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2538,7 +2577,9 @@
         "requirements": "Source release",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Data",
+        "contact": "Working with open data products?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2672,7 +2713,9 @@
         "requirements": "Evaluation only",
         "category": "Current projects",
         "maintenanceStatus": "next",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Payments",
+        "contact": "Taking payments in a Vue 3 app?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2785,7 +2828,9 @@
         "requirements": "GitHub release",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Interface",
+        "contact": "Building an interface with Vue 3?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2965,7 +3010,13 @@
         "details": "Laravel login through AAC Trentino OpenID Connect, with PKCE, SPID level checks and tamper-evident logs.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Sign-in",
+        "contact": "Adding SPID login in Trentino?",
+        "upgrade": {
+          "from": "2.x",
+          "target": "#upgrade-from-2-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-12-29",
@@ -3109,7 +3160,13 @@
         "requirements": "Filament 3–5 · Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Sign-in",
+        "contact": "Adding SPID to a Filament panel?",
+        "upgrade": {
+          "from": "0.1.x",
+          "target": "#upgrading-from-0-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -3285,7 +3342,13 @@
         "requirements": "Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Connecting Laravel to EmailChef?",
+        "upgrade": {
+          "from": "1.x",
+          "target": "#upgrading-from-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -3437,7 +3500,9 @@
         "requirements": "PHP 8.4+ · ext-gd",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Interface",
+        "contact": "Processing images in PHP?"
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -3631,7 +3696,9 @@
         "requirements": "Research use",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "postgresql"
+        "ecosystem": "postgresql",
+        "topic": "Data",
+        "contact": "Building routing on PostgreSQL?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",

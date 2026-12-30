@@ -250,8 +250,7 @@ work:
     logo: /images/work/urbanspaces-logo.png
     text: >-
       One web application that brings together topographic, cadastral, address
-      and planning data. Its product site reports 100+ municipalities and 1000+
-      users.
+      and planning data.
     tags:
       - Cadastre
       - Urban planning certificates

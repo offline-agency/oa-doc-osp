@@ -1,19 +1,33 @@
 <script setup>
-import { computed, ref, onMounted } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { usePageData, useRoute } from 'vuepress/client'
-// Version-specific notices shown above the page content.
+import ExternalLink from './ExternalLink.vue'
+// One notice about the version being read, plus the missing-topic message after a version change.
 const page = usePageData()
 const route = useRoute()
 const hydrated = ref(false)
 onMounted(() => { hydrated.value = true })
 const version = computed(() => page.value.documentationVersion)
+const view = computed(() => page.value.packageView)
 const missingTopic = computed(() => hydrated.value ? route.query['missing-topic'] : null)
-const showCurrent = computed(() => version.value?.snapshot && version.value.currentRoute && version.value.currentRoute !== version.value.selected)
+const currentRoute = computed(() => version.value?.currentRoute && version.value.currentRoute !== version.value.selected ? version.value.currentRoute : null)
+const currentVersion = computed(() => {
+  const label = page.value.versionGroups?.find(group => group.name === 'Current')?.options[0]?.label
+  return label && label !== view.value?.version ? `, ${label}` : ''
+})
+const message = computed(() => {
+  const v = version.value
+  if (!v?.snapshot) return null
+  if (v.archive) return v.archiveNote
+  if (v.channel === 'next') return `Unreleased. This guide follows commit ${v.commit.slice(0, 7)} and can change.`
+  if (!currentRoute.value) return null
+  return view.value?.state === 'previous' ? `You are reading the ${view.value.version} guide.` : `Permanent page for ${view.value?.version || v.version}.`
+})
 </script>
 <template>
-  <div v-if="version && (missingTopic || version.archive || showCurrent)" class="version-notices">
-    <p v-if="missingTopic" class="version-notice" role="status">The topic “{{ missingTopic }}” is unavailable in this documentation version. Showing its overview.</p>
-    <p v-if="version.archive" class="version-notice archive-notice">{{ version.archiveNote }}</p>
-    <p v-if="showCurrent" class="version-notice">{{ version.supportStatus || 'You are reading an older documentation line.' }} <a :href="version.currentRoute">Read the current documentation</a></p>
+  <div v-if="missingTopic || message || view?.behind" class="version-notices">
+    <p v-if="missingTopic" class="version-notice" role="status">“{{ missingTopic }}” is not covered in this version. This is its overview.</p>
+    <p v-if="view?.behind" class="version-notice behind"><strong>{{ view.latest }} is out.</strong> This guide still describes {{ view.version }}. <ExternalLink :href="view.changes">See what changed</ExternalLink></p>
+    <p v-if="message" class="version-notice"><strong>{{ message }}</strong> <a v-if="currentRoute" :href="currentRoute">Go to the current guide{{ currentVersion }}</a></p>
   </div>
 </template>

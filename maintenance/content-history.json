@@ -4,8 +4,8 @@
   "pages": {
     "/": {
       "file": "README.md",
-      "sha256": "0415f8bc28b7a82b257fb3b6d41413c8c56f0422b5ed331b79d1435c34be6153",
-      "changedOn": "2026-12-29"
+      "sha256": "4e1f8ab8faab3e02a1c1d096ff61490b1d9c7c82fbb5cdef9c283ca0e924b3be",
+      "changedOn": "2026-12-30"
     },
     "/open-source-philosophy/": {
       "file": "open-source-philosophy.md",

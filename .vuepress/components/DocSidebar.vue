@@ -1,51 +1,57 @@
 <script setup>
-import { computed, ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { RouteLink, usePageData, useRoute, withBase } from 'vuepress/client'
 import DocumentationVersion from './DocumentationVersion.vue'
-// Pages of the current documentation line, with the open page's headings and scroll-spy.
+import PageHeadings from './PageHeadings.vue'
+import UiIcon from './UiIcon.vue'
+// Package, version and sections. On phones the sections become a bar that stays in view while reading.
+const props = defineProps({ headings: { type: Array, required: true }, active: String, section: Object, separate: Boolean })
 const page = usePageData()
 const route = useRoute()
-const active = ref('')
-const pages = computed(() => page.value.docNav || [])
-const isCurrent = link => link === route.path
-const headings = computed(() => (page.value.headers || []).flatMap(header => [header, ...(header.children || [])]).filter(header => header.level <= 3))
-function spy() {
-  let id = ''
-  for (const header of headings.value) {
-    const node = document.getElementById(header.slug)
-    if (node && node.getBoundingClientRect().top < 110) id = header.slug
-  }
-  active.value = id
-}
-onMounted(() => { window.addEventListener('scroll', spy, { passive: true }); spy() })
-onBeforeUnmount(() => window.removeEventListener('scroll', spy))
-watch(() => route.path, () => nextTick(spy))
+const open = ref(false)
+const bar = ref(null)
+const nav = ref(null)
+const groups = computed(() => page.value.navGroups || [])
+const view = computed(() => page.value.packageView)
+const current = computed(() => groups.value.flatMap(group => group.pages).find(item => item.link === route.path))
+const barText = computed(() => props.section?.title || current.value?.text || '')
+function close(event) { open.value = false; if (event?.type === 'keydown') bar.value?.focus() }
+watch(() => route.fullPath, () => { open.value = false })
+// Keeps the current entry in view inside the side column, without moving the page.
+watch(() => [props.section?.slug, route.path], () => nextTick(() => {
+  const panel = nav.value?.closest('.doc-side'), item = nav.value?.querySelector('.active, .current')
+  if (!panel || !item || panel.scrollHeight <= panel.clientHeight) return
+  const box = panel.getBoundingClientRect(), row = item.getBoundingClientRect()
+  if (row.top < box.top + 16) panel.scrollTop -= box.top + 16 - row.top
+  else if (row.bottom > box.bottom - 16) panel.scrollTop += row.bottom - box.bottom + 16
+}))
 </script>
 <template>
-  <aside id="doc-sidebar" class="doc-sidebar" aria-label="Documentation">
-    <div class="doc-sidebar-head">
+  <aside class="doc-side" aria-label="Documentation">
+    <div class="doc-side-head">
       <a class="all-projects" :href="withBase('/')">← All projects</a>
-      <DocumentationVersion />
+      <template v-if="view">
+        <strong class="package-name">{{ view.name }}</strong>
+        <DocumentationVersion />
+        <a v-if="view.upgrade && view.state === 'current'" class="upgrade-link" :href="view.upgrade.local && page.projectFacts ? view.upgrade.local : view.upgrade.href">Upgrade from {{ view.upgrade.from }}</a>
+      </template>
     </div>
-    <nav class="doc-nav" aria-label="Pages">
-      <template v-if="pages.length">
-        <template v-for="item in pages" :key="item.link">
-          <RouteLink class="doc-nav-item" :class="{ current: isCurrent(item.link) }" :to="item.link" :aria-current="isCurrent(item.link) ? 'page' : null">{{ item.text }}</RouteLink>
-          <template v-if="isCurrent(item.link)">
-            <RouteLink v-for="header in headings" :key="header.slug" class="doc-nav-item heading" :class="['level-' + header.level, { active: active === header.slug }]" :to="item.link + '#' + header.slug">{{ header.title }}</RouteLink>
+    <div v-if="groups.length || headings.length" ref="nav" class="doc-sections" :class="{ open }" @keydown.escape="close">
+      <button ref="bar" type="button" class="section-bar" aria-controls="doc-section-list" :aria-expanded="open ? 'true' : 'false'" @click="open = !open">
+        <span>{{ groups.length && !section ? 'Pages' : 'On this page' }}</span><strong>{{ barText }}</strong><UiIcon name="down" :size="18" />
+      </button>
+      <div id="doc-section-list" class="section-list">
+        <nav v-if="groups.length" class="page-groups" aria-label="Pages">
+          <template v-for="group in groups" :key="group.title">
+            <p class="side-title">{{ group.title || 'Pages' }}</p>
+            <ul><li v-for="item in group.pages" :key="item.link"><RouteLink :to="item.link" :class="{ current: item.link === route.path }" :aria-current="item.link === route.path ? 'page' : null">{{ item.text }}</RouteLink></li></ul>
           </template>
-        </template>
-      </template>
-      <template v-else>
-        <a v-for="header in headings" :key="header.slug" class="doc-nav-item heading" :class="['level-' + header.level, { active: active === header.slug }]" :href="'#' + header.slug">{{ header.title }}</a>
-      </template>
-    </nav>
-    <nav class="drawer-site-links" aria-label="Site links">
-      <a :href="withBase('/#current')">Projects</a>
-      <a :href="withBase('/#legacy')">Legacy</a>
-      <a :href="withBase('/open-source-philosophy/')">Open source</a>
-      <a href="https://github.com/offline-agency">GitHub ↗</a>
-      <a href="https://offlineagency.it">offlineagency.it ↗</a>
-    </nav>
+        </nav>
+        <nav v-if="headings.length" :class="{ 'only-small': separate }" aria-label="On this page">
+          <p class="side-title">On this page</p>
+          <PageHeadings :headings="headings" :active="active" :section="section?.slug" @click="open = false" />
+        </nav>
+      </div>
+    </div>
   </aside>
 </template>
