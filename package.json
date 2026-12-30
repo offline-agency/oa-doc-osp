@@ -20,14 +20,16 @@
   "license": "ISC",
   "homepage": "https://docs.offlineagency.com/",
   "devDependencies": {
+    "@fontsource-variable/roboto": "6.0.1",
+    "@fontsource-variable/roboto-mono": "6.0.1",
     "vuepress": "2.0.0-rc.31",
     "@vuepress/bundler-vite": "2.0.0-rc.31",
     "@vuepress/theme-default": "2.0.0-rc.137",
     "@vuepress/plugin-search": "2.0.0-rc.137",
     "@vuepress/plugin-markdown-container": "2.0.0-rc.137",
     "markdown-it-footnote": "4.0.0",
-    "vue": "3.5.44",
-    "sass": "1.105.0",
+    "vue": "3.5.46",
+    "sass": "1.108.2",
     "gray-matter": "4.0.3"
   },
   "private": true,
