@@ -10,6 +10,7 @@ const crumbs = computed(() => (page.value.breadcrumbs || []).map(item => ({ ...i
     <ol>
       <li v-for="(item, index) in crumbs" :key="item.url">
         <span v-if="index === crumbs.length - 1" aria-current="page">{{ item.name }}</span>
+        <span v-else-if="item.otherVersion">{{ item.name }}</span>
         <a v-else :href="item.path">{{ item.name }}</a>
       </li>
     </ol>

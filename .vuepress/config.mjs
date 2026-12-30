@@ -10,8 +10,8 @@ import { markdownContainerPlugin } from '@vuepress/plugin-markdown-container'
 import footnote from 'markdown-it-footnote'
 import { pagePolicy } from '../scripts/site-publication.mjs'
 import { catalog } from '../scripts/catalog.mjs'
-import { groupedNav, homeProjects, installCommand, markdownCopy, packageView, versionGroups } from '../scripts/package-view.mjs'
-import { headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
+import { groupedNav, homeProjects, installCommand, isLastOfLine, laravelRange, markdownCopy, packageView, versionGroups } from '../scripts/package-view.mjs'
+import { baseTitle, headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
 
 const require = createRequire(import.meta.url)
 const { versionContext } = require('../scripts/documentation-versions.cjs')
@@ -57,7 +57,12 @@ const publication = {
     const meta = { route, title: page.title, frontmatter: page.frontmatter }
     const title = headTitle(meta, context, versions.releases, sources.packages)
     const description = page.frontmatter.description || siteDescription
-    const crumbs = breadcrumbs(meta, context, versions.releases)
+    // Sidebar pages for the documentation layout; breadcrumbs reuse their short names.
+    const key = Object.keys(sidebars).filter(prefix => route.startsWith(prefix)).sort((a, b) => b.length - a.length)[0]
+    page.data.docNav = key && sidebars[key].length > 1 ? sidebars[key] : null
+    page.data.navGroups = groupedNav(key, page.data.docNav)
+    const label = page.data.navGroups?.flatMap(group => group.pages).find(item => item.link === route)?.text
+    const crumbs = breadcrumbs({ ...meta, label: label && baseTitle(label) }, context, versions.releases, sources.packages)
     const facts = projectFacts(route, context, versions.releases, sources.packages, history)
     const release = context?.snapshot ? releaseFor(route, versions.releases) : null
     const source = release && sources.packages.find(item => item.name === release.name)
@@ -65,13 +70,16 @@ const publication = {
     page.data.breadcrumbs = crumbs
     page.data.projectFacts = facts
     page.data.heading = page.markdownEnv.pageHeading || null
-    // Sidebar pages, edit target and revision date for the documentation layout.
-    const key = Object.keys(sidebars).filter(prefix => route.startsWith(prefix)).sort((a, b) => b.length - a.length)[0]
-    page.data.docNav = key && sidebars[key].length > 1 ? sidebars[key] : null
-    page.data.navGroups = groupedNav(key, page.data.docNav)
+    // Versions, package column, edit target and revision date for the documentation layout.
     page.data.versionGroups = versionGroups(context, versions.releases)
     const view = packageView(context, sources.packages, signals, builtAt)
-    page.data.packageView = view && { ...view, install: facts && ['current', 'previous'].includes(view.state) ? installCommand(page.content, `offline-agency/${view.name}`) : null }
+    page.data.packageView = view && {
+      ...view, laravel: view.state === 'previous' ? laravelRange(facts?.laravel) : facts?.laravel?.join(' / ') || null,
+      lastOfLine: view.state === 'previous' && isLastOfLine(active.name, context.version, versions.releases),
+      // Generated archive pages state the commit date in their release table.
+      date: view.state === 'archive' ? page.content.match(/^\| Commit date \| (\d{4}-\d{2}-\d{2}) \|$/m)?.[1] || null : null,
+      install: facts && ['current', 'previous'].includes(view.state) ? installCommand(page.content, `offline-agency/${view.name}`) : null,
+    }
     if (route === '/') page.data.homeProjects = homeProjects(catalog(sources.packages).projects, sources.packages, versions.releases, signals, builtAt)
     const releasePage = release?.pages.find(item => item.route === route)
     page.data.editPath = releasePage ? (release.commit === source?.commit ? releasePage.source : releasePage.file) : page.filePathRelative

@@ -34,14 +34,21 @@ export function headTitle({ route, title, frontmatter = {} }, context, releases,
   return `${baseTitle(title)} — ${packageName(release, context)} | ${brand}`;
 }
 
-export function breadcrumbs({ route, title }, context, releases) {
+// The version is its own step on older releases; the package step then points to the current guide.
+export function breadcrumbs({ route, title, label }, context, releases, sources = []) {
   if (route === '/' || route === '/404.html') return [];
   const items = [{ name: 'Docs', url: `${origin}/` }];
   const release = context?.snapshot && releaseFor(route, releases);
+  const source = sources.find(item => item.name === (release?.name || `offline-agency/${context?.package}`));
+  // "Fatture in Cloud API v1 — historical integration": the status tag already says the second part.
+  const short = name => source?.catalog ? name.split(' — ')[0] : name;
   if (release) {
-    items.push({ name: packageName(release, context), url: origin + release.route });
-    if (release.route !== route) items.push({ name: baseTitle(title), url: origin + route });
-  } else items.push({ name: baseTitle(title), url: origin + route });
+    const name = short(baseTitle(release.pages[0].title));
+    const current = context.channel === 'next' || source && source.selectedTag === release.version && source.commit === release.commit;
+    if (current) items.push({ name, url: origin + release.route });
+    else items.push({ name, url: origin + (source?.route || release.route), otherVersion: true }, { name: /^\d/.test(release.version) ? `v${release.version}` : release.version, url: origin + release.route });
+    if (release.route !== route) items.push({ name: label || baseTitle(title), url: origin + route });
+  } else items.push({ name: short(baseTitle(title)), url: origin + route });
   return items;
 }
 

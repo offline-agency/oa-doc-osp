@@ -21,7 +21,9 @@ const projects = computed(() => (page.value.homeProjects || []).map(project => (
   ...project, downloads: live.downloads[project.name] ?? project.downloads ?? 0, stars: live.stars[project.name] ?? project.stars ?? 0,
 })))
 const topics = computed(() => [...new Set(projects.value.map(project => project.topic))].sort())
+const placeholder = ref('Search by name or feature, e.g. invoice, sms, vue')
 onMounted(() => {
+  if (window.matchMedia('(max-width: 719px)').matches) placeholder.value = 'Search by name or feature'
   for (const project of page.value.homeProjects || []) {
     if (project.packagist) downloads(project.packagist).then(total => { if (typeof total === 'number') live.downloads[project.name] = total })
     if (project.github) repository(project.github).then(repo => { if (typeof repo?.stars === 'number') live.stars[project.name] = repo.stars })
@@ -38,7 +40,7 @@ const awards = computed(() => {
   return result
 })
 const order = {
-  highlights: (a, b) => !!awards.value[b.name] - !!awards.value[a.name] || b.downloads - a.downloads,
+  highlights: (a, b) => !!awards.value[b.name] - !!awards.value[a.name] || b.downloads - a.downloads || a.name.localeCompare(b.name),
   downloads: (a, b) => b.downloads - a.downloads,
   stars: (a, b) => b.stars - a.stars || b.downloads - a.downloads,
   release: (a, b) => (b.releasedOn || '').localeCompare(a.releasedOn || ''),
@@ -71,7 +73,7 @@ const hasSignals = project => project.downloads || project.stars || project.rece
         <label class="search-field home-search">
           <UiIcon name="search" />
           <span class="visually-hidden">Search projects</span>
-          <input v-model="query" type="search" placeholder="Search by name or feature, e.g. invoice, sms, vue" autocomplete="off">
+          <input v-model="query" type="search" :placeholder="placeholder" autocomplete="off">
         </label>
       </div>
     </header>

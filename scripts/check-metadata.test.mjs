@@ -55,7 +55,10 @@ test('titles name the package line and never repeat the site suffix', () => {
   assert.equal(headTitle({ route: '/x/', title: 'Page', frontmatter: { seoTitle: 'Custom' } }, null, releases), 'Custom | OFFLINE Agency');
 });
 test('breadcrumbs follow the package line', () => {
-  assert.deepEqual(breadcrumbs({ route: '/laravel-cart/4.0.3/upgrading/', title: 'Upgrade guide — 4.0.3' }, archive, releases).map(item => item.name), ['Docs', 'Laravel Cart 4.0.3 archive', 'Upgrade guide']);
+  assert.deepEqual(breadcrumbs({ route: '/laravel-cart/4.0.3/upgrading/', title: 'Upgrade guide — 4.0.3' }, archive, releases).map(item => item.name), ['Docs', 'Laravel Cart', 'v4.0.3', 'Upgrade guide']);
+  const pinned = [{ name: 'offline-agency/laravel-cart', route: '/laravel-cart/', selectedTag: '4.1.0', catalog: {} }];
+  assert.deepEqual(breadcrumbs({ route: '/laravel-cart/v4/coupons/', title: 'Coupons — v4 · 4.1.0', label: 'Coupons' }, current, releases, pinned).map(item => item.name), ['Docs', 'Laravel Cart v4', 'Coupons']);
+  assert.deepEqual(breadcrumbs({ route: '/laravel-cart/4.0.3/', title: 'Laravel Cart' }, archive, releases, pinned).map(item => item.url), ['/', '/laravel-cart/', '/laravel-cart/4.0.3/'].map(path => origin + path));
   assert.deepEqual(breadcrumbs({ route: '/' }, null, releases), []);
 });
 test('version suffixes are stripped from base titles', () => {

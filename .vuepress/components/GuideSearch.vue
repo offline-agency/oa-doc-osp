@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref, onBeforeUnmount, onMounted, watch } from 'vue'
+import { computed, nextTick, ref, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute, useRouteLocale, useRouter, withBase } from 'vuepress/client'
 import { useSearchIndex, useSearchSuggestions, useSuggestionsFocus } from '@vuepress/plugin-search/client'
 import { baseTitle } from '../../scripts/site-metadata.mjs'
@@ -23,8 +23,9 @@ const results = computed(() => suggestions.value.map(item => {
 const shown = computed(() => open.value && !!query.value.trim())
 const count = computed(() => {
   const total = results.value.length
-  return total === LIMIT ? `First ${LIMIT} results` : total ? `${total} result${total === 1 ? '' : 's'}` : `No guide mentions “${query.value.trim()}”.`
+  return total === LIMIT ? `First ${LIMIT} results` : total ? `${total} result${total === 1 ? '' : 's'}` : `No guide matches “${query.value.trim()}”.`
 })
+function clear() { query.value = ''; input.value?.focus() }
 function go(link) { open.value = false; query.value = ''; router.push(link) }
 function onKeydown(event) {
   if (event.key === 'Escape') { if (shown.value) event.stopPropagation(); open.value = false }
@@ -41,6 +42,7 @@ function shortcut(event) {
 }
 onMounted(() => document.addEventListener('keydown', shortcut))
 onBeforeUnmount(() => document.removeEventListener('keydown', shortcut))
+watch(focusIndex, index => nextTick(() => { if (shown.value) document.getElementById(`guide-result-${index}`)?.scrollIntoView({ block: 'nearest' }) }))
 watch(query, () => { focusIndex.value = 0; open.value = true })
 watch(() => route.path, () => { open.value = false })
 defineExpose({ focus: () => input.value?.focus() })
@@ -53,8 +55,9 @@ defineExpose({ focus: () => input.value?.focus() })
       <input ref="input" v-model="query" type="search" placeholder="Search the guides" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="guide-search-results"
              :aria-expanded="shown ? 'true' : 'false'" :aria-activedescendant="shown && results.length ? `guide-result-${focusIndex}` : undefined" @focus="open = true" @keydown="onKeydown">
     </label>
+    <p class="visually-hidden" role="status">{{ shown ? count : '' }}</p>
     <div v-show="shown" class="search-panel">
-      <p class="search-count" role="status">{{ shown ? count : '' }}</p>
+      <p class="search-count" :class="{ none: !results.length }" aria-hidden="true">{{ shown ? count : '' }}</p>
       <ul id="guide-search-results" role="listbox" aria-label="Guides">
         <li v-for="(item, i) in results" :id="`guide-result-${i}`" :key="item.link" role="option" :aria-selected="i === focusIndex ? 'true' : 'false'">
           <a :href="withBase(item.link)" tabindex="-1" @mouseenter="focusIndex = i" @mousedown.prevent @click.exact.prevent="go(item.link)">
@@ -63,7 +66,7 @@ defineExpose({ focus: () => input.value?.focus() })
           </a>
         </li>
       </ul>
-      <p v-if="shown && !results.length" class="search-empty">Try a package name or a shorter word, or <a :href="withBase('/')">browse all projects</a>.</p>
+      <p v-if="shown && !results.length" class="search-empty">Search covers titles, headings and descriptions of the guides. <button type="button" class="link-button" @click="clear">Clear search</button></p>
     </div>
   </form>
 </template>
