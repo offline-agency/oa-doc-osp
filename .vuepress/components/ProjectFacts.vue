@@ -1,8 +1,10 @@
 <script setup>
 import { computed } from 'vue'
-import { usePageData } from 'vuepress/client'
+import { usePageData, usePageFrontmatter } from 'vuepress/client'
 // Verified repository facts for a package overview; unavailable items stay explicit.
 const page = usePageData()
+const frontmatter = usePageFrontmatter()
+const imported = computed(() => !!frontmatter.value.importedFrom)
 const facts = computed(() => page.value.projectFacts)
 const support = computed(() => { const v = page.value.documentationVersion; return [v?.preOne && `Pre-1.0 compatibility line ${v.key}.`, v?.supportStatus].filter(Boolean).join(' ') })
 </script>
@@ -52,7 +54,7 @@ const support = computed(() => { const v = page.value.documentationVersion; retu
       <div>
         <dt>Automated checks</dt>
         <dd>
-          <template v-if="facts.ciResult"><a v-if="facts.ciResult.url" :href="facts.ciResult.url">{{ facts.ciResult.summary }}</a><template v-else>{{ facts.ciResult.summary }}</template> (checked {{ facts.ciResult.checkedOn }})</template>
+          <template v-if="facts.ciResult"><a v-if="facts.ciResult.url" :href="facts.ciResult.url">{{ facts.ciResult.summary }}</a><template v-else>{{ facts.ciResult.summary }}</template><template v-if="!imported"> (checked {{ facts.ciResult.checkedOn }})</template></template>
           <template v-else-if="facts.workflows"><a :href="facts.workflows">Workflow definitions</a>; results not checked for this documentation</template>
           <template v-else>No workflow definitions in the documented source</template>
         </dd>
@@ -64,7 +66,7 @@ const support = computed(() => { const v = page.value.documentationVersion; retu
       <div>
         <dt>This page</dt>
         <dd>
-          <template v-if="facts.revisedOn">Content revised {{ facts.revisedOn }} · </template>facts verified {{ facts.verifiedOn }} ·
+          <template v-if="facts.revisedOn">Content revised {{ facts.revisedOn }} · </template><template v-if="imported">Imported from {{ page.packageView?.version }}</template><template v-else>facts verified {{ facts.verifiedOn }}</template> ·
           <a href="https://github.com/offline-agency/oa-doc-osp/issues">Report a documentation issue</a>
         </dd>
       </div>

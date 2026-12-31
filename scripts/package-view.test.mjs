@@ -3,13 +3,15 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { catalog } from './catalog.mjs';
-import { groupedNav, homeProjects, installCommand, isBehind, isLastOfLine, isRecent, laravelRange, lineOf, markdownCopy, packageView, validateRelations, versionGroups } from './package-view.mjs';
+import { groupedNav, homeProjects, installCommand, isBehind, isLastOfLine, isRecent, laravelRange, lineOf, markdownCopy, packageView, validateRelations, versionGroups, versionLabel } from './package-view.mjs';
 const { versionContext } = createRequire(import.meta.url)('./documentation-versions.cjs');
 const read = file => JSON.parse(readFileSync(new URL(`../maintenance/${file}`, import.meta.url)));
 const { releases } = read('documentation-versions.json'), { packages } = read('package-sources.json'), signals = read('package-signals.json');
-// Fixed figures: a refresh of the real file must never break these tests.
-const fixed = structuredClone(signals); Object.assign(fixed.packages['laravel-mongo-auto-sync'], { latest: packages.find(item => item.name === 'offline-agency/laravel-mongo-auto-sync').selectedTag, releasedOn: '2026-12-16' });
-const view = (route, extra = fixed) => packageView(versionContext(route, releases, packages), packages, extra, Date.parse('2026-12-30'));
+// Fixed figures, a release behind nothing and one news: refreshing the registries or publishing a release must not break these tests.
+const mongo = 'offline-agency/laravel-mongo-auto-sync', sources = structuredClone(packages), pinned = sources.find(item => item.name === mongo);
+pinned.catalog.news = { version: pinned.selectedTag, text: 'Example.' };
+const fixed = structuredClone(signals); fixed.packages['laravel-mongo-auto-sync'] = { ...fixed.packages['laravel-mongo-auto-sync'], latest: pinned.selectedTag, releasedOn: '2026-12-16' };
+const view = (route, extra = fixed) => packageView(versionContext(route, releases, sources), sources, extra, Date.parse('2026-12-30'));
 
 test('versions are grouped once each, and the selected route is always offered', () => {
   for (const release of releases) for (const page of release.pages) {
@@ -19,14 +21,14 @@ test('versions are grouped once each, and the selected route is always offered',
   }
   const groups = versionGroups(versionContext('/laravel-mongo-auto-sync/', releases, packages), releases);
   assert.deepEqual(groups.map(group => group.name), ['Current', 'Previous', 'Archive']);
-  assert.deepEqual(groups[0].options.map(option => option.label), ['v4.6.0']);
+  assert.deepEqual(groups[0].options.map(option => option.label), [versionLabel(pinned.selectedTag)]);
 });
 test('a delay appears only when a newer stable release is known', () => {
   assert.equal(isBehind('v4.6.0', 'v4.7.0'), true);
   assert.equal(isBehind('v4.6.0', '4.6.0'), false);
   assert.equal(isBehind('v4.6.0', 'v5.0.0-beta.1'), false);
   assert.equal(isBehind('v4.6.0', undefined), false);
-  const newer = structuredClone(fixed); newer.packages['laravel-mongo-auto-sync'].latest = 'v4.7.0';
+  const newer = structuredClone(fixed); newer.packages['laravel-mongo-auto-sync'].latest = 'v99.0.0';
   assert.equal(view('/laravel-mongo-auto-sync/', newer).behind, true);
   assert.equal(view('/laravel-mongo-auto-sync/3.1.1/', newer).behind, false);
 });
@@ -51,6 +53,7 @@ test('grouped menu keeps every page', () => {
   const cart = releases.find(release => release.route === '/laravel-cart/v4/'), pages = [...cart.pages, { route: '/laravel-cart/v4/new-page/', title: 'New page' }].map(page => ({ text: page.title, link: page.route }));
   const groups = groupedNav('/laravel-cart/v4/', pages);
   assert.equal(groups.flatMap(group => group.pages).length, pages.length); assert.equal(groups.at(-1).title, 'More');
+  assert.equal(groupedNav('/laravel-cart/v5/', [{ text: 'Usage', link: '/laravel-cart/v5/usage/' }])[0].title, 'Start');
 });
 test('unknown relations, stale news and missing sections are reported', () => {
   const broken = [{ name: 'offline-agency/a', selectedTag: '2.0.0', catalog: { topic: 'Data', replaces: 'offline-agency/none', news: { version: '1.0.0' }, upgrade: { target: '#gone' } } }];
@@ -76,9 +79,9 @@ test('release lines and Laravel ranges', () => {
   assert.equal(laravelRange(['5', '6', '7', '8']), '5 to 8'); assert.equal(laravelRange(['12', '13']), '12 / 13'); assert.equal(laravelRange(['5', '7', '8']), '5 / 7 / 8'); assert.equal(laravelRange(null), null);
 });
 test('a delayed guide hides the news and shows the newer release date', () => {
-  const newer = structuredClone(fixed); Object.assign(newer.packages['laravel-mongo-auto-sync'], { latest: 'v4.7.0', releasedOn: '2026-12-29' });
+  const newer = structuredClone(fixed); Object.assign(newer.packages['laravel-mongo-auto-sync'], { latest: 'v99.0.0', releasedOn: '2026-12-29' });
   const delayed = view('/laravel-mongo-auto-sync/', newer);
-  assert.equal(delayed.news, null); assert.equal(delayed.latest, 'v4.7.0'); assert.equal(delayed.releasedOn, '2026-12-29');
+  assert.equal(delayed.news, null); assert.equal(delayed.latest, 'v99.0.0'); assert.equal(delayed.releasedOn, '2026-12-29');
 });
 test('the migration link of a replaced package reaches an existing section', () => {
   const { migrate } = view('/laravel-fatture-in-cloud/').replacedBy;

@@ -122,7 +122,7 @@ const GROUPS = {
   '/braintree-vue3/next/': [
     [null, { '': 'Overview', 'data-collector': 'Data Collector', 'getting-started': 'Getting Started', 'hosted-fields': 'Hosted Fields', installation: 'Installation', paypal: 'PayPal Checkout', 'three-d-secure': '3D Secure', venmo: 'Venmo', api: 'Public API source index', integration: 'Integration notes' }],
   ],
-  '/laravel-cart/v4/': [
+  '/laravel-cart/': [
     ['Start', { '': 'Overview', choosing: 'Choosing Laravel Cart', installation: 'Installation', configuration: 'Configuration', usage: 'Usage' }],
     ['Guides', { coupons: 'Coupons', 'money-and-tax': 'Money and tax', 'post-discount-tax': 'Post-discount tax', 'variants-and-wishlist': 'Variants and wishlist', authentication: 'Authentication and guests', 'api-and-mobile': 'API and mobile', integrations: 'Livewire and Inertia', 'redis-sessions': 'Redis sessions', testing: 'Testing' }],
     ['Reference', { reference: 'API reference', capabilities: 'Capability map', storage: 'Storage guarantees', 'product-identity': 'Product identity', performance: 'Measurements', alternatives: 'Alternatives', agents: 'Laravel Boost and agents' }],
@@ -131,7 +131,8 @@ const GROUPS = {
 };
 export function groupedNav(root, pages) {
   if (!pages) return null;
-  const groups = GROUPS[root];
+  // Groups belong to the package, so a new major keeps them: "/laravel-cart/v5/" uses "/laravel-cart/".
+  const groups = GROUPS[root] || GROUPS[root.replace(/v\d+\/$/, '')];
   if (!groups) return [{ title: null, pages: pages.length > 3 ? pages.map(page => page.link === root ? { ...page, text: 'Overview' } : page) : pages }];
   const topic = page => page.link.slice(root.length).replace(/\/$/, '');
   const listed = new Set(groups.flatMap(([, topics]) => Object.keys(topics)));

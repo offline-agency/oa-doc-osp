@@ -83,6 +83,9 @@ const publication = {
     if (route === '/') page.data.homeProjects = homeProjects(catalog(sources.packages).projects, sources.packages, versions.releases, signals, builtAt)
     const releasePage = release?.pages.find(item => item.route === route)
     page.data.editPath = releasePage ? (release.commit === source?.commit ? releasePage.source : releasePage.file) : page.filePathRelative
+    // Imported pages are corrected in the package, where the next release takes them from.
+    const imported = view?.state === 'current' && page.frontmatter.importedFrom
+    page.data.editUrl = imported ? `${active.repository}/edit/${active.defaultBranch}/${imported}` : page.data.editPath ? `https://github.com/offline-agency/oa-doc-osp/edit/master/${page.data.editPath}` : null
     page.data.revisedOn = history[route]?.changedOn || null
     page.data.headers = page.headers
     if (!policy.redirect && route !== '/404.html') {
