@@ -93,6 +93,23 @@ To **promote next**, first establish a real release and registry/source mapping,
 
 To **add a project**, add its verified source/distribution/status/catalog record, English root guide and optional deterministic importer, then run `docs:update --apply`. A package with no accessible authoritative evidence must remain an unverified status page, outside promoted cards. Record source/license gaps explicitly.
 
+### Publish a package release from its tag
+
+`scripts/publish-release.mjs` does the update above in one step. It checks the tag, its commit and the Packagist version before writing, and running it twice changes nothing:
+
+```bash
+node scripts/publish-release.mjs --package laravel-mongo-auto-sync --tag v4.6.1 --reference /path/to/complete/clone
+npm run docs:verify
+```
+
+It never commits, pushes or publishes: review the diff, including the sentences it lists because they still name the previous version. If it stops while writing, discard the changes and run it again.
+
+- **Guide written for this site:** it updates version, commit, links and install commands. It stops when the release changes a file that the guide links or records, because the text needs a review.
+- **Guide kept in the package:** set `documentation.importer` to `scripts/import-docs.mjs` and `documentation.docs.path` to its folder, such as `docs/v{major}`. `exclude`, `sitePages` and `additions` are optional and described at the top of `import-docs.mjs`. Imported pages carry `importedFrom`, so "Edit on GitHub" opens the file in the package and the page says "Imported from vX".
+- **New major:** it opens a new line and keeps the previous one online.
+
+Laravel Cart still uses its own importer, so the command refuses it for now. Legacy packages, `odps-validator`, `vue3-burger-menu`, `pgr_dmmsy` and `braintree-vue3` are updated by hand.
+
 The low-level `docs:version -- --package NAME --refresh` remains available for site-authored corrections and existing exact-tag guides; `node scripts/catalog.mjs` regenerates only homepage cards/categories while preserving other home fields and prose. `docs:check` rejects stale catalog/import/snapshot content. Historical corrections must use their own source version.
 
 ## Mixed project types and source references

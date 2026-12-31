@@ -6,6 +6,8 @@ import {createRequire} from 'node:module';
 import {pathToFileURL} from 'node:url';
 const require=createRequire(import.meta.url);
 const {documentationKey,selectStableLines}=require('./documentation-versions.cjs');
+// The common importer serves several packages; dedicated ones serve exactly one.
+const importerTarget=source=>source.documentation.importer==='scripts/import-docs.mjs'?['--package',source.name]:[];
 export function verifyPinnedReference(source,git) {
  const reference=source.releaseRef || source.selectedTag || source.commit;
  if(source.releaseRef && source.releaseRef!==source.selectedTag && source.releaseRef!==source.commit)throw new Error('Only an exact tag or immutable commit is accepted');
@@ -29,7 +31,7 @@ if(process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1])).
  if(args.includes('--check')){
   execFileSync(process.execPath,[resolve(root,'scripts/content-history.mjs')],{cwd:root,stdio:'inherit'});
   execFileSync(process.execPath,[resolve(root,'scripts/catalog.mjs'),'--check'],{cwd:root,stdio:'inherit'});
-  for(const source of sources.filter(item=>item.documentation?.importer))execFileSync(process.execPath,[resolve(root,source.documentation.importer),'--check'],{cwd:root,stdio:'inherit'});
+  for(const source of sources.filter(item=>item.documentation?.importer))execFileSync(process.execPath,[resolve(root,source.documentation.importer),...importerTarget(source),'--check'],{cwd:root,stdio:'inherit'});
   console.log('Pinned imports: committed generated content checked without network or reference clones.');
  }else{
   const name=argument('--package'),reference=argument('--reference');
@@ -43,7 +45,7 @@ if(process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1])).
   if(!args.includes('--apply')){
    console.log(JSON.stringify({...report,candidateLines:selectStableLines(tags.map(version=>({version}))),note:'Review only. Local tags are candidates, not proof of registry publication or support. No pin or content was changed.'},null,2));
   }else{
-   if(source.documentation?.importer)execFileSync(process.execPath,[resolve(root,source.documentation.importer),'--reference',resolve(reference)],{cwd:root,stdio:'inherit'});
+   if(source.documentation?.importer)execFileSync(process.execPath,[resolve(root,source.documentation.importer),...importerTarget(source),'--reference',resolve(reference)],{cwd:root,stdio:'inherit'});
    execFileSync(process.execPath,[resolve(root,'scripts/version-docs.mjs'),'--package',source.name,'--refresh'],{cwd:root,stdio:'inherit'});
    execFileSync(process.execPath,[resolve(root,'scripts/catalog.mjs')],{cwd:root,stdio:'inherit'});
    execFileSync(process.execPath,[resolve(root,'scripts/content-history.mjs'),'--update'],{cwd:root,stdio:'inherit'});

@@ -16,7 +16,7 @@ const overview = computed(() => !!facts.value)
 const live = reactive({ downloads: null, stars: null })
 const copied = ref('')
 const tests = computed(() => view.value?.state === 'current' && facts.value?.ciResult?.status === 'passed' ? facts.value.ciResult : null)
-const editUrl = computed(() => page.value.editPath && `https://github.com/offline-agency/oa-doc-osp/edit/master/${page.value.editPath}`)
+const editUrl = computed(() => page.value.editUrl)
 const issueUrl = computed(() => `https://github.com/offline-agency/oa-doc-osp/issues/new?title=${encodeURIComponent(`Docs: ${route.path}`)}`)
 const canCopy = computed(() => !page.value.documentationSeo?.redirect)
 async function copyPage() {
