@@ -5472,6 +5472,531 @@
           "title": "SPID Laravel Trentino"
         }
       ]
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "version": "v0.3.0",
+      "documentationKey": "v0.3",
+      "channel": "stable",
+      "supportStatus": "Pre-1.0; support policy not documented.",
+      "commit": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "verifiedOn": "2026-12-30",
+      "projectType": "composer-library",
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.12.1",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.3.0",
+        "sourceReference": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+        "distReference": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "route": "/filament-mongodb/v0.3/",
+      "pages": [
+        {
+          "source": "filament-mongodb.md",
+          "file": "versioned/filament-mongodb/v0.3/index.md",
+          "currentRoute": "/filament-mongodb/",
+          "route": "/filament-mongodb/v0.3/",
+          "title": "Filament MongoDB"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.8",
+      "documentationKey": "v0.0",
+      "channel": "stable",
+      "supportStatus": "Pre-1.0; support policy not documented.",
+      "commit": "1c2fe3e6588379d9f170340130607420ee494bff",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-30",
+      "projectType": "composer-library",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.8",
+        "sourceReference": "1c2fe3e6588379d9f170340130607420ee494bff",
+        "distReference": "1c2fe3e6588379d9f170340130607420ee494bff",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "route": "/laravel-mapserver/v0.0/",
+      "pages": [
+        {
+          "source": "laravel-mapserver.md",
+          "file": "versioned/laravel-mapserver/v0.0/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0/",
+          "title": "Laravel MapServer"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/php-shapefile",
+      "version": "v1.0.0",
+      "documentationKey": "v1",
+      "channel": "stable",
+      "supportStatus": "Support policy not documented.",
+      "commit": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+      "repository": "https://github.com/offline-agency/php-shapefile",
+      "verifiedOn": "2026-12-30",
+      "projectType": "composer-library",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-iconv": "*"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v1.0.0",
+        "sourceReference": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+        "distReference": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+        "url": "https://repo.packagist.org/p2/offline-agency/php-shapefile.json",
+        "verifiedOn": "2026-12-30"
+      },
+      "route": "/php-shapefile/v1/",
+      "pages": [
+        {
+          "source": "php-shapefile.md",
+          "file": "versioned/php-shapefile/v1/index.md",
+          "currentRoute": "/php-shapefile/",
+          "route": "/php-shapefile/v1/",
+          "title": "PHP Shapefile"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "version": "v0.1.0",
+      "commit": "cdf1061baafc90c318bd77dee5ab33dc226dcd7b",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.1.0, generated from the repository; superseded by v0.3.0.",
+      "archiveNote": "Archived v0.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.0",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.1.0",
+        "sourceReference": "cdf1061baafc90c318bd77dee5ab33dc226dcd7b",
+        "distReference": "cdf1061baafc90c318bd77dee5ab33dc226dcd7b",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/filament-mongodb/v0.1.0/",
+      "pages": [
+        {
+          "source": "versioned/filament-mongodb/v0.1.0/index.md",
+          "file": "versioned/filament-mongodb/v0.1.0/index.md",
+          "currentRoute": "/filament-mongodb/",
+          "route": "/filament-mongodb/v0.1.0/",
+          "title": "Filament MongoDB — v0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "version": "v0.2.0",
+      "commit": "3628a54b11e6d31babf1f3d4f9966e5706882904",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.2.0, generated from the repository; superseded by v0.3.0.",
+      "archiveNote": "Archived v0.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.12.1",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.2.0",
+        "sourceReference": "3628a54b11e6d31babf1f3d4f9966e5706882904",
+        "distReference": "3628a54b11e6d31babf1f3d4f9966e5706882904",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/filament-mongodb/v0.2.0/",
+      "pages": [
+        {
+          "source": "versioned/filament-mongodb/v0.2.0/index.md",
+          "file": "versioned/filament-mongodb/v0.2.0/index.md",
+          "currentRoute": "/filament-mongodb/",
+          "route": "/filament-mongodb/v0.2.0/",
+          "title": "Filament MongoDB — v0.2.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "version": "v0.2.1",
+      "commit": "550fc8ae14873f9cee7d9852bc38b5159c3c649c",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.2.1, generated from the repository; superseded by v0.3.0.",
+      "archiveNote": "Archived v0.2.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.12.1",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.2.1",
+        "sourceReference": "550fc8ae14873f9cee7d9852bc38b5159c3c649c",
+        "distReference": "550fc8ae14873f9cee7d9852bc38b5159c3c649c",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/filament-mongodb/v0.2.1/",
+      "pages": [
+        {
+          "source": "versioned/filament-mongodb/v0.2.1/index.md",
+          "file": "versioned/filament-mongodb/v0.2.1/index.md",
+          "currentRoute": "/filament-mongodb/",
+          "route": "/filament-mongodb/v0.2.1/",
+          "title": "Filament MongoDB — v0.2.1"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/filament-mongodb",
+      "version": "v0.2.2",
+      "commit": "994798a40b04f5340b5e2cea614240141e097838",
+      "repository": "https://github.com/offline-agency/filament-mongodb",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.2.2, generated from the repository; superseded by v0.3.0.",
+      "archiveNote": "Archived v0.2.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.2",
+        "ext-mongodb": "*",
+        "filament/filament": "^5.12.1",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "mongodb/laravel-mongodb": "^5.4"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.2.2",
+        "sourceReference": "994798a40b04f5340b5e2cea614240141e097838",
+        "distReference": "994798a40b04f5340b5e2cea614240141e097838",
+        "url": "https://repo.packagist.org/p2/offline-agency/filament-mongodb.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/filament-mongodb/v0.2.2/",
+      "pages": [
+        {
+          "source": "versioned/filament-mongodb/v0.2.2/index.md",
+          "file": "versioned/filament-mongodb/v0.2.2/index.md",
+          "currentRoute": "/filament-mongodb/",
+          "route": "/filament-mongodb/v0.2.2/",
+          "title": "Filament MongoDB — v0.2.2"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.1",
+      "commit": "be05ded709a819a1b39bc4938b501ff866e16c4a",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.1, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.1",
+        "sourceReference": "be05ded709a819a1b39bc4938b501ff866e16c4a",
+        "distReference": "be05ded709a819a1b39bc4938b501ff866e16c4a",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.1/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.1/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.1/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.1/",
+          "title": "Laravel MapServer — v0.0.1"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.2",
+      "commit": "a9566c3f82d3ed2b31062c48251d633bbe91bf1e",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.2, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.2",
+        "sourceReference": "a9566c3f82d3ed2b31062c48251d633bbe91bf1e",
+        "distReference": "a9566c3f82d3ed2b31062c48251d633bbe91bf1e",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.2/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.2/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.2/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.2/",
+          "title": "Laravel MapServer — v0.0.2"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.3",
+      "commit": "daab9234be3f90e7ea76d647922431cac3433a85",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.3, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.3",
+        "sourceReference": "daab9234be3f90e7ea76d647922431cac3433a85",
+        "distReference": "daab9234be3f90e7ea76d647922431cac3433a85",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.3/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.3/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.3/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.3/",
+          "title": "Laravel MapServer — v0.0.3"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.4",
+      "commit": "d5d61df1cb2e73d58b5d91c83968f2227ec68a20",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.4, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.4",
+        "sourceReference": "d5d61df1cb2e73d58b5d91c83968f2227ec68a20",
+        "distReference": "d5d61df1cb2e73d58b5d91c83968f2227ec68a20",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.4/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.4/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.4/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.4/",
+          "title": "Laravel MapServer — v0.0.4"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.5",
+      "commit": "3aa37c6d50861f0ef6ee3a1f87513474827b15ec",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.5, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.5: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.5",
+        "sourceReference": "3aa37c6d50861f0ef6ee3a1f87513474827b15ec",
+        "distReference": "3aa37c6d50861f0ef6ee3a1f87513474827b15ec",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.5/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.5/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.5/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.5/",
+          "title": "Laravel MapServer — v0.0.5"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.6",
+      "commit": "bbfc37e727afa696356f19074ba5885aa1b629b4",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.6, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.6: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.6",
+        "sourceReference": "bbfc37e727afa696356f19074ba5885aa1b629b4",
+        "distReference": "bbfc37e727afa696356f19074ba5885aa1b629b4",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.6/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.6/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.6/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.6/",
+          "title": "Laravel MapServer — v0.0.6"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mapserver",
+      "version": "v0.0.7",
+      "commit": "ce2d4ef43d9c116412b80109e96ea96ccac8253a",
+      "repository": "https://github.com/offline-agency/laravel-mapserver",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v0.0.7, generated from the repository; superseded by v0.0.8.",
+      "archiveNote": "Archived v0.0.7: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/events": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/routing": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v0.0.7",
+        "sourceReference": "ce2d4ef43d9c116412b80109e96ea96ccac8253a",
+        "distReference": "ce2d4ef43d9c116412b80109e96ea96ccac8253a",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mapserver.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mapserver/v0.0.7/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mapserver/v0.0.7/index.md",
+          "file": "versioned/laravel-mapserver/v0.0.7/index.md",
+          "currentRoute": "/laravel-mapserver/",
+          "route": "/laravel-mapserver/v0.0.7/",
+          "title": "Laravel MapServer — v0.0.7"
+        }
+      ]
     }
   ],
   "redirects": [
@@ -5692,6 +6217,18 @@
     {
       "route": "/laravel-cart/product-identity/",
       "target": "/laravel-cart/v4/product-identity/"
+    },
+    {
+      "route": "/filament-mongodb/",
+      "target": "/filament-mongodb/v0.3/"
+    },
+    {
+      "route": "/laravel-mapserver/",
+      "target": "/laravel-mapserver/v0.0/"
+    },
+    {
+      "route": "/php-shapefile/",
+      "target": "/php-shapefile/v1/"
     }
   ]
 }

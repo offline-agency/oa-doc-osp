@@ -1,0 +1,9 @@
+{
+  "name": "offline-agency/docs-mapserver-fixture",
+  "type": "project",
+  "require": {
+    "laravel/framework": "^13.0",
+    "orchestra/testbench-core": "^11.0",
+    "offline-agency/laravel-mapserver": "0.0.8"
+  }
+}

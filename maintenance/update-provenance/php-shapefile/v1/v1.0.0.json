@@ -1,0 +1,150 @@
+{
+  "name": "offline-agency/php-shapefile",
+  "repository": "https://github.com/offline-agency/php-shapefile",
+  "reference": "v1.0.0",
+  "commit": "dc5c3b2e297e26d570c37f3ac739c9f06f673c02",
+  "version": "v1.0.0",
+  "documentationKey": "v1",
+  "verifiedOn": "2026-12-30",
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "1e38e78f06867bbcff7b14d4e76176652ca1f8a1e5b1f7fda8100901fc0b2a1c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "d6fc08a041723a1e921eb47c755635de491569a95373fa7a28c3ecbd97275749"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "86e0d97992a07e43454d5307ac21636db2bcf3af4f918e3eaeec585f68a7f49e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d7ef3690b928ba72341b8ebed8cdcec5bd782943db61dc88e710afac23a8f4d5"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "64dd092cea75df66930509f302d028018e9f4c8df475cdd4be1e3a219acb4a79"
+    },
+    {
+      "path": "docs/DATA-CONTRACT.md",
+      "sha256": "4a939bd714c7e01518b091f69140d6ac8e8b3791707afe592d28cd9c287364d0"
+    },
+    {
+      "path": "docs/FORK.md",
+      "sha256": "865262ffd1a66568021bd016c54b78700ae0450b5248ad06c7601347abb9282a"
+    },
+    {
+      "path": "docs/LARAVEL-HANDOFF.md",
+      "sha256": "c7c570c3999737d2669a80dbb5e55e16327761f266d11ebf96cc505be79937f3"
+    },
+    {
+      "path": "docs/MIGRATION.md",
+      "sha256": "27e83c3a94ca8c65c6f10760e6935c2b83e175d5b944c834abdfbfbdbb1675b8"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "f3c1a484ee6f00e7258724f4adb6c8abf3fb369739fd73b375df56e28c490440"
+    },
+    {
+      "path": "docs/RELEASE-POLICY.md",
+      "sha256": "51af79ed23fadf55f7df34fbbc45d1a23e7fb454f2fd7fb1b40c48093dd18e7f"
+    },
+    {
+      "path": "examples/fixtures/places.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "examples/fixtures/places.dbf",
+      "sha256": "ee697683bce14917a895f80592fb22978da545f99ee8f8f0f082d4d97a05c6a7"
+    },
+    {
+      "path": "examples/fixtures/places.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    {
+      "path": "examples/fixtures/places.shp",
+      "sha256": "cb1eb565c4c8d0513b1a9138cefe2f69ae04626765cba653aae32713985ecb80"
+    },
+    {
+      "path": "examples/fixtures/places.shx",
+      "sha256": "70b16a638b464fc378a2bbc891f2a5fb52b777d65bfe8df6d55db2d6e5dfc796"
+    },
+    {
+      "path": "examples/read-records.expected.txt",
+      "sha256": "b14ff83dfad676321ede1af1ee7f06fbdc08f6261e422a8acc3621e4cf2e5076"
+    },
+    {
+      "path": "examples/read-records.php",
+      "sha256": "676d2dd7a32aa0f6403b8763315ff014bb7ccbdc4216e8fe0ed67c38fe453200"
+    },
+    {
+      "path": "examples/write-and-verify.expected.txt",
+      "sha256": "f1f06966d1f8c95c9c41029318337cbc09c138afbc489e463dd1be7f98c85b24"
+    },
+    {
+      "path": "examples/write-and-verify.php",
+      "sha256": "4eaad615487138294127fc827dfad78765148c958cd78da402ab139defaca9d1"
+    },
+    {
+      "path": "src/Shapefile/Geometry/Geometry.php",
+      "sha256": "2aee79fec5fd261f38a252cfd3eb62cc7f86a0df9c87b3d2b06f5d98292abd81"
+    },
+    {
+      "path": "src/Shapefile/Geometry/GeometryCollection.php",
+      "sha256": "789feafca9bc1d1fe6306a670bfb57f1c9b44abdd63cfbc798dffc331dd5654d"
+    },
+    {
+      "path": "src/Shapefile/Geometry/Linestring.php",
+      "sha256": "f2f3bf2832c17168665d5106b6bc9aad43c0197826021b3984b50aa7dd134a4e"
+    },
+    {
+      "path": "src/Shapefile/Geometry/MultiLinestring.php",
+      "sha256": "f915e578b4be20238173a4a3332eb95e7e6f0f35a0772c3fc3a2e821f598ac0a"
+    },
+    {
+      "path": "src/Shapefile/Geometry/MultiPoint.php",
+      "sha256": "94e1e464e627ba4260c28cd5e9bad6c5b0d3fe32bf02e835fae670f69ed79df3"
+    },
+    {
+      "path": "src/Shapefile/Geometry/MultiPolygon.php",
+      "sha256": "e476bbeaa3267e409b848e860b6481d62407efde8dfc73d7fb1e942c211d304f"
+    },
+    {
+      "path": "src/Shapefile/Geometry/Point.php",
+      "sha256": "6ccd8cd3a77971b7708773ca0c64b62a1278033d0295741b6bd5c786c993b4c8"
+    },
+    {
+      "path": "src/Shapefile/Geometry/Polygon.php",
+      "sha256": "5bdc3e5ecacb63ff5aed4a6645ca68d826cd1a597dc2e3b4f43a3a2008f0b0ca"
+    },
+    {
+      "path": "src/Shapefile/Shapefile.php",
+      "sha256": "a9824bb67b920296bedb1a91de49b7232650da2ddc8f0b9e6ed0e7ec14f21ac2"
+    },
+    {
+      "path": "src/Shapefile/ShapefileAutoloader.php",
+      "sha256": "ac3b03719ad5a5904e61e9f18970acc80ad60dad0a016a889996257040cd48f2"
+    },
+    {
+      "path": "src/Shapefile/ShapefileException.php",
+      "sha256": "635458b6669a7f4f82085cec810c03a861481273f0ea91ae17f9374e70a53aeb"
+    },
+    {
+      "path": "src/Shapefile/ShapefileReader.php",
+      "sha256": "05e356192f3e597dafe2bc0d7f84c90bf4afb4141895f48a27fb01b348366e23"
+    },
+    {
+      "path": "src/Shapefile/ShapefileWriter.php",
+      "sha256": "1e622e94a946829feefbc8c2345919dda9e2efb9db5545375bfe98d53a7eb5e2"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/php-shapefile/v1/index.md",
+      "route": "/php-shapefile/v1/",
+      "sha256": "820473ced944f45029603537bb6ede6ba034f3dc27f4cca92ee613f26c637a8f"
+    }
+  ]
+}

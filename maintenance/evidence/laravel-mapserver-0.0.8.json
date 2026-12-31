@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-30",
+  "release": {
+    "tag": "v0.0.8",
+    "commit": "1c2fe3e6588379d9f170340130607420ee494bff"
+  },
+  "environment": {
+    "php": "8.5.14 (upstream Dockerfile)",
+    "laravel": "13.50.0",
+    "mapserver": "8.4.0"
+  },
+  "upstreamSuite": "1918 passed (4119 assertions)",
+  "findings": [
+    "An empty STYLES parameter becomes null in Laravel's ConvertEmptyStringsToNull middleware and is dropped by OgcRequestFactory: GetMap returns HTTP 500. wms_allow_getmap_without_styles or STYLES=default avoid it.",
+    "MAPSERVER_CACHE stores MapImage objects: with cache.serializable_classes = false (Laravel 13 skeleton) the second render throws a TypeError.",
+    "GET render of the REST API validates bbox, format and srs but ignores them.",
+    "The REST API and OGC routes have no authentication by default; GET /maps returns mapfile paths; PATCH accepts data and filter.",
+    "OGC POST returns 419 with the default web middleware.",
+    "MapServerManager::connection() changes the connection of later calls.",
+    "docs/configuration.md documents MAPSERVER_DEFAULT; config reads MAPSERVER_CONNECTION. docs/map-rendering.md uses OutputFormat::png(), docs/layer-management.md uses LayerToggled connection/layerName/enabled: none exist.",
+    "The viewer configuration section has no registered route."
+  ],
+  "guideFixture": "maintenance/fixtures/mapserver: 34 checks passed"
+}

@@ -225,6 +225,42 @@ projects:
     release: v0.1.0
     requirements: Research use
     github: offline-agency/pgr_dmmsy
+  - title: Filament MongoDB
+    link: /filament-mongodb/
+    details: >-
+      Filament 5 panels on MongoDB: working table search and optional writes
+      that keep embedded copies in sync.
+    type: Current projects
+    maintenanceStatus: maintained
+    ecosystem: php
+    release: v0.3.0
+    requirements: Filament 5 · Laravel 12 / 13
+    github: offline-agency/filament-mongodb
+    packagist: offline-agency/filament-mongodb
+  - title: laravel-mapserver
+    link: /laravel-mapserver/
+    details: >-
+      Render MapServer maps, serve WMS and WFS, and inspect layers from Laravel,
+      with an optional Filament 5 plugin.
+    type: Current projects
+    maintenanceStatus: maintained
+    ecosystem: php
+    release: v0.0.8
+    requirements: PHP 8.5+ · MapServer 8.4
+    github: offline-agency/laravel-mapserver
+    packagist: offline-agency/laravel-mapserver
+  - title: php-shapefile
+    link: /php-shapefile/
+    details: >-
+      Read and write ESRI Shapefiles in plain PHP, with WKT and GeoJSON
+      conversion and DBF attributes.
+    type: Current projects
+    maintenanceStatus: maintained
+    ecosystem: php
+    release: v1.0.0
+    requirements: PHP 8.4+
+    github: offline-agency/php-shapefile
+    packagist: offline-agency/php-shapefile
 work:
   - title: Environmental monitoring for major infrastructure
     product: R3Ambiente

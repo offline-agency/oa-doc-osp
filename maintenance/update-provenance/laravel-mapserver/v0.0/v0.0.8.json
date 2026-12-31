@@ -1,0 +1,414 @@
+{
+  "name": "offline-agency/laravel-mapserver",
+  "repository": "https://github.com/offline-agency/laravel-mapserver",
+  "reference": "v0.0.8",
+  "commit": "1c2fe3e6588379d9f170340130607420ee494bff",
+  "version": "v0.0.8",
+  "documentationKey": "v0.0",
+  "verifiedOn": "2026-12-30",
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "d234e52d267d5957b3ce5c9e585192a3fb2a3253115b4d7109754f15304454e6"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "00f96ea78fe74cc7822d26650ada31f353ba4e90c8fcd7f42df20eef8549d254"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "5483d73cf50a637065d895050eedc86e308f6e71e242e121a0e342aacfa47d40"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "d2843650597dae774161bdeb5be16a8b6ca2ceb41e7e92a176925bd673efdef2"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5c1651f3ff3e8c117fd4a6001e0f45600fbb4366ba280a972a834f512c4990a5"
+    },
+    {
+      "path": "UPGRADING.md",
+      "sha256": "151e7f37d3a1438eac84760cd689c97a6359c16d7642c2bfc8b0af71f2c72f1b"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "1358ebdc17d0726c4e823e1842d3e7d8c5d237552573ff90ab8595ba275142e3"
+    },
+    {
+      "path": "config/mapserver.php",
+      "sha256": "e86035a2b58a561082f86fec1e2fbb45d068b10e04a178b3a2177e898ce3a692"
+    },
+    {
+      "path": "docs/api-reference.md",
+      "sha256": "a4fdb710128018979c5bbace7f490bbf8245cdb1d1bedc45da9ea417a47d0b8f"
+    },
+    {
+      "path": "docs/configuration.md",
+      "sha256": "94740f607cbbf7444aec92c1e7a28a69ea0e007d3c711caa69ac89e23f958cf6"
+    },
+    {
+      "path": "docs/docker.md",
+      "sha256": "7249bebd9d4dcbeb0db087dd40eaf33df5654d83a3eba3b640c0235358dd8bd5"
+    },
+    {
+      "path": "docs/filament-plugin.md",
+      "sha256": "75e4c7aee884dda7d3e86555c904f02f2ae3ef4105fc5ca777e18a1b6dd0b7ab"
+    },
+    {
+      "path": "docs/index.md",
+      "sha256": "1c878b4dd07f7aff8c76f7bc9e073052d4bfbbf605d47eb912a66856e34416af"
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "51829118e423921b454f7920b412aa0abf89f241c0c204101fa033da8fd54853"
+    },
+    {
+      "path": "docs/layer-management.md",
+      "sha256": "3c95ff6eed9b4c0d68c6e84e192b921b437510bf37ba7833ed880195fa041af0"
+    },
+    {
+      "path": "docs/map-rendering.md",
+      "sha256": "e00e067eeedfa0ce287942c10b49a2aeceb7668b5c77d9dde400bcfff448ada4"
+    },
+    {
+      "path": "docs/mapscript-setup.md",
+      "sha256": "2cbbab5b8d4119401c104ca2e942e2c46d2442f8651704b371128753ddd1d5a8"
+    },
+    {
+      "path": "docs/ogc-services.md",
+      "sha256": "82b6f973f9bc1bdb241939ab82eb31dc51266b728a8439d09e452a19887c9abb"
+    },
+    {
+      "path": "docs/openapi.yaml",
+      "sha256": "768963ce64aef1a8ad97ef650145b1031af21ae19d72fbe08464c4eaa589955c"
+    },
+    {
+      "path": "docs/quick-start.md",
+      "sha256": "88af5a8c39882d30eb2dc942521ba0612d9722e63af73609008b8ee55ac9bbfc"
+    },
+    {
+      "path": "docs/rest-api.md",
+      "sha256": "00eda9650c00bd2096689bac28733049dfbc599ccb810752dfed9662f2228177"
+    },
+    {
+      "path": "docs/testing.md",
+      "sha256": "307f86aeee5de882e62f53739d5ddb98a3b5cd87a1d9f3207ba66e01cf008fbb"
+    },
+    {
+      "path": "docs/upgrade-guide.md",
+      "sha256": "90ae8ab75826a6d2849e839c82f868d9d781379803a4218b08dc3fb2b8f2b5de"
+    },
+    {
+      "path": "routes/api.php",
+      "sha256": "fa328911b790492db0024d5ab36d6f31794785664c505c99c988cfd7f13b18a9"
+    },
+    {
+      "path": "routes/mapserver.php",
+      "sha256": "e666b1de7e30d0a5516cc75f01b0ecf3a1cb8f6c704a2787767596deb704b1b2"
+    },
+    {
+      "path": "routes/openapi.php",
+      "sha256": "8603dd4341c9e8e9d893e273bf352009e9a4484df3385745996e155cacc29603"
+    },
+    {
+      "path": "src/Console/InstallCommand.php",
+      "sha256": "2b761eca9b0c4c3bbafd8f40fc41ceba7706ebf59519437a81f858fc30eda9c0"
+    },
+    {
+      "path": "src/Console/ListLayersCommand.php",
+      "sha256": "1d7424fda3aad0aba9ec3fc0456bd0f06d3608df20489528508768b6343cc71c"
+    },
+    {
+      "path": "src/Console/ValidateMapFileCommand.php",
+      "sha256": "3db22781eb4c3f575961d33096429c5216fcc64e5097ac11b543aa056b19375f"
+    },
+    {
+      "path": "src/Contracts/LayerManagerInterface.php",
+      "sha256": "9deec3b96c0406025257109b74a119a146829490b6f749a7a68995d13b8a7e02"
+    },
+    {
+      "path": "src/Contracts/MapFileLoaderInterface.php",
+      "sha256": "c6af4f16f2817e25f2048b14de95cee2ffb2868ba438a7b0dfe6f8c1b6ac0750"
+    },
+    {
+      "path": "src/Contracts/MapIntrospectorInterface.php",
+      "sha256": "3ed87b1e77f88088d0a6559c8c522f143903d2cccccf9116f4a451e26f234ca6"
+    },
+    {
+      "path": "src/Contracts/MapRendererInterface.php",
+      "sha256": "aa394dd324327d22c76567a3a4aa966747a60dd5859050e6cf671719e5c1e983"
+    },
+    {
+      "path": "src/Contracts/OgcHandlerInterface.php",
+      "sha256": "19a0ed6562abd0d26ca1354ce665edd93b963f452702df46e497181e648181a4"
+    },
+    {
+      "path": "src/Data/BoundingBox.php",
+      "sha256": "9f96b10cc702ef1cc840e0d98d84270e0444775c82475e2a40d2508e5362d9b5"
+    },
+    {
+      "path": "src/Data/ClassInfo.php",
+      "sha256": "c46758046dd8a0f24a3a9a43ef5f340d4218e2a160197aad73e09d8389f1ad58"
+    },
+    {
+      "path": "src/Data/FeatureCollection.php",
+      "sha256": "1a0d25361fe4abd60f5ac4e692410f0a7dc245f4b8d04cfd96fcaa8b226babfa"
+    },
+    {
+      "path": "src/Data/LayerInfo.php",
+      "sha256": "f64c0a70f331b785376e098a9eec1b69a63bca46de0b3cbbad9dfb8ec7fa804e"
+    },
+    {
+      "path": "src/Data/MapImage.php",
+      "sha256": "59bb57a420b6020ce17421ed098cb6dcee2576400f4fe7b8d79bb0875db5fb6a"
+    },
+    {
+      "path": "src/Data/MapInfo.php",
+      "sha256": "13bba6b4cfd364602ce3c4b054c485c64ee5403c603d2a68a1b947215e06dad4"
+    },
+    {
+      "path": "src/Data/OgcCapabilities.php",
+      "sha256": "274b0a0007e2982550f7449d54a68c1b9f3a0715a9ad51ca0f71ae7f5c6ab080"
+    },
+    {
+      "path": "src/Data/OutputFormat.php",
+      "sha256": "92f206d3f291c6316031e1641e44d1d069f5b1874d0f87cabae3fbb679a1bf73"
+    },
+    {
+      "path": "src/Data/Projection.php",
+      "sha256": "dff7cab322331930983a598fe6a14f7d578ff997c23018d3ee6dcae5260eb91c"
+    },
+    {
+      "path": "src/Enums/ConnectionType.php",
+      "sha256": "e1a4b29ded72476f7eb3ef8fdfaf55b3f4a624a34b59f45f535797d38527c67d"
+    },
+    {
+      "path": "src/Enums/ImageMode.php",
+      "sha256": "13487e628bbba7d8ffd07ded1c4390c5da2fa7a3de0431cf87bbdd3499675c7d"
+    },
+    {
+      "path": "src/Enums/LayerType.php",
+      "sha256": "b938886dc21e0abb6d2125ca215a6813e8bba0fb531b7e654bb7f6d08a070e1a"
+    },
+    {
+      "path": "src/Enums/MapUnit.php",
+      "sha256": "a0d6ff52df5d03a9602ffb184dcb0ae24e14c4f8394d6991eba8b8df89a03a7d"
+    },
+    {
+      "path": "src/Enums/OgcService.php",
+      "sha256": "7eefd42c5690aa98c593f2361e0e9c447977246e398556838dc1ecf3f652557a"
+    },
+    {
+      "path": "src/Enums/OutputFormatType.php",
+      "sha256": "eafba0ef074a6f1256148da871aeb0035ef512a4825b60f49fd1c1c8fd36fdcb"
+    },
+    {
+      "path": "src/Enums/Status.php",
+      "sha256": "e3906f207690ccace75fa7477aa9a6770fc7d5b115d192065f68a1ad2711157c"
+    },
+    {
+      "path": "src/Enums/WmsImageFormat.php",
+      "sha256": "bffc86aa0c4a9b1d274de820cb18ad86a4e4c3380fc08750ebe72a3d2bff24aa"
+    },
+    {
+      "path": "src/Enums/WmsVersion.php",
+      "sha256": "92d3a7583e1389312148debbeb0b74c788a8fc82a556430de5c6a77bb65fc84f"
+    },
+    {
+      "path": "src/Events/LayerToggled.php",
+      "sha256": "d1fff62717c6e29c6754105ebbdd94a831387de29e888424ec82a233598b5e50"
+    },
+    {
+      "path": "src/Events/MapFileLoaded.php",
+      "sha256": "fab8edf329180507898ccdd239a9a9aad25f6a6bfcd5d12f63569eb04a872f11"
+    },
+    {
+      "path": "src/Events/MapRendered.php",
+      "sha256": "f0f206e6a51d6fc78b2e96ea8eb7f990f05824bfe3256500aa52c1aace9b68a8"
+    },
+    {
+      "path": "src/Events/OgcRequestHandled.php",
+      "sha256": "ffe2fea3b8624e27df9b8e00f508be3c949ee3ae6651e6d32c7ed90b1c2ffaf0"
+    },
+    {
+      "path": "src/Exceptions/ExtensionNotLoadedException.php",
+      "sha256": "7ea39f58541d186c3ebb2a339a999962b39b2b8335bd494779430bf99d0bb509"
+    },
+    {
+      "path": "src/Exceptions/IntrospectionException.php",
+      "sha256": "2339fd627837bea33a3c762d9aabdae84c4095f7236da5985c02f71a05a91ff2"
+    },
+    {
+      "path": "src/Exceptions/InvalidProjectionException.php",
+      "sha256": "7a5ef48a29aa9f0586e628d00b76aa6db80c18ecb55808f2b42e4fee6d3ce2b3"
+    },
+    {
+      "path": "src/Exceptions/LayerNotFoundException.php",
+      "sha256": "059eb523de49d1d88f01937cd7ddb89a600709122d73079b6c5e38512ad4fb14"
+    },
+    {
+      "path": "src/Exceptions/MapFileInvalidException.php",
+      "sha256": "73cd3fa9cf6b4d6525541a037bc9a5f81bd50fdfd727d68dd2b95be150ed83f7"
+    },
+    {
+      "path": "src/Exceptions/MapFileNotFoundException.php",
+      "sha256": "c7833c4282b9e037bf491f115bf2c3faa0a4c40556480c6d5f296b1481048ef9"
+    },
+    {
+      "path": "src/Exceptions/MapServerException.php",
+      "sha256": "19c2dcd620bb2292245efc0d5da293dd10270c9ad888af9538a94d3a22c65086"
+    },
+    {
+      "path": "src/Exceptions/OgcRequestException.php",
+      "sha256": "7b5274f8f76d16b878cb040551ffce4a71d24fe4166a72186b0f0017ede588bd"
+    },
+    {
+      "path": "src/Exceptions/RenderException.php",
+      "sha256": "238ac712bd45450336ef535ca9118204167e4f091b14686eb647cb42a20a13e4"
+    },
+    {
+      "path": "src/Facades/MapServer.php",
+      "sha256": "3d93317b6708292b034e7ebc1c253cd850f6880dce8fe23ea2e03578c2d1d39f"
+    },
+    {
+      "path": "src/Filament/MapServerPlugin.php",
+      "sha256": "247c4519d5302da1cfd6c791d9801862e2d03f0ecc0265415441304bb1cbb273"
+    },
+    {
+      "path": "src/Filament/Pages/MapViewer.php",
+      "sha256": "86b49895fc9e3fab024282d111cb119ec52818af4ba36cb2493e5622c231be74"
+    },
+    {
+      "path": "src/Filament/Widgets/LayerStatsWidget.php",
+      "sha256": "8e20777bf5eba2a193322c28b3d3be15009e117197286b2d4040a5468d7ef342"
+    },
+    {
+      "path": "src/Filament/Widgets/MapPreviewWidget.php",
+      "sha256": "364b4fb5e6160b8f3b3d0ff8d9b38f2357885f107ed5238fc24850c49ae1a278"
+    },
+    {
+      "path": "src/Filament/Widgets/OgcRequestsWidget.php",
+      "sha256": "dbbbfa9f8235901b078c5f7fe78c8f15ae24b9e9ba34fb84ff93d105c66ed83d"
+    },
+    {
+      "path": "src/Http/Controllers/MapApiController.php",
+      "sha256": "3ef99b7445b21dc2bb52b767c807a218e0e50590b0d94a3472622d60ee482fac"
+    },
+    {
+      "path": "src/Http/Controllers/MapServerController.php",
+      "sha256": "51de874d637c60ab634b557d4d8814488ecf467b588e5889f4c269df18fdc3b7"
+    },
+    {
+      "path": "src/Http/Controllers/OpenApiController.php",
+      "sha256": "0462caf611c5803245ab1c9cf4b7e26ec7b24bbf223fea6111c4a7b469d18e4e"
+    },
+    {
+      "path": "src/Http/Middleware/ValidateOgcRequest.php",
+      "sha256": "5734228a574e802c57f2a6ad4f57966463c94e2b95429f98d5cdd782480c851c"
+    },
+    {
+      "path": "src/Http/Requests/RenderMapRequest.php",
+      "sha256": "2687381a3343b8e9ae8b702f1a6f5dde8f08c50335e275ce086c3728b31879fc"
+    },
+    {
+      "path": "src/Http/Requests/UpdateLayerRequest.php",
+      "sha256": "24699da2c525d018a6d5469c6080f84480bf791017ec48b66d1b7d8b825692ff"
+    },
+    {
+      "path": "src/Http/Requests/WfsRequest.php",
+      "sha256": "21171084faa4a2417d852a6ea80e6d7a64b59b08760a057cdacfb8d4bffa5eeb"
+    },
+    {
+      "path": "src/Http/Requests/WmsRequest.php",
+      "sha256": "df17544e33b4eefdf0f57e642b73e8ee38ccb812538b918572b6a4b6a687d95d"
+    },
+    {
+      "path": "src/Http/Resources/FeatureResource.php",
+      "sha256": "9804d8fe22681659b8a62a2cca6462d0c65d2ee4b0d7b8a4618bac5915108aa5"
+    },
+    {
+      "path": "src/Http/Resources/LayerResource.php",
+      "sha256": "b90efce2cccd7b3942cfc0ea658f117a6831a4112d6236ca6a5cb0544d638260"
+    },
+    {
+      "path": "src/Http/Resources/MapResource.php",
+      "sha256": "0a5027195d9068e14e1c012520e36d8fb3ef51b5268dc57d26fb0811b0e3aae9"
+    },
+    {
+      "path": "src/MapServerManager.php",
+      "sha256": "ea5525815c97dabe262ecfd040f0fbfe721ab3a01c9c98c73b2106b3bb030a1c"
+    },
+    {
+      "path": "src/MapServerServiceProvider.php",
+      "sha256": "d800f23142d475aaa18b195aa6e0753b16b5352f08490d9e4c11ee6caddf5da4"
+    },
+    {
+      "path": "src/Services/LayerManager.php",
+      "sha256": "3abc68897e47ffb4c965b2c8265fcc231b470979f36a2116e2a9768e5fd5c49f"
+    },
+    {
+      "path": "src/Services/MapFileLoader.php",
+      "sha256": "f047592e98ab26eed043729f94863bedad723ae94ce70d990b4cb1347d72713c"
+    },
+    {
+      "path": "src/Services/MapIntrospector.php",
+      "sha256": "2c5c5806f4138ef40d1a4a4c82bef7e25829fba8a39a6181cf40da83205a00fd"
+    },
+    {
+      "path": "src/Services/MapObjects.php",
+      "sha256": "c9eb32ae14e182274e78e8656637d9b3527dfeeadd22ce5f79629f85d87d7adf"
+    },
+    {
+      "path": "src/Services/MapRenderer.php",
+      "sha256": "eadcc50a6a89e379f0a62205596651a33e6dd797f2c0c85a50405c90c39ecd5c"
+    },
+    {
+      "path": "src/Services/MapScriptExtension.php",
+      "sha256": "5331f72a45c9211a2afa99416c371398ea6363347b4b5b9ae917aa053613775e"
+    },
+    {
+      "path": "src/Services/OgcRequestFactory.php",
+      "sha256": "6c3c2dc315b34315f57d1b9b2e6a3e71e1fe74c1aab760c909dc96a43c05c616"
+    },
+    {
+      "path": "src/Services/OwsDispatcher.php",
+      "sha256": "a554586809a98432f581a16ce75083d28826b658cf6bd1a243e8d7aaf318eee6"
+    },
+    {
+      "path": "src/Services/RequestedMapFile.php",
+      "sha256": "c1fd336e8e7c607085f81ced12c96b5bc5e157477b8d3f364fe9f509cdd81b18"
+    },
+    {
+      "path": "src/Services/WfsHandler.php",
+      "sha256": "a7848ad847b933e6e3f95b158db3a9c6a854378e8fe92c956bbd56b0804accb0"
+    },
+    {
+      "path": "src/Services/WmsGetMapTileCache.php",
+      "sha256": "05705988877bd9e54e1c14fa1ab4a883aefa19ebbe424b271bce1c2da725f65b"
+    },
+    {
+      "path": "src/Services/WmsHandler.php",
+      "sha256": "2d0b5159e4d911bc60acdb5e5e808c9036b79f4dca25a369a81512ce339149b9"
+    },
+    {
+      "path": "src/WmsUrlBuilder.php",
+      "sha256": "c1a19d1efc5f78864de0e866df01197ae50c4c749a95bb0e04b4a7c731a46f69"
+    },
+    {
+      "path": "src/WmtsUrlBuilder.php",
+      "sha256": "860d013a9c707cba96fcdf113eb7d83ade5fb53d4278ff3a3eb1286e7a69f88a"
+    },
+    {
+      "path": "src/helpers.php",
+      "sha256": "c83ea1ff0f3e716575c9dac656efc4b226a4e9d3d1aed0b29282e35637d73942"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/laravel-mapserver/v0.0/index.md",
+      "route": "/laravel-mapserver/v0.0/",
+      "sha256": "c72aa5e335ddeef6925fdf482987ce97b9990940e2bc2971ce87484632b3a3d2"
+    }
+  ]
+}

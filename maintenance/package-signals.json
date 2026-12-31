@@ -45,6 +45,24 @@
       "downloads": null,
       "stars": 0
     },
+    "filament-mongodb": {
+      "latest": "v0.3.0",
+      "releasedOn": "2026-12-08",
+      "downloads": 1,
+      "stars": null
+    },
+    "laravel-mapserver": {
+      "latest": "v0.0.8",
+      "releasedOn": "2026-12-11",
+      "downloads": 44,
+      "stars": null
+    },
+    "php-shapefile": {
+      "latest": "v1.0.0",
+      "releasedOn": "2026-12-10",
+      "downloads": 4,
+      "stars": null
+    },
     "vue3-burger-menu": {
       "latest": "1.1.2",
       "releasedOn": "2023-02-07",

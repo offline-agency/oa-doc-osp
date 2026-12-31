@@ -1,0 +1,46 @@
+MAP
+  NAME "guide"
+  STATUS ON
+  SIZE 800 400
+  UNITS DD
+  EXTENT -180 -90 180 90
+  IMAGECOLOR 255 255 255
+
+  PROJECTION
+    "init=epsg:4326"
+  END
+
+  WEB
+    METADATA
+      "ows_title" "Guide maps"
+      "ows_srs" "EPSG:4326 EPSG:3857"
+      "ows_enable_request" "*"
+      "wms_onlineresource" "http://localhost/mapserver/wms"
+      "wfs_onlineresource" "http://localhost/mapserver/wfs"
+      "wms_allow_getmap_without_styles" "true"
+    END
+  END
+
+  LAYER
+    NAME "area"
+    TYPE POLYGON
+    STATUS ON
+    EXTENT -90 -45 90 45
+    PROJECTION
+      "init=epsg:4326"
+    END
+    METADATA
+      "ows_title" "Sample area"
+      "gml_include_items" "all"
+    END
+    FEATURE
+      POINTS -90 -45 -90 45 90 45 90 -45 -90 -45 END
+    END
+    CLASS
+      NAME "Area"
+      STYLE
+        COLOR 34 112 107
+      END
+    END
+  END
+END

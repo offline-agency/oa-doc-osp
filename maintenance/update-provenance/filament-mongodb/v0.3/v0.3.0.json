@@ -1,0 +1,118 @@
+{
+  "name": "offline-agency/filament-mongodb",
+  "repository": "https://github.com/offline-agency/filament-mongodb",
+  "reference": "v0.3.0",
+  "commit": "1344e9d7af2f1b27a991af958a0252d7726c682c",
+  "version": "v0.3.0",
+  "documentationKey": "v0.3",
+  "verifiedOn": "2026-12-30",
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "32c4f9c6be351a6a1ad4ea2e545bdd2181210c6d19dec161c0ea2a9913a72c0d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8f293fab3bccf44acddfd9bef660356f24a7fb9094b8a348159efd41011719d6"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "e3dd47c7f79a9c1bedf14f34772a0bce974f905faf5df4775a5c5dbb56d1fbd7"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "5e3947481e740608246affe897b4e4e2dace1fb3a5239af91b07b88cf0572d9e"
+    },
+    {
+      "path": "docs/deletions.md",
+      "sha256": "32c60700226ce05f68ce73508ccaef5523e2cd1b64207a6e464a49fc3d18bad4"
+    },
+    {
+      "path": "docs/development.md",
+      "sha256": "2cf1c7973b86904af3be2973538e6161407a40fa4b0df647f6764c0491f290e8"
+    },
+    {
+      "path": "docs/releases.md",
+      "sha256": "3853a0ad4f2f8697f1cdf3033d33d6061b3df4642eb35cda499b1637574c5396"
+    },
+    {
+      "path": "docs/standard-path.md",
+      "sha256": "19327c8f94fed99cd8a6489d7b94c2c3c08777a96981d5ea7f540b859e97f610"
+    },
+    {
+      "path": "docs/synchronised-resources.md",
+      "sha256": "110a83433827601c10f1133eed5ad3b78d6e2a1a4799b2d6ee1078ba7cfb48a2"
+    },
+    {
+      "path": "src/Actions/SyncedDeleteAction.php",
+      "sha256": "c7e58502e079b98d42156fb9359d96a80f054bbf8a26ef93e46a39be68033b42"
+    },
+    {
+      "path": "src/Actions/SyncedDeleteBulkAction.php",
+      "sha256": "fa43cd6fbb6c334260dae811965266f96e345d2bd8adbd747eafc42b21a9b8b1"
+    },
+    {
+      "path": "src/AutoSync/Guards.php",
+      "sha256": "d3e467bcc1b4726dcc6fbfa8254535e44508d5a0dc49c5696682235d563e546a"
+    },
+    {
+      "path": "src/AutoSync/MongoAutoSyncDriver.php",
+      "sha256": "8f8115010ebc825e506c27e3d3d380f67a345ad80b81c19dfc8faa514f44cd2f"
+    },
+    {
+      "path": "src/AutoSync/PendingDeletion.php",
+      "sha256": "3ae55036048f3091d8243755d0cd12dade15cd6e5d822e46a60f4eead6b5ae16"
+    },
+    {
+      "path": "src/AutoSync/RelationshipPayload.php",
+      "sha256": "38624b7cb112f17d1bddb2b80f75701438d19003157d1c0a1b593924a0edc22b"
+    },
+    {
+      "path": "src/Commands/ResumeDeletionsCommand.php",
+      "sha256": "77cca7251630b699b3471b2bb458a4c0293260a844ef912465d70ce329ef455e"
+    },
+    {
+      "path": "src/Contracts/SyncsWithMongoAutoSync.php",
+      "sha256": "c9b8291da8ec1ec5167f0eb7f8281ed2c179e09a9cfca862d604a756572600e7"
+    },
+    {
+      "path": "src/Exceptions/AutoSyncConfigurationException.php",
+      "sha256": "6c3e60709b0dc68b8bec1dbd22ed59c70d9d15a0ceb3eaba501ff2b97fc4822a"
+    },
+    {
+      "path": "src/Exceptions/DeletionInProgressException.php",
+      "sha256": "ebed901fb3ea4b38953ed1965e57a19b8d820c70df6d4c87be2007341c1b0155"
+    },
+    {
+      "path": "src/Exceptions/IncompleteDeletionException.php",
+      "sha256": "154e2ffbfdb9a55d500162928b1b2c53ceefb39b01acdc9edddd4ecf5c52b914"
+    },
+    {
+      "path": "src/FilamentMongoDBPlugin.php",
+      "sha256": "a3a65faa69fe2b0ae402c8d9c92cfc75a52702eccf01800e0b64ad972c569271"
+    },
+    {
+      "path": "src/FilamentMongoDBServiceProvider.php",
+      "sha256": "e557b9e9d3a114e72da5ce1ffdec925d73c2d99b4a1a6153d6682f92607916b8"
+    },
+    {
+      "path": "src/Resources/Pages/Concerns/CreatesWithMongoAutoSync.php",
+      "sha256": "4f82578d1f0b3b55cc5f2504ec2be019685d5d32521e263c3eefa07900f0b231"
+    },
+    {
+      "path": "src/Resources/Pages/Concerns/EditsWithMongoAutoSync.php",
+      "sha256": "39b51786e8f2c456d43961e89d05ed3649e638cf554a2228fcd2f315fbbfa44e"
+    },
+    {
+      "path": "src/Tables/MongoSearch.php",
+      "sha256": "c3260a31eef4457e4784024cb856938553b70b607f374611bab7456223436ee4"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/filament-mongodb/v0.3/index.md",
+      "route": "/filament-mongodb/v0.3/",
+      "sha256": "1c29f138c2b9d8b4d9f03feaeeef521aac96ecefd5e71226c7209610f7b1e317"
+    }
+  ]
+}

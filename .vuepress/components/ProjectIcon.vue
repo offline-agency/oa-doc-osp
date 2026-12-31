@@ -17,6 +17,9 @@ const ICONS = {
   'image-puzzle': { d: ['M4 4h7v4.2a1.6 1.6 0 1 0 0 3.6V16H4z', 'M13 4h7v12h-4.2a1.6 1.6 0 1 0-3.6 0H13z', 'M4 18h16'] },
   'laravel-email-chef': { d: ['M3 6h18v12H3z', 'M3 7l9 6 9-6', 'M15.5 15.5h4'], dot: [17.5, 15.5] },
   pgr_dmmsy: { d: ['M5 18L10 8L16 14L19 5'], nodes: [[5, 18], [10, 8], [16, 14], [19, 5]] },
+  'filament-mongodb': { d: ['M3 5h18v14H3z', 'M3 9h18', 'M12 11c1.9 1.6 1.9 3.6 0 5.2c-1.9-1.6-1.9-3.6 0-5.2z', 'M12 14v3.4'] },
+  'laravel-mapserver': { d: ['M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z', 'M9 4v14', 'M15 6v14'] },
+  'php-shapefile': { d: ['M5 7L14 4L20 12L13 20L4 16z'], nodes: [[5, 7], [14, 4], [20, 12], [13, 20], [4, 16]] },
   'aws-blockchain-laravel': { d: ['M3 9h6v6H3z', 'M15 9h6v6h-6z', 'M9 12h6'] },
   'laravel-fatture-in-cloud': { d: ['M6 3h9l4 4v14H6z', 'M15 3v4h4', 'M9.5 11.5l5 5', 'M14.5 11.5l-5 5'] },
 }
