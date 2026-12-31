@@ -4,8 +4,8 @@
   "pages": {
     "/": {
       "file": "README.md",
-      "sha256": "1f76eea7c9ea959a9dd28ac6ba8434d979fb9986e1e581dc6c619521d64ba7cb",
-      "changedOn": "2026-12-29"
+      "sha256": "4e1f8ab8faab3e02a1c1d096ff61490b1d9c7c82fbb5cdef9c283ca0e924b3be",
+      "changedOn": "2026-12-30"
     },
     "/open-source-philosophy/": {
       "file": "open-source-philosophy.md",
@@ -14,8 +14,8 @@
     },
     "/laravel-cart/": {
       "file": "laravel-cart.md",
-      "sha256": "28a80d390b6665bbd83c69f968ad587a4df0197d39734252841cdc801fe2abf5",
-      "changedOn": "2026-11-23"
+      "sha256": "a7726dbce3d9d7aacb3465f8e9d946c5fdf52a60f4fb8211d5de270f73ae649e",
+      "changedOn": "2026-12-29"
     },
     "/laravel-webex/": {
       "file": "laravel-webex.md",
@@ -34,8 +34,8 @@
     },
     "/laravel-mongo-auto-sync/": {
       "file": "laravel-mongo-auto-sync.md",
-      "sha256": "7c16da58e32ecfeba752ad78b51e4eeb62a611198c33ae90c702fbbc50225ff9",
-      "changedOn": "2026-10-16"
+      "sha256": "f6dc7cdcd42538c1719c8037b8c30e03056f6bc85643699fb8e5a668c329e3e6",
+      "changedOn": "2026-12-29"
     },
     "/laravel-fatture-in-cloud/": {
       "file": "laravel-fatture-in-cloud.md",
@@ -74,8 +74,8 @@
     },
     "/spid-laravel-trentino/": {
       "file": "spid-laravel-trentino.md",
-      "sha256": "e08fc7663392faeed2b096a7281e8e38a4f8087446b9d0ea897fc2db7e60a1ec",
-      "changedOn": "2026-10-16"
+      "sha256": "ae02774e406b9b1d9a7168f13cc25dcf05fc455421da5c87c9b7c3e19c019435",
+      "changedOn": "2026-12-29"
     },
     "/filament-spid/": {
       "file": "filament-spid.md",
@@ -264,108 +264,118 @@
     },
     "/laravel-cart/v4/": {
       "file": "versioned/laravel-cart/v4/index.md",
-      "sha256": "d34c7524dd7f4f05596ff35cf12d06ed6d31fd0d007d9bf9717093a1cf385e4b",
-      "changedOn": "2026-11-23"
+      "sha256": "a0356fc3fc962993626e09197986a579668e67af4c559e512c9a7d47f4d6409b",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/agents/": {
       "file": "versioned/laravel-cart/v4/agents.md",
-      "sha256": "e5234193e778a091842b73036e19893aea38eb1abc6662f33c8da3f47d605254",
-      "changedOn": "2026-11-23"
+      "sha256": "c26a77223b85ee0b2c1cd270729ac0b0404657a38257384f7c235c7397bb3502",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/alternatives/": {
       "file": "versioned/laravel-cart/v4/alternatives.md",
-      "sha256": "bca9ec9c962e534be850d361f4302d449eac7fda5da7e1c3e21d51b2d767b75f",
-      "changedOn": "2026-11-23"
+      "sha256": "ea454e0a3c5d653efe7f0d9aa52025356348827b621edeed26b944b6bc09f9d3",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/api-and-mobile/": {
       "file": "versioned/laravel-cart/v4/api-and-mobile.md",
-      "sha256": "50de50f3d2f2705d7d090f5b682ac269bc1718da9dcdf16fa012ce73b1748378",
-      "changedOn": "2026-11-23"
+      "sha256": "d3872a2a423ed98bffa5b382ba12966745e165e566da19f884ed94f783bf505a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/authentication/": {
       "file": "versioned/laravel-cart/v4/authentication.md",
-      "sha256": "7242ec2ea7deb2fc4a38de9a47fa0fd89882b7a947cd6acbe1e41c4475d70946",
-      "changedOn": "2026-11-23"
+      "sha256": "0e1055ffdcd25a82517094ebc240ea881ee9b00baf0f3b37b94231c11770e4fa",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/capabilities/": {
       "file": "versioned/laravel-cart/v4/capabilities.md",
-      "sha256": "590e727a8e486ae67591c10c90a7e1967195caae770586f3063fece3f692fcfb",
-      "changedOn": "2026-11-23"
+      "sha256": "30031ccd3c5e71787c06997581993499e273f963a576a68ce653aa68ace12c1e",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/choosing/": {
       "file": "versioned/laravel-cart/v4/choosing.md",
-      "sha256": "37df59b2a2f7bf7ae71f94a27a167c8b6ff461dfddf0bd63197b8ae135f213dd",
-      "changedOn": "2026-11-23"
+      "sha256": "ec40f5463bcd1aaf5cb08ccd68b3549d151849bca0ac6621f1bdf31933827c4b",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/configuration/": {
       "file": "versioned/laravel-cart/v4/configuration.md",
-      "sha256": "1327f914ad4061c0a5b05ff646f57ddf44c61c57e5b35e3070dede5aa3db91d2",
-      "changedOn": "2026-11-23"
+      "sha256": "2aa5d0c9d160925ae0b1cf9e7cd744cd58850df21b899da466abe1050f1e9822",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/coupons/": {
       "file": "versioned/laravel-cart/v4/coupons.md",
-      "sha256": "cd9e98c433fef0eb66d8652581bca133e5b3cc6bf837f62cd76390a9223c9225",
-      "changedOn": "2026-11-23"
+      "sha256": "6eecc24bdbc0f1af6427084b979eeb4d2008d5106ae56358ee10d43179ea5f77",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/installation/": {
       "file": "versioned/laravel-cart/v4/installation.md",
-      "sha256": "1fd7633687f5836ff0c8ba155405a1a689b8bfdf9673f9a966b9cb35b89fdc96",
-      "changedOn": "2026-11-23"
+      "sha256": "951ce880c7a2b0bdd38f9ff67cb0e89b75b9b340a35a120d0553bdbd00b6b9ee",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/integrations/": {
       "file": "versioned/laravel-cart/v4/integrations.md",
-      "sha256": "144e2c2323acae906897709575a480694b999092b0536bdbd7c6c27f1c461d3f",
-      "changedOn": "2026-11-23"
+      "sha256": "4cca15715f7e9f1c1e33e40669619df648028132d49ed63d37161a0f53ca6988",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/money-and-tax/": {
       "file": "versioned/laravel-cart/v4/money-and-tax.md",
-      "sha256": "0c9c0e0eaaeafb09cab0a6c79cb284432fc5c2a0fd98388941fc0263c4502c86",
-      "changedOn": "2026-11-23"
+      "sha256": "4fbd8224f9ef4999d7e41b40bea78845d9517d8a98f09e0eb9737e7269a0ed74",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/v4/performance/": {
+      "file": "versioned/laravel-cart/v4/performance.md",
+      "sha256": "19d093ba0869ea8378c99c9ef61cf13bead2ff6ef829811046252ccc4cc099a9",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/post-discount-tax/": {
       "file": "versioned/laravel-cart/v4/post-discount-tax.md",
-      "sha256": "bc62309951184c667ace9c094d8eaca9161c18fc86d97cc08dd20861c699f0c6",
-      "changedOn": "2026-11-23"
+      "sha256": "3e4043932c7135fef5c0feb274cfced087ba263b827d8e35078d4abd4814bd5b",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/v4/product-identity/": {
+      "file": "versioned/laravel-cart/v4/product-identity.md",
+      "sha256": "1b573607291e53ea1edddf6fbcb0eb88247da9d9e30be7a4b8edf6b30e021d9a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/redis-sessions/": {
       "file": "versioned/laravel-cart/v4/redis-sessions.md",
-      "sha256": "d2ce51851d40fe5cc17b59c04993256cb6437b07a90ec76e0fab15394a78ad37",
-      "changedOn": "2026-11-23"
+      "sha256": "bd2aa6b7844505d7373c079c30a17db42963ffe59201d6e2a2814a6cf39c84dc",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/reference/": {
       "file": "versioned/laravel-cart/v4/reference.md",
-      "sha256": "05dab5ed4574a0752a92cb897fb4b00b8ea098f7de99bed406465c50fdd317f6",
-      "changedOn": "2026-11-23"
+      "sha256": "d894f20e78c07163ac789f0576327f41c66e22106a627a53bfab5c700475f7c1",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/storage/": {
       "file": "versioned/laravel-cart/v4/storage.md",
-      "sha256": "edd02b9cc3b95266cb78652932cf38a85eb532e947f6728d4e86c298eb31dfc1",
-      "changedOn": "2026-11-23"
+      "sha256": "42a46e0feed96a304c88671c8622891b114788df204e24e25cb327ee6997a239",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/testing/": {
       "file": "versioned/laravel-cart/v4/testing.md",
-      "sha256": "c492896e0d5868ddad1e0b429582a3f48420328e526fcaa54b7e171ddb9dd8f6",
-      "changedOn": "2026-11-23"
+      "sha256": "4a229bdd5f17d95cdff0eb6aa2fd41aaeb5f76b52f19b3cae96d9585b44a2f26",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/troubleshooting/": {
       "file": "versioned/laravel-cart/v4/troubleshooting.md",
-      "sha256": "cb746fe77a0a609f3b44d1cbf87ca9a967db73de09fa31c525d32f0d52501402",
-      "changedOn": "2026-11-23"
+      "sha256": "0cb85cd574c365d825c444f09355633fadf2ebce6540ce10c2f08013a5d4ecea",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/upgrading/": {
       "file": "versioned/laravel-cart/v4/upgrading.md",
-      "sha256": "fee5dbaa2894819618d13291a26e066cec0939c5ba3b2ca1a0a986d254d43c14",
-      "changedOn": "2026-11-23"
+      "sha256": "9e2611c410bfd0bfb15ee6fcac71d1b960ef30fc4c85483ab11782be60e4faf8",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/usage/": {
       "file": "versioned/laravel-cart/v4/usage.md",
-      "sha256": "59b51c83dc9e7cb2118b1124bfb60ed09d6083219a2fb837ee9fc10d83f5003c",
-      "changedOn": "2026-11-23"
+      "sha256": "2aed5c65307ccda0d193a71836e62b0f3bf1958a85d625477cb1fa0a5c55fa8a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/v4/variants-and-wishlist/": {
       "file": "versioned/laravel-cart/v4/variants-and-wishlist.md",
-      "sha256": "9a53477fc0e88300d6466b216912c0a6ba08c5a5baa229dc679f598da1a923d2",
-      "changedOn": "2026-11-23"
+      "sha256": "f1502504ea6bab003fcab0158d7ca92909024b573930045fb6361fdee43a8485",
+      "changedOn": "2026-12-29"
     },
     "/filament-spid/v1/": {
       "file": "versioned/filament-spid/v1/index.md",
@@ -402,6 +412,36 @@
       "sha256": "a856bbd5a40a0f11482254c5edc11aa648b0efa7fb6196885b07a09b2fdae4cd",
       "changedOn": "2026-10-18"
     },
+    "/filament-spid/agents/": {
+      "file": "filament-spid/agents.md",
+      "sha256": "a8e1661a56cc08992a9b59b6077d45dfb0d4337d390304272d7a875a249e6bad",
+      "changedOn": "2026-10-18"
+    },
+    "/filament-spid/configuration/": {
+      "file": "filament-spid/configuration.md",
+      "sha256": "9940698a27285676783c5b9b7b6eb4907035576e545eafe4d2ad8144e47e2339",
+      "changedOn": "2026-10-18"
+    },
+    "/filament-spid/diagnostics/": {
+      "file": "filament-spid/diagnostics.md",
+      "sha256": "f2a3f1808a87bc34fedbe8e81885183a09b318b5267a92102f69e9b110b9ee5b",
+      "changedOn": "2026-10-18"
+    },
+    "/filament-spid/installation/": {
+      "file": "filament-spid/installation.md",
+      "sha256": "83a83d169aa468fe386aef869c79b616ed90899ada35433ef1c6349081d46fdc",
+      "changedOn": "2026-10-18"
+    },
+    "/filament-spid/security/": {
+      "file": "filament-spid/security.md",
+      "sha256": "b2cf866d95565b44e44dc28d87ea4aa2c9c6452206b77a9e3e819e80bcedb89b",
+      "changedOn": "2026-10-18"
+    },
+    "/filament-spid/troubleshooting/": {
+      "file": "filament-spid/troubleshooting.md",
+      "sha256": "981dd2739e4221b33eaeb0092c5c20a9071dd34e60aa5d0a37f00652888b0b03",
+      "changedOn": "2026-10-18"
+    },
     "/filament-spid/v0.1/": {
       "file": "versioned/filament-spid/v0.1/index.md",
       "sha256": "fd959dfe7596537130b1881f89995dae6e4fae3da51f8c4356763f36c42233ae",
@@ -429,118 +469,128 @@
     },
     "/laravel-cart/0.1.0/": {
       "file": "versioned/laravel-cart/0.1.0/index.md",
-      "sha256": "2917ecb059ead920309ffe4f8198066f703e5c9b5745aef8dd979b062c903b12",
-      "changedOn": "2026-11-23"
+      "sha256": "fbaa711a533040252040a32eb3f37e55d683240477bab5e7e908f3fc63b4015f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/0.1.1/": {
       "file": "versioned/laravel-cart/0.1.1/index.md",
-      "sha256": "d0f2fe43180705c767e344059fc1c46abc5fa3073fc92b966da4733245c65c90",
-      "changedOn": "2026-11-23"
+      "sha256": "7467e737c162890824d97ba16e8f7739b3674bf854e31787c8447dbd409b9091",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/1.0.0/": {
       "file": "versioned/laravel-cart/1.0.0/index.md",
-      "sha256": "867c778ee2623ef5961d81d42cfb36c0e4318f0dffad0e8d2dd3c4cf6aaa016a",
-      "changedOn": "2026-11-23"
+      "sha256": "71d50fa4bce885349c42adbe13eb0b2d2c3488b974eb16f65e58730b0786d0bb",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/1.0.1/": {
       "file": "versioned/laravel-cart/1.0.1/index.md",
-      "sha256": "a7082ac4be2501b4ffabc927ba6510238483b5cff9ca06cc9fb35625f62a54d9",
-      "changedOn": "2026-11-23"
+      "sha256": "8707dcd47baec02ad5aa492d57f820503133b3f94df56f5acd724871b42dfbcd",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/1.0.2/": {
       "file": "versioned/laravel-cart/1.0.2/index.md",
-      "sha256": "f15f4339aae085bc62ecedeacbbbfe7e36b791832653d643693899d6715e6671",
-      "changedOn": "2026-11-23"
+      "sha256": "b302b42733bfa4614b8f60dcf97e2a0e4c4e24a9d088cce45ad305db1c5e966e",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/1.0.3/": {
       "file": "versioned/laravel-cart/1.0.3/index.md",
-      "sha256": "2ff3e806271408c70466bf151a5027d4530e152679f1d771e57bf8fabdd1d460",
-      "changedOn": "2026-11-23"
+      "sha256": "6a59ace82412b6c8ca5a317a9413a3ca784e8a4feb982dcb01f21472a19897ad",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/1.0.4/": {
       "file": "versioned/laravel-cart/1.0.4/index.md",
-      "sha256": "4d66e2bb9075dc8aad11c2744cfbf00ce9edac8aed270c7a0f05626e06bdbab4",
-      "changedOn": "2026-11-23"
+      "sha256": "a413c2b7931ace485d5b3dc26e94a37e884759728e51035aa099212409eadedc",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/2.0.0/": {
       "file": "versioned/laravel-cart/2.0.0/index.md",
-      "sha256": "3cbe8baef94e701fa9ab34f0d41faf7edecb6ea367400d5a124864d2408cfa32",
-      "changedOn": "2026-11-23"
+      "sha256": "d574e127d86edaf03e2be14ceff8f99fbe61c4975d2e6f087d99270d2e0b9401",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/2.0.1/": {
       "file": "versioned/laravel-cart/2.0.1/index.md",
-      "sha256": "6c1d40637ea3b74748229cce512acd0345f658df6aa9657115927db60655432d",
-      "changedOn": "2026-11-23"
+      "sha256": "768fd8a6c909702a47f61ce832612583030941b41746de6a8c8ef0abd587c132",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/2.0.2/": {
       "file": "versioned/laravel-cart/2.0.2/index.md",
-      "sha256": "c8511428babde6e1b05a3f9e6882fcf5545f2383912816a4937208c4c25df54a",
-      "changedOn": "2026-11-23"
+      "sha256": "377828a0a97a3f912bab6cc7338aebfa0c95d754e9dfb2885dd500e9ff8da0b8",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.0.0/": {
       "file": "versioned/laravel-cart/3.0.0/index.md",
-      "sha256": "9ab6efbab2a9b50e4e12cd9675e2c31171e05a6da35c3db381c1a4179c2c555d",
-      "changedOn": "2026-11-23"
+      "sha256": "401bb37aa3121c73c7e7e8a2558a033cb288066652364ceaba3c86e9eff6101d",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.0.1/": {
       "file": "versioned/laravel-cart/3.0.1/index.md",
-      "sha256": "28f6d69930568584f38e09625ae0de2e4351dbb7e6eacc18d3ac23dfb3620b49",
-      "changedOn": "2026-11-23"
+      "sha256": "ae085caf834beab49e5c9f7c91e93edd2af0d70e0868cca55c60bbc5f14e62ff",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.0/": {
       "file": "versioned/laravel-cart/3.1.0/index.md",
-      "sha256": "f18bc2456841e0fdd178879d8203ab6b29925dc94bf63b1a72dece29f417796a",
-      "changedOn": "2026-11-23"
+      "sha256": "7687f2b358b43f25cc958f4b693226c571b859f8c5ff9faa4735b916d22dc00a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.1/": {
       "file": "versioned/laravel-cart/3.1.1/index.md",
-      "sha256": "37d4811115c4d1d133afce46955510381dfd2f912497dd73150e8d519f616b68",
-      "changedOn": "2026-11-23"
+      "sha256": "50a465a982fb4e5a652ed0729e8e472fd9a990d320a354fa403dc754676b4328",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.2/": {
       "file": "versioned/laravel-cart/3.1.2/index.md",
-      "sha256": "a620daba1fb89a9995c0b1e31cad6d28b61ba7e827b869ee1cff0a933d8df0ae",
-      "changedOn": "2026-11-23"
+      "sha256": "d6451641da6f145bf759d40e02d9ebb3e7a453760241c8a721e10f37b010c93d",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.3/": {
       "file": "versioned/laravel-cart/3.1.3/index.md",
-      "sha256": "d7d5f43d46ffff1d443a454a26795b0aa01a72e465b747df929af389953b3a12",
-      "changedOn": "2026-11-23"
+      "sha256": "80789abfd2b19b1f7a6baa23f1b1a6fddd256e9ec8add674911302c0889c4f23",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.4/": {
       "file": "versioned/laravel-cart/3.1.4/index.md",
-      "sha256": "fe81897f48e1f1d4f731ada186f30b36064b1abed5232bdcb54088829ca67404",
-      "changedOn": "2026-11-23"
+      "sha256": "69035a915986b81cf1aa41298b5f6eb40a0c718279315878bf2fa9f4e2f2ebfa",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.1.5/": {
       "file": "versioned/laravel-cart/3.1.5/index.md",
-      "sha256": "e7f97c22d50bfe9b994c214a7506a3a16d516ed821319e1a27f2f37bb6da709d",
-      "changedOn": "2026-11-23"
+      "sha256": "63d5df03b72f592e708763cf39332fc155fe52fdd99090936dbd3e7f2cc29273",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/3.2.0/": {
       "file": "versioned/laravel-cart/3.2.0/index.md",
-      "sha256": "184b80b0c04b037a7c27b7e0e906c3386f9b18e7cc804e1117779a51ec45138f",
-      "changedOn": "2026-11-23"
+      "sha256": "7c9754f563a555eedf79e1be19bb39fc96ef63e17fcd3aa60f2e8cdd4bb3b200",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/4.0.0/": {
       "file": "versioned/laravel-cart/4.0.0/index.md",
-      "sha256": "c98b3def3c2c63dd9fa482ae0dd5115a8c4ace98e410bc5777c6752cd5baf4be",
-      "changedOn": "2026-11-23"
+      "sha256": "38f11ef68750643c2d23bab45e74133a825d89563c8390234c4a5d3f20d77545",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/4.0.1/": {
       "file": "versioned/laravel-cart/4.0.1/index.md",
-      "sha256": "65d594dd6788303bdc93506d71c0dae5d8ece7fe9e54ec723b7f0e65f9b53af7",
-      "changedOn": "2026-11-23"
+      "sha256": "17474e00e965e2a64393d153ba04996b71d5289030986b55f5314694dc69b9c5",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/4.0.2/": {
       "file": "versioned/laravel-cart/4.0.2/index.md",
-      "sha256": "287a5bd4c6022b794a49266673d32caf5d1d310155c995cfc8aae70e9ce0354e",
-      "changedOn": "2026-11-23"
+      "sha256": "ff15e3df4117cd39f05f634d28d5abc7239bb95cde92b285afcdb30215948e5f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/4.1.0/": {
       "file": "versioned/laravel-cart/4.1.0/index.md",
-      "sha256": "9b032fd09dfae51623bb6a63fa0d88f7907577857d14166277640d5aa1f718fb",
-      "changedOn": "2026-11-23"
+      "sha256": "c76eb13695a26584b11b106f04fc3b8200024554bf630966f61dfb43613ee8c1",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/4.2.0/": {
+      "file": "versioned/laravel-cart/4.2.0/index.md",
+      "sha256": "754a290b72bfbce8c1cb7dc66bd42c143ad07aa5b5a3b885ba8c9b5123100124",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/4.2.1/": {
+      "file": "versioned/laravel-cart/4.2.1/index.md",
+      "sha256": "db52396764cf15d507aedd5a8bda51d1a885319d42815efd1d40249fa9781ffb",
+      "changedOn": "2026-12-29"
     },
     "/laravel-webex/1.0.0/": {
       "file": "versioned/laravel-webex/1.0.0/index.md",
@@ -624,133 +674,133 @@
     },
     "/laravel-mongo-auto-sync/1.0/": {
       "file": "versioned/laravel-mongo-auto-sync/1.0/index.md",
-      "sha256": "1581b8b18cdbc54ed4329aa602e2402e4d223f9d5c52d837619bc0b785bc2e25",
-      "changedOn": "2026-11-23"
+      "sha256": "d2b2ecd84d123c4dea64eaa8bbf490b5e7d8d09489fc3570284506b27162694a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.1/": {
       "file": "versioned/laravel-mongo-auto-sync/1.1/index.md",
-      "sha256": "5d77113906cdbd0321459b2988e757b3a6e5554241204c71bec9c88f2008b5c8",
-      "changedOn": "2026-11-23"
+      "sha256": "b3761e3ae4d91c8666b9210a1deb44edc2458593c111ba7652d794a457bfafc5",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.2/": {
       "file": "versioned/laravel-mongo-auto-sync/1.2/index.md",
-      "sha256": "ca76119d109031e97e63d9887ee2ed6c283ac0795796df332ab6b7a436b11234",
-      "changedOn": "2026-11-23"
+      "sha256": "fcca1190aac2d3cdc5ffbdf341b4da9a91196c3728583227f5e9ebb5c1021d70",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.3/": {
       "file": "versioned/laravel-mongo-auto-sync/1.3/index.md",
-      "sha256": "434ee217403e4e42a5268ae76861fdcc167d4cb6fe602dca9eac2d78784e097f",
-      "changedOn": "2026-11-23"
+      "sha256": "7cee887fdab8d96d006477d3d58346df4e422de69cce1471891bf6f03599ab01",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.4/": {
       "file": "versioned/laravel-mongo-auto-sync/1.4/index.md",
-      "sha256": "3355b2761611ae3e91514add7a1cefcb6e23043cb5c1d17c4ab44fddad47c76c",
-      "changedOn": "2026-11-23"
+      "sha256": "bf880ac2fcb60ab4b59341d91016dcc4c965e492fc609a53a43516dfb7cc974e",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.5/": {
       "file": "versioned/laravel-mongo-auto-sync/1.5/index.md",
-      "sha256": "488fabe57730373786ed4e7286ec4471d8ae3c8132f683737133d8eb1f400525",
-      "changedOn": "2026-11-23"
+      "sha256": "d0f473d6ba7efe6cb59cd402bbf45e3f17c0557a62aa333aa374e039f91022c1",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.6/": {
       "file": "versioned/laravel-mongo-auto-sync/1.6/index.md",
-      "sha256": "befc03b221ef27220ef1bb214cea2c71bc5d8a6a6fef0433155e572e4843b11d",
-      "changedOn": "2026-11-23"
+      "sha256": "5098c5d053027299d3d7bf94ea4cd6f62f08655b4c87e118d60037a7cdb650e5",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.7/": {
       "file": "versioned/laravel-mongo-auto-sync/1.7/index.md",
-      "sha256": "e5670522cbd02e3893c8c2909ee8c2219e3e87188eb131beb63e655e72747920",
-      "changedOn": "2026-11-23"
+      "sha256": "86027b5a1d905dc2f097e33dc047bf9a08c73dda141ca901cf2dff7a9c3b88f5",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.8/": {
       "file": "versioned/laravel-mongo-auto-sync/1.8/index.md",
-      "sha256": "e6494f756c5e4a2367074c9793f9fa4bf3d7b0a56f197416f440a041a7ca1baf",
-      "changedOn": "2026-11-23"
+      "sha256": "67805dbf643034127078cd553d3d4a41071a557827ac5529323228558a76bc88",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.9/": {
       "file": "versioned/laravel-mongo-auto-sync/1.9/index.md",
-      "sha256": "b539d9443f555324fc9e1e45a1955ec2cf2512d8d6608945aa7ea7952579357e",
-      "changedOn": "2026-11-23"
+      "sha256": "c2866cbb34ada66de169849e1f60600f6caa99473fc3b5e55a4e899307df3eec",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.10/": {
       "file": "versioned/laravel-mongo-auto-sync/1.10/index.md",
-      "sha256": "687b027dd4332b8b5e562a52b006d6ff807ce229744af17d73331d87e4df85ee",
-      "changedOn": "2026-11-23"
+      "sha256": "ba532e1c193f38f0ed1ee686955982cc63133612f9df42d4c6209333616b09f8",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.11/": {
       "file": "versioned/laravel-mongo-auto-sync/1.11/index.md",
-      "sha256": "77d52961929b16b522863279cc0b5b9f519b092eb80c9493241f7b3c1e84e278",
-      "changedOn": "2026-11-23"
+      "sha256": "5f81999e0109b89a1cbd16d36a818abf28d7706fb62a08b65ff4e9fc3d30307e",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.12/": {
       "file": "versioned/laravel-mongo-auto-sync/1.12/index.md",
-      "sha256": "be3e1039d2b87a83a0fe90f532d36d9a30eaafeac75174fa690a912eb1be31bd",
-      "changedOn": "2026-11-23"
+      "sha256": "c021f5cec8ce622674d105f53157c3e0fe009278f432d53d076203e96fe5774f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.13/": {
       "file": "versioned/laravel-mongo-auto-sync/1.13/index.md",
-      "sha256": "9eec5fc07fd16dd675c4490df3f628a243b7447102efe7a7dbfb52c55f3ba2ac",
-      "changedOn": "2026-11-23"
+      "sha256": "eed08c295eaf38f36725154bb3f449e7f068ece985453b9095589ec998ce020b",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.14/": {
       "file": "versioned/laravel-mongo-auto-sync/1.14/index.md",
-      "sha256": "668fd81872f5f75abf27d988d3c35a46f02fdf35bb1d86b8f619cd4a26c8ae91",
-      "changedOn": "2026-11-23"
+      "sha256": "183bc9ec742bcd361173d024be3c705b63246c85157ba51d1ef6740f81b7c5cd",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.15/": {
       "file": "versioned/laravel-mongo-auto-sync/1.15/index.md",
-      "sha256": "ba8735e787be38ac00739f0a3e43bd08542d427b85e5290e7abe04469b914277",
-      "changedOn": "2026-11-23"
+      "sha256": "0ad26fd19e95ab1745b16c2e5985dc73fe355da66a594171f92cfa589dd2da7a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.16/": {
       "file": "versioned/laravel-mongo-auto-sync/1.16/index.md",
-      "sha256": "b3963051c40adecc3c590351c08848754e88dc78f87ccba6c7b397da03ea4b8e",
-      "changedOn": "2026-11-23"
+      "sha256": "79bf7ebc2ecc1cd6148660d81a73597cd69b7549d57b432a97d2ec03997cc008",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.17/": {
       "file": "versioned/laravel-mongo-auto-sync/1.17/index.md",
-      "sha256": "3a8d156aa05faddb9bfdcad548ea398db04aaadf13e08cd4a4ea5e6df652423c",
-      "changedOn": "2026-11-23"
+      "sha256": "e1392a0fd8b695b24633c6711bcfa0b6b042979f3fa1692fbd9a6989e9e205d3",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.18/": {
       "file": "versioned/laravel-mongo-auto-sync/1.18/index.md",
-      "sha256": "c00f3e1c3131697ca4925c2b9f502d0867a7002b30989ea8928280ca3b181a08",
-      "changedOn": "2026-11-23"
+      "sha256": "fb3fe4d4b32f9a859217936622c21ddaa7f59ed56377fc7c2eaefb3f20ef611b",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.19/": {
       "file": "versioned/laravel-mongo-auto-sync/1.19/index.md",
-      "sha256": "1b2ed6273c4bf705be56d781cd6818e1038051b48c2001d993b2b7870a8b0160",
-      "changedOn": "2026-11-23"
+      "sha256": "6cafaf717558397282aa0c42b8d9fc70aec35bb07f3ff34a9f54058cbb24e6a7",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/1.20/": {
       "file": "versioned/laravel-mongo-auto-sync/1.20/index.md",
-      "sha256": "97c5df553c9f4ecc79f876601a0a30ccf47c267151b0ad1cce76bb6ffc7a7deb",
-      "changedOn": "2026-11-23"
+      "sha256": "aeb79f936cf9241c846d12fccb8a01476a479520189b82af8f895a219bba0f68",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/2.0-alpha.1/": {
       "file": "versioned/laravel-mongo-auto-sync/2.0-alpha.1/index.md",
-      "sha256": "d362acc0bcebf7f2ea4a5a79f4fc5e9a4f96a2fad6f1bf2c27468f6657f30c89",
-      "changedOn": "2026-11-23"
+      "sha256": "2bdda2e9e3804a234368308c19d1c801db6a61d1f2e0136a7b11ad6b1875c195",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/2.0-alpha.2/": {
       "file": "versioned/laravel-mongo-auto-sync/2.0-alpha.2/index.md",
-      "sha256": "bab971c7c7f29dcdff9efa73b3e528a0b17b5e6c7b966acd779b1aefb4070345",
-      "changedOn": "2026-11-23"
+      "sha256": "c2646e841d1162a6080109a5fc677eea1a8a7dd3819088f057473d8da51ba2e0",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/2.0/": {
       "file": "versioned/laravel-mongo-auto-sync/2.0/index.md",
-      "sha256": "3171d14532eac89fbc2bc97c9b20e1a72f75ccfc867781c105a3ffba309efc50",
-      "changedOn": "2026-11-23"
+      "sha256": "b42ff06be329bc87737445b1c13690cfa643908078a7464c627f30fd0de5639f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/3.0.0/": {
       "file": "versioned/laravel-mongo-auto-sync/3.0.0/index.md",
-      "sha256": "91b6fd96c5d4d895b47971312e50d74962901d45a1d292d25e0011ad3f875419",
-      "changedOn": "2026-11-23"
+      "sha256": "9380856303a8694e86deac404fd70c97b10db972c90ef0e65bd637f815ebdc95",
+      "changedOn": "2026-12-29"
     },
     "/laravel-mongo-auto-sync/3.1.0/": {
       "file": "versioned/laravel-mongo-auto-sync/3.1.0/index.md",
-      "sha256": "6824ae82473333643e5dd0dc80bcdf9fedde5e6359b7bf00d916698e84114720",
-      "changedOn": "2026-11-23"
+      "sha256": "ac7ac5e65c76d06ebc6f3276fe5c2db5487c1de7e01bd235a6dcd96f37b5c1d6",
+      "changedOn": "2026-12-29"
     },
     "/laravel-fatture-in-cloud/1.0/": {
       "file": "versioned/laravel-fatture-in-cloud/1.0/index.md",
@@ -884,18 +934,18 @@
     },
     "/spid-laravel-trentino/v2.0.0/": {
       "file": "versioned/spid-laravel-trentino/v2.0.0/index.md",
-      "sha256": "275c2d9690810473b82a86b02720574c4301d53d1d7784fdf2b8f5b11086292a",
-      "changedOn": "2026-11-23"
+      "sha256": "e883daff09f8fd1d7cd54759cbc0d471bedec8f70fcbad28036fc1fae8a98047",
+      "changedOn": "2026-12-29"
     },
     "/spid-laravel-trentino/v2.1.0/": {
       "file": "versioned/spid-laravel-trentino/v2.1.0/index.md",
-      "sha256": "18e8e30e9428480f6a9ee5ddbbce2ac3f5142c042ad21213aff09cd74616598d",
-      "changedOn": "2026-11-23"
+      "sha256": "ea4db21ef49ecb3d11a3fc400395579d9f5ebafb55aab3f98ae0aaf0ace8837a",
+      "changedOn": "2026-12-29"
     },
     "/spid-laravel-trentino/v2.2.0/": {
       "file": "versioned/spid-laravel-trentino/v2.2.0/index.md",
-      "sha256": "927edf7aeb5a6dac95189d4df5154d6e5fbeadc24f449109c2fd490735a8255e",
-      "changedOn": "2026-11-23"
+      "sha256": "c3cb96e28d8f2a4606a5a50da6e2bd2e62be0b27eedc5bc12911df55173a13a5",
+      "changedOn": "2026-12-29"
     },
     "/filament-spid/0.1.1/": {
       "file": "versioned/filament-spid/0.1.1/index.md",
@@ -967,55 +1017,95 @@
       "sha256": "8f666b710a1b8863102b01c3d74a4065fa768482a4aac5150c7a11f7b7031328",
       "changedOn": "2026-11-23"
     },
+    "/laravel-mongo-auto-sync/v4.6.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.6.0/index.md",
+      "sha256": "5967b5b23f543bc7ab8b2da93f5404d6925f67a4999eea5e697c9dd816904d49",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.0.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.0.0/index.md",
+      "sha256": "e91739d129e847ec1a7369443635572cf4fa6b93a6a459cf2866a7ca635fbf3d",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.1.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.1.0/index.md",
+      "sha256": "ed496318a3002de17644795f2e9983faa30dd42801e6c72255795981c2dadfa5",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.2.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.2.0/index.md",
+      "sha256": "9d8320753fc3aea98a858b3253735fd62b8963bff64dd4773c2fb40729c79b4d",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.3.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.3.0/index.md",
+      "sha256": "0f0b95e5ae4e236090eabafb83b0e5aca9fc83bda5c7d6efa9ba4f3f580fdd09",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.4.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.4.0/index.md",
+      "sha256": "5c086335617f049a8d53fb96b976914e6d6a53b762c522f3d7172c3e7fffb893",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-mongo-auto-sync/v4.5.0/": {
+      "file": "versioned/laravel-mongo-auto-sync/v4.5.0/index.md",
+      "sha256": "53a682cf949e5f4e27f7b8f4ec67b139c98b0c7e03e89cda08a452c70d439fe7",
+      "changedOn": "2026-12-29"
+    },
+    "/spid-laravel-trentino/v3/": {
+      "file": "versioned/spid-laravel-trentino/v3/index.md",
+      "sha256": "1b85e9f2bc60ad5d40be15e6252442c4ca159d53dad63748566cd7161bea1d48",
+      "changedOn": "2026-12-29"
+    },
     "/laravel-cart/agents/": {
       "file": "laravel-cart/agents.md",
-      "sha256": "9c8a2342ae84a3c982530463093b3db27eb9952a49de3c67589960df2932c88b",
-      "changedOn": "2026-11-23"
+      "sha256": "edb55772221fa227285d7666451c070058b63e0f066aedb7a0b96c37a054b7eb",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/alternatives/": {
       "file": "laravel-cart/alternatives.md",
-      "sha256": "3aa70e3e1d13e9f45abb41eab477517897d52cfb6794ea172e55cf93cfe3a397",
-      "changedOn": "2026-11-23"
+      "sha256": "a715a128b1ece31f0129b632699a6d1e7f63ac2c850fad4d41775d59ef0b4da8",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/api-and-mobile/": {
       "file": "laravel-cart/api-and-mobile.md",
-      "sha256": "3c8759161181842f51d45600c24630b440a4220db6a00507afc70c5c12ee7b0f",
-      "changedOn": "2026-11-23"
+      "sha256": "2ec074473ee208f106f543005d72057066c9316fb481ed61073e68e5014de13f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/authentication/": {
       "file": "laravel-cart/authentication.md",
-      "sha256": "0b363cafc3648e4e0405ea95461ffab2a7ce440b90a40bf1cf0d0cf48261048c",
-      "changedOn": "2026-11-23"
+      "sha256": "f8cb144fb808ea716002231e42017d2ec77054df575f2b948ddb9f0307344b21",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/capabilities/": {
       "file": "laravel-cart/capabilities.md",
-      "sha256": "68b9d06ddcbc727ec4901764a17bf562b42410baa7845505aafe45ab63b3b7bb",
-      "changedOn": "2026-11-23"
+      "sha256": "bc3b9168604353ece77cfddf9b3de332cc0d0e26c3579a90d1538d7c1401ba74",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/choosing/": {
       "file": "laravel-cart/choosing.md",
-      "sha256": "707d9a82be2ca03f4411c88a44c482d35078faedd6bd6131782fb139a1c657e5",
-      "changedOn": "2026-11-23"
+      "sha256": "5d06a630bd7b2de2ee2b7ddf47bd274f07f532a8d5d9d26a6edcb42e74452da6",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/configuration/": {
       "file": "laravel-cart/configuration.md",
-      "sha256": "44cc1ccaa9bf2fb71174456f170c442d4d67707782f8282adfd0c1d54cf2adab",
-      "changedOn": "2026-11-23"
+      "sha256": "ce012fa51641c5c4b0c0b1d5b34bba93d4bde7a28cbcc99e2d918ea59e66b80a",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/coupons/": {
       "file": "laravel-cart/coupons.md",
-      "sha256": "aedf7f1b758eb8ed8506d5f3000cafdc3e11d86978a8f07ccc7850c89847f3c8",
-      "changedOn": "2026-11-23"
+      "sha256": "fa4a34f6996527ad9bbec5cb2e67dc930a73492f9f7bff7540cb4095000fae05",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/installation/": {
       "file": "laravel-cart/installation.md",
-      "sha256": "bec8f75dbf3ea0616c214e5d8b6ca199b2ba7173d2b79773e607ac85c1795dd2",
-      "changedOn": "2026-11-23"
+      "sha256": "1884fc274fee9a3fe80d00b0fbba6f41d82be1deb05d7c755ea9086c53518151",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/integrations/": {
       "file": "laravel-cart/integrations.md",
-      "sha256": "7f5925093eb8c0d47ad9b04b929126ef9d51b4217992a156080fa003c90e2851",
-      "changedOn": "2026-11-23"
+      "sha256": "3481955bcc9e983163401e3a20fdde3d5b3c5b12725295e5f15b47795d674dbd",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/legacy/": {
       "file": "laravel-cart/legacy.md",
@@ -1024,43 +1114,53 @@
     },
     "/laravel-cart/money-and-tax/": {
       "file": "laravel-cart/money-and-tax.md",
-      "sha256": "b5824dac8d65dd4dcd4f62339cacf273fa51a5b488ca0005c5e556958611fa0d",
-      "changedOn": "2026-11-23"
+      "sha256": "b4d7a7022423c44a30ef9e6174e79b1a7e8959cc50d1beba3a391db279df8439",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/performance/": {
+      "file": "laravel-cart/performance.md",
+      "sha256": "42740cc1d0a860e306f468b98818b36ffed090620e538aa472abf618c7fbcee0",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/post-discount-tax/": {
       "file": "laravel-cart/post-discount-tax.md",
-      "sha256": "8cb18a4292cc8fb3e89adab69dd927e31f03384d3a0fea3d228fc7108ee0b0e6",
-      "changedOn": "2026-11-23"
+      "sha256": "988cc1602b241dcba654e33d365c9e86d89410c4c3d62c39d1be0260195a803f",
+      "changedOn": "2026-12-29"
+    },
+    "/laravel-cart/product-identity/": {
+      "file": "laravel-cart/product-identity.md",
+      "sha256": "a6288dd8eadcada8b6b8183d551ef90c8c1ea0316136591773685364df580413",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/redis-sessions/": {
       "file": "laravel-cart/redis-sessions.md",
-      "sha256": "d3c0f8ded9deeb911612a01c1971d7529f5d0df8459d6b0b76043b22ed228671",
-      "changedOn": "2026-11-23"
+      "sha256": "3a759351dc5d66f48e76569d97474469d168ddae2247cc515c7b546832a21791",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/reference/": {
       "file": "laravel-cart/reference.md",
-      "sha256": "0e919fa938d307d7f21d216b0c3f117b0541d1b13e12c71aee8150af9df9e132",
-      "changedOn": "2026-11-23"
+      "sha256": "cce29acfed3b1c542d215ff6c3ad8e47abda1ead01157e483c53d894f68e24fb",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/storage/": {
       "file": "laravel-cart/storage.md",
-      "sha256": "3f859efb2e9f0441817fca633ffc31d2973dd110d76f837b331408b90e16eb23",
-      "changedOn": "2026-11-23"
+      "sha256": "4a7b2fb957679827fc07a5b1db41c6dcb0ad2e9607a2600effb29e07393882e8",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/testing/": {
       "file": "laravel-cart/testing.md",
-      "sha256": "0f30107a783002e82d80f0f3f12f4cbf8a690987f67575c0158d2f5bf363c392",
-      "changedOn": "2026-11-23"
+      "sha256": "cc292c25253225ee5e6e3526478decd89a65aa87aa83c44d8fc13d046886a909",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/troubleshooting/": {
       "file": "laravel-cart/troubleshooting.md",
-      "sha256": "bca00a8fa8042c30124020208193654e62a62bd57881a61043f0b67543940449",
-      "changedOn": "2026-11-23"
+      "sha256": "2f7b5c506d22a8c1692bf7b0ace12001ff7ebbe47ab95fe0bb4b682373d79ca6",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/upgrading/": {
       "file": "laravel-cart/upgrading.md",
-      "sha256": "8a7121eb019648ab9aa97596ec0c1b74373bf32c913407b54b899928afcc8842",
-      "changedOn": "2026-11-23"
+      "sha256": "bb56c909229ff923ce456bdc75dd96fd5b76850bebafb90d97ae6f3739338595",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/url-migration/": {
       "file": "laravel-cart/url-migration.md",
@@ -1069,13 +1169,13 @@
     },
     "/laravel-cart/usage/": {
       "file": "laravel-cart/usage.md",
-      "sha256": "0e907df55cb8bed5c23042ee0cb85959e50b2aa5354c8a2b0742af5cdda1c1b3",
-      "changedOn": "2026-11-23"
+      "sha256": "4edb326b2977df5be24f0d1f1e68db7c8d5f336ba70e2a7802f3d4f2f69756b5",
+      "changedOn": "2026-12-29"
     },
     "/laravel-cart/variants-and-wishlist/": {
       "file": "laravel-cart/variants-and-wishlist.md",
-      "sha256": "f03a8684c439023038a9ca769ea7bb60a04e0dbe1949d017079b503c81284534",
-      "changedOn": "2026-11-23"
+      "sha256": "adc0264fead583a5d5d6e820163dfb7d1b946a554e4efb55f5b85371c083216f",
+      "changedOn": "2026-12-29"
     },
     "/laravel-webex/coverage/": {
       "file": "laravel-webex/coverage.md",
@@ -1131,36 +1231,6 @@
       "file": "vue3-burger-menu/reference.md",
       "sha256": "6da793c05b049d2392d8a8b3416b8ed545ce9087139f4d6e5154e126e7ace30f",
       "changedOn": "2026-10-16"
-    },
-    "/filament-spid/agents/": {
-      "file": "filament-spid/agents.md",
-      "sha256": "a8e1661a56cc08992a9b59b6077d45dfb0d4337d390304272d7a875a249e6bad",
-      "changedOn": "2026-10-18"
-    },
-    "/filament-spid/configuration/": {
-      "file": "filament-spid/configuration.md",
-      "sha256": "9940698a27285676783c5b9b7b6eb4907035576e545eafe4d2ad8144e47e2339",
-      "changedOn": "2026-10-18"
-    },
-    "/filament-spid/diagnostics/": {
-      "file": "filament-spid/diagnostics.md",
-      "sha256": "f2a3f1808a87bc34fedbe8e81885183a09b318b5267a92102f69e9b110b9ee5b",
-      "changedOn": "2026-10-18"
-    },
-    "/filament-spid/installation/": {
-      "file": "filament-spid/installation.md",
-      "sha256": "83a83d169aa468fe386aef869c79b616ed90899ada35433ef1c6349081d46fdc",
-      "changedOn": "2026-10-18"
-    },
-    "/filament-spid/security/": {
-      "file": "filament-spid/security.md",
-      "sha256": "b2cf866d95565b44e44dc28d87ea4aa2c9c6452206b77a9e3e819e80bcedb89b",
-      "changedOn": "2026-10-18"
-    },
-    "/filament-spid/troubleshooting/": {
-      "file": "filament-spid/troubleshooting.md",
-      "sha256": "981dd2739e4221b33eaeb0092c5c20a9071dd34e60aa5d0a37f00652888b0b03",
-      "changedOn": "2026-10-18"
     }
   }
 }

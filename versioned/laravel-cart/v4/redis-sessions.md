@@ -1,10 +1,10 @@
 ---
-title: Redis-backed Laravel sessions — v4 · 4.2.0
+title: Redis-backed Laravel sessions — v4 · 4.3.0
 description: >-
   Use Laravel Redis sessions with the session cart driver; understand the
-  persistence and locking boundaries in 4.2.0.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+  persistence and locking boundaries in 4.3.0.
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/redis-sessions/
 documentationSnapshot: true
 documentationKey: v4
@@ -13,12 +13,12 @@ documentationChannel: stable
 
 # Redis-backed Laravel sessions
 
-Laravel Cart 4.2.0 has two built-in live storage drivers: `session` and `database`. Redis can store the Laravel session used by the first driver. `CART_STORAGE_DRIVER=redis` is unsupported and throws `InvalidDriverException`.
+Laravel Cart 4.3.0 has two built-in live storage drivers: `session` and `database`. Redis can store the Laravel session used by the first driver. `CART_STORAGE_DRIVER=redis` is unsupported and throws `InvalidDriverException`.
 
-Requires PHP 8.4/8.5, BCMath and supported Laravel 12/13 dependencies:
+Requires PHP 8.4, 8.5 or 8.6 (8.6 with Laravel 13), BCMath and supported Laravel 12/13 dependencies:
 
 ```sh
-composer require offline-agency/laravel-cart:4.2.0
+composer require offline-agency/laravel-cart:4.3.0
 ```
 
 Configure Redis connectivity and a supported Redis client in your Laravel application, then use these application environment settings:
@@ -48,4 +48,4 @@ The `DemoCart` service in [integrations](/laravel-cart/v4/integrations/#trusted-
 
 For a cart shared by authenticated devices, select the database live driver instead and read [storage guarantees](/laravel-cart/v4/storage/). Its package mutations lock owner/instance before reading (since 4.1.0). The opt-in [guest transfer](/laravel-cart/v4/authentication/) handles database carts around login; it is distinct from moving session storage into Redis or restoring a saved snapshot.
 
-Source: [released SessionStorage](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/src/Storage/SessionStorage.php), [provider driver selection](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/src/CartServiceProvider.php). Laravel configuration and locking guidance checked 2026-10-16 against [Laravel 13 session documentation](https://laravel.com/docs/13.x/session). Redis connectivity and framework route integration were not tested for this guide.
+Source: [released SessionStorage](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Storage/SessionStorage.php), [provider driver selection](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/CartServiceProvider.php). Laravel configuration and locking guidance checked 2026-10-16 against [Laravel 13 session documentation](https://laravel.com/docs/13.x/session). Redis connectivity and framework route integration were not tested for this guide.

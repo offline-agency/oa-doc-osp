@@ -1,25 +1,32 @@
 <script setup>
+import { nextTick, ref } from 'vue'
 import { withBase } from 'vuepress/client'
-// Shared site header; below 900px the links collapse behind the navigation toggle.
-defineProps({ open: Boolean, controls: { type: String, default: 'site-navigation' } })
-defineEmits(['toggle'])
+import ExternalLink from './ExternalLink.vue'
+import GuideSearch from './GuideSearch.vue'
+import UiIcon from './UiIcon.vue'
+// Shared site header; below 900px search and links open as panels from two buttons.
+const props = defineProps({ panel: { type: String, default: '' }, search: { type: Boolean, default: true } })
+const emit = defineEmits(['toggle'])
+const guideSearch = ref(null)
+function toggle(name) {
+  emit('toggle', name)
+  if (name === 'search' && props.panel !== 'search') nextTick(() => guideSearch.value?.focus())
+}
 </script>
 <template>
-  <header class="site-header">
+  <header class="site-header" :class="{ 'with-search': search }">
     <a class="site-brand" :href="withBase('/')">
-      <img :src="withBase('/oa-eb.png')" alt="OFFLINE Agency" width="32" height="32">
+      <img :src="withBase('/oa-eb.png')" alt="OFFLINE Agency" width="160" height="28">
       <span>Documentation</span>
     </a>
-    <div class="site-search"><SearchBox /></div>
-    <button type="button" class="site-toggle" aria-label="Toggle navigation" :aria-controls="controls" :aria-expanded="open ? 'true' : 'false'" @click="$emit('toggle')">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path v-if="open" d="M6 6l12 12M18 6 6 18" /><path v-else d="M4 7h16M4 12h16M4 17h16" /></svg>
-    </button>
-    <nav id="site-navigation" class="site-nav" :class="{ open }" aria-label="Site">
+    <button v-if="search" type="button" class="site-toggle" aria-label="Search" aria-controls="site-search" :aria-expanded="panel === 'search' ? 'true' : 'false'" @click="toggle('search')"><UiIcon name="search" :size="20" /></button>
+    <button type="button" class="site-toggle" aria-label="Menu" aria-controls="site-navigation" :aria-expanded="panel === 'menu' ? 'true' : 'false'" @click="toggle('menu')"><UiIcon :name="panel === 'menu' ? 'close' : 'menu'" :size="20" /></button>
+    <div v-if="search" id="site-search" class="site-search" :class="{ open: panel === 'search' }"><GuideSearch ref="guideSearch" /></div>
+    <nav id="site-navigation" class="site-nav" :class="{ open: panel === 'menu' }" aria-label="Site">
       <a :href="withBase('/#current')">Projects</a>
-      <a :href="withBase('/#legacy')">Legacy</a>
       <a :href="withBase('/open-source-philosophy/')">Open source</a>
-      <a href="https://github.com/offline-agency">GitHub ↗</a>
-      <a href="https://offlineagency.it">offlineagency.it ↗</a>
+      <ExternalLink href="https://github.com/offline-agency">GitHub</ExternalLink>
+      <ExternalLink href="https://offlineagency.it">offlineagency.it</ExternalLink>
     </nav>
   </header>
 </template>

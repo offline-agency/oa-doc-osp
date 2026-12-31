@@ -103,11 +103,31 @@ Composer releases use independently checked Packagist source/dist references. OD
 
 Fixtures for the six added projects live under `maintenance/fixtures/`; the PHP dependency locks are intentionally tracked despite common global ignore rules. PHP, application dependencies, source builds and compiled test output stay outside the documentation dependency tree. Scripts and fixtures never require production credentials, login/payment requests, a running production PostgreSQL database or deployment.
 
+## Guide layout data
+
+The columns around a guide are built by `scripts/package-view.mjs` from two registries. It reads them at build time; nothing in the layout is written by hand in a page.
+
+**Fields in `catalog`** (`package-sources.json`), checked by `validateRelations` in the Node tests:
+
+| Field | Meaning | Rule |
+| --- | --- | --- |
+| `topic` | Tag in the title band and on the home card, such as `Payments` or `Data` | Required for every catalog entry |
+| `contact` | Question shown above "Talk to us" | Leave out to hide the box, as for legacy packages. The link carries the package name in `utm_campaign` |
+| `news` | `{ version, text }` for "New in vX" | `version` must equal `selectedTag`, so update or remove it with every new pin. Hidden six months after the release and while the guide is behind |
+| `upgrade` | `{ from, target }` for "Upgrade from X" | `target` is a heading of the guide (`#upgrade-from-3-x`) or a site route. `check-site.mjs` fails when the heading does not exist |
+| `replaces` | Full name of the package this one replaces | Both guides show the relation. The name must be in the catalog |
+
+**`package-signals.json`** holds the last known public figures of each package: `latest` stable release, its `releasedOn` date, `downloads` and `stars`. Use `null` for a figure that is not known: it is never displayed. The browser refreshes downloads and stars, and falls back to these values. When `latest` is newer than the documented `selectedTag`, the guide shows "vX is out" and the version bars show the delay. `latest` older than `selectedTag` fails the tests, so refresh this file when you change a pin. Set `collectedOn` to the date of the reading.
+
+**`NOTES` in `package-view.mjs`** holds short texts for a few packages: `lead` (sentence under the title), `platform` (home card, when Composer does not say it), `upgrade` (what changes, on previous versions), `replaced` and `migrate` (text and heading used when another package replaces this one). `GROUPS`, in the same file, orders the menu of guides with many pages; a page missing from it appears under "More".
+
+To add a package, add `topic` and an entry in `package-signals.json`; the other fields are optional.
+
 ## Homepage filters
 
 Each promoted source's `catalog` record defines `maintenanceStatus` (`maintained`, `legacy`, `next`) and `ecosystem` (`php`, `javascript`, `postgresql`). These are editorial catalog filters: `maintained` groups the current released projects requested for the home; it does not add a publisher support window or override the separately recorded support policy. Unreleased Braintree stays under `next`; the retired API v1 integration stays under `legacy`. Mongo remains in the maintained group. PostgreSQL is a separate technology, not a JavaScript/PHP package.
 
-After editing catalog metadata, run `node scripts/catalog.mjs`; frozen checks reject invalid filter metadata or homepage drift. The home combines a text search with Status and Technology toggle-button groups (`aria-pressed`), hides empty categories, announces the result count and offers reset/empty states. Card release labels derive from the verified `selectedTag` (source references show `Pinned commit`); the optional `catalog.requirements` string is shown beside it. All cards remain in static HTML without JavaScript. `fixtures/browser/home-filters.mjs` verifies the actual UI combinations, keyboard reset, mobile layout and no-JavaScript fallback.
+After editing catalog metadata, run `node scripts/catalog.mjs`; frozen checks reject invalid filter metadata or homepage drift. The home combines a text search with Status, Technology and Category menus and a sort order, announces the result count and offers reset/empty states. Card release labels derive from the verified `selectedTag` (source references show `Pinned commit`); the optional `catalog.requirements` string is shown beside it. All cards remain in static HTML without JavaScript. The browser scripts in `fixtures/browser/` still target the selectors of the previous layout: update them before running them again.
 
 ## Cart 4.1 source updates and publication
 

@@ -31,7 +31,9 @@ $user = SpidTrentinoUser::fromArray([
     'sub'=>'fixture-sub', 'given_name'=>'Example', 'family_name'=>'User',
     'enti-codicefiscale'=>['fiscalCode'=>' TINIT-EXAMPLE '],
 ]);
-check($user->getFiscalNumber()==='TINIT-EXAMPLE', 'fiscal claim path and trim');
+// v3 stores and compares fiscal codes without the TINIT- prefix; v2 keeps the raw claim.
+$expected = is_file($source.'/src/Support/FiscalCode.php') ? 'EXAMPLE' : 'TINIT-EXAMPLE';
+check($user->getFiscalNumber()===$expected, 'fiscal claim path and normalization');
 check($user->getName()==='Example' && $user->getSurname()==='User', 'name mapping');
 check(SpidTrentinoUser::fromJson(json_encode($user))->toArray()===$user->toArray(), 'JSON round trip');
 check((new SpidTrentinoUser(['given_name'=>['unexpected']]))->getName()==='', 'malformed scalar tolerated');

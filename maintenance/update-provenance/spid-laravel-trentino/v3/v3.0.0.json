@@ -1,0 +1,386 @@
+{
+  "name": "offline-agency/spid-laravel-trentino",
+  "repository": "https://github.com/offline-agency/spid-laravel-trentino",
+  "reference": "v3.0.0",
+  "commit": "c5b86032295010509aa16f847fd56f0760598c7e",
+  "version": "v3.0.0",
+  "documentationKey": "v3",
+  "verifiedOn": "2026-12-29",
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha256": "c332bd9e7d581db6e8da2e4afafcd15a7f0914c2a0c6566d16bd66af460a0a9e"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f90b46997ec1924ac02059ce3b9cddf22a9a5ea1a7ae542a785f4e4d06a43ae2"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "d2ddcbe6babd3b316a39a5780680c45c66a3619ea9a9920a563b0706388bcb7d"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "826abd51fd2eff106161d85b0fcbec950d40450a75b9e1987f05aae2513c534e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a274dae208a2d2f2c80826e399ac053f3ae2292a8404efdd4593259878d6a158"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "014acf766e8c56a3bf352a78922f3111445cac7dced93ca92e1e762cf82d7425"
+    },
+    {
+      "path": "UPGRADE.md",
+      "sha256": "fb0ed021a5659387f2b2c0467ebe14540c2d50b6ebd6ff9fcbda26ef6ea0420d"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "7aab1233a7c75352191a8189b41de616a5bc454825d442cabcfd69813c217828"
+    },
+    {
+      "path": "config/spid-laravel-trentino.php",
+      "sha256": "1ff7e4cc0189e7e54c98795ba5b62a8e6c5a8529a22543a5cdcef0db71f7e221"
+    },
+    {
+      "path": "database/migrations/add_spid_trentino_columns_to_users_table.php",
+      "sha256": "1fd9cf1d9c4fe70fe9a9a083133c3534d1d7ef52022fb59ec3f4e4c1f8e6a57b"
+    },
+    {
+      "path": "database/migrations/create_spid_transaction_logs_table.php",
+      "sha256": "89e84245b4cbd21543737f62b647bafdd92c49f10b66e80789f1366d99274165"
+    },
+    {
+      "path": "database/migrations/spid_transaction_logs_add_tamper_evidence.php",
+      "sha256": "d34b320fa17dc3baf522788e2b7ee5a1ce0323b877fbf4546aa6eeb1eef6bf05"
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "a5533671a96da13aa2e6ee312185610ebba4db5ca4f7efb06bbb764e1346f5da"
+    },
+    {
+      "path": "docs/authentication-flow.md",
+      "sha256": "4ca2a4509b8b4b9827f54d36d5a05ba6c221b287b3364ea73afce139623cb2f0"
+    },
+    {
+      "path": "docs/configuration.md",
+      "sha256": "7b135c777b308823ca3fde37708299cad604d5ab1ab46dc839e5d9e144a880b7"
+    },
+    {
+      "path": "docs/development.md",
+      "sha256": "baf4ffcba762dd4d4c8ed82f589b379639e2cb30bf9d39f42b01feab6c1672f3"
+    },
+    {
+      "path": "docs/events.md",
+      "sha256": "7742df994d2d7e33c40eefa94ed769761c85d0bc228bd43a2778fcf21455fbe4"
+    },
+    {
+      "path": "docs/extending.md",
+      "sha256": "a3337847c92d73c2937de11c7ff511cb340d17e416d5d1723a2f6e14d90b7b6e"
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "2dba768172007aad9a9143f2e5f39668eb379d333d619cbf1416f28d29971c78"
+    },
+    {
+      "path": "docs/known-issues.md",
+      "sha256": "df1b99319d75da7d4f41fa2894610d0b8cbe5a6db97286f2d50e26b63f66e73b"
+    },
+    {
+      "path": "docs/local-simulator.md",
+      "sha256": "74600e7d85d80cfd06537210f1ac81ac8ac00111feb866b02b21090bfe0ca2bb"
+    },
+    {
+      "path": "docs/middleware.md",
+      "sha256": "f8ec823c3a0ce058fd4f7bb042971b2faee08e076a8a1635b13fbcb69776d219"
+    },
+    {
+      "path": "docs/security.md",
+      "sha256": "cf5a39b97d6a605051dbb3ca0dcefecc35c42e4665046f7d28f92b7592ca0495"
+    },
+    {
+      "path": "docs/session-and-tokens.md",
+      "sha256": "7811222590718cd3555caf5b9beda6fd89f28070be73ccd0dc981349e694d5c1"
+    },
+    {
+      "path": "docs/transaction-log.md",
+      "sha256": "ffa89534ca681825557317d86c2640227107ba39c27c6bda945a45ce7e0426f4"
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "sha256": "7fd41f7093be8b1c3b2209317c369444052db8e595112914e2d645837f5b03ca"
+    },
+    {
+      "path": "docs/user-dto.md",
+      "sha256": "5165f8bff542c461ac372ee81fd9f6f492eeb1ef6a0ee8cd9f52f1f3a857ff54"
+    },
+    {
+      "path": "docs/user-model.md",
+      "sha256": "ea94287e726203cf21f998654a1ab380d5eada57a940ba1c50e084c3df6326e6"
+    },
+    {
+      "path": "resources/views/components/login-button.blade.php",
+      "sha256": "4809c7d4994ff2e79686e15c67f771886ac85c825d3cdcabe5c938971a8e379d"
+    },
+    {
+      "path": "resources/views/local-aac.blade.php",
+      "sha256": "d75513fd57a7202309ca34b79b3c711c92689def87715e2a8629b79de368ce52"
+    },
+    {
+      "path": "routes/spid-trentino-auth.php",
+      "sha256": "861751a9324ab186e5bc78b8d68314485c35b45d5acd73b5343d1d2499fbcd4f"
+    },
+    {
+      "path": "routes/spid-trentino-local-simulator.php",
+      "sha256": "2ff672a265cf34bac59c7c0eba683a7ee41ea1b49f642cbae1b5d8556a3e131c"
+    },
+    {
+      "path": "src/Console/Commands/CheckSpidTransactionLogs.php",
+      "sha256": "7752f16ec7f122e4d642cc070adef8b0170392b2ade46acc4a67575060e56691"
+    },
+    {
+      "path": "src/Console/Commands/Concerns/ParsesDateOptions.php",
+      "sha256": "271e0e13ba724cc659b860014afe8ca2f8230575035ac53426d4e81e585b54b9"
+    },
+    {
+      "path": "src/Console/Commands/NormalizeFiscalCodes.php",
+      "sha256": "69e17aa376c539f86938ef1c8002cfca5c712f866c5017a4dc09b41a62579e13"
+    },
+    {
+      "path": "src/Console/Commands/PruneSpidTransactionLogs.php",
+      "sha256": "a15d31943c0944475488aac5bcd9765172b101d901e3483dbf03c636b6489c38"
+    },
+    {
+      "path": "src/Console/Commands/VerifySpidTransactionLogs.php",
+      "sha256": "0cfcbd896eddce59ed945a082879ec53432bdd28b784871b99854b43a44e560b"
+    },
+    {
+      "path": "src/Console/Commands/WriteSpidTransactionLogDigest.php",
+      "sha256": "e754ad5a4f2db468b7df686699f6be0364c1e7e1fb23709e0d58d8d10bfa53a9"
+    },
+    {
+      "path": "src/Events/SpidTrentinoLoggedIn.php",
+      "sha256": "b6f01517bf3533eaf87cc48158364b6d79d2a178df1cc46b4fc41990c68824b4"
+    },
+    {
+      "path": "src/Events/SpidTrentinoLoggedOut.php",
+      "sha256": "8dc9f724a30d9a0aebad843da986369cf76919a7d96c830143ad291efe7938fc"
+    },
+    {
+      "path": "src/Exceptions/AuthenticationRejected.php",
+      "sha256": "6ebc1726c11e632fd741bcd9c7878cd71f8d20d3209204d778790aebc71341de"
+    },
+    {
+      "path": "src/Exceptions/TransactionLogUnavailable.php",
+      "sha256": "ffadf3f17d7f2702ebb8e1df341a7ad75ea4641fb7a9cb517ffd96205212e3c2"
+    },
+    {
+      "path": "src/Http/Controllers/LocalAacController.php",
+      "sha256": "e9f16d5d75f745403db0f771473c66f0b2643d1fc6fb6d3e16d1a752beabcd5c"
+    },
+    {
+      "path": "src/Http/Controllers/SpidAuthController.php",
+      "sha256": "49a149c1cf517239ac5755347a41f2929f9885737107932c1f272297b09c9da1"
+    },
+    {
+      "path": "src/Http/Middleware/EnsureValidSpidToken.php",
+      "sha256": "1ff46db5483c9bc034dec400ef1417de250769d1b94d8bbbdf68f3e11a202d1f"
+    },
+    {
+      "path": "src/Http/Middleware/RefreshSpidTokenIfNeeded.php",
+      "sha256": "09c361b0355dbcbad507441aa00fcbee93e6b7787075628cd1b28fa2e19b6db7"
+    },
+    {
+      "path": "src/LocalSimulator/LocalAacClient.php",
+      "sha256": "4cc8b154c16bfe2fb9d2708321b1f199edd35db6d1ffa5e0184e468ca831cb0a"
+    },
+    {
+      "path": "src/Models/SpidTransactionLog.php",
+      "sha256": "bd755a55299ef36e1722875e8d6c5cdb15b6fefcdea20338a7273d224af2c148"
+    },
+    {
+      "path": "src/OpenIdConnect/LaravelOpenIDConnectClient.php",
+      "sha256": "1a834ed65ffbf7240efeded9d5507e7368164802f5040231e2d81bcac4954f6b"
+    },
+    {
+      "path": "src/Services/SpidTransactionLogger.php",
+      "sha256": "c4d86e8f954531da5f2377917a0e7263be674527a263ab3d6e9c28853bf7f552"
+    },
+    {
+      "path": "src/SessionKeys.php",
+      "sha256": "bab2b3130e68ddc63866e78904cede833d8d682c6fda3485a1128b85b8b3b2a8"
+    },
+    {
+      "path": "src/SpidTrentino.php",
+      "sha256": "59fa771e77eee7a0f984c562114724b1dba6ac360470d1a2dbeb8521b4ba2506"
+    },
+    {
+      "path": "src/SpidTrentinoFacade.php",
+      "sha256": "b5a6fe854000da4b4a07548f88712260ac488073c53e77b01eddc2cc205c7b69"
+    },
+    {
+      "path": "src/SpidTrentinoServiceProvider.php",
+      "sha256": "21bfd9721a6028c2c2c1490c0df482dfd4208a6cea239269c879c34d5058519e"
+    },
+    {
+      "path": "src/SpidTrentinoUser.php",
+      "sha256": "c5919c7156202d55dc4daa2ed0ee7f78d2e28f58c3a94fbc55e6cafa20453ca6"
+    },
+    {
+      "path": "src/Support/ClaimPath.php",
+      "sha256": "c29bb6036cab8ed9286af787e6ac4ad9da1347138c838cd0f703f9546fdd39da"
+    },
+    {
+      "path": "src/Support/FiscalCode.php",
+      "sha256": "e368739ff7ade1031bb5d880b903a1b3be533c7390e00251f383fa39e5dc56e4"
+    },
+    {
+      "path": "src/Support/LogRedactor.php",
+      "sha256": "752623c087288a2d1c18e1b3d10e81260a925608994ee82c96ea3f1d89db00c3"
+    },
+    {
+      "path": "src/Support/RouteThrottle.php",
+      "sha256": "22bdf383f5d2a45f813425fd74c20234931c1345dde8f56301d00b9db602b4e9"
+    },
+    {
+      "path": "src/Support/SessionExpiry.php",
+      "sha256": "a2b3de681b382dade46dd6588dbda0ec890df5201eb8130abc500f65c4812ea1"
+    },
+    {
+      "path": "src/Support/SpidLevel.php",
+      "sha256": "438e244a85d26428eef33e172de7d5bb354cb0fe13545fbdb0c22512d7abae89"
+    },
+    {
+      "path": "src/Support/TokenResponse.php",
+      "sha256": "67a640f5f684c03d106fef80a0a8507e1ecf560cd248a9df50ee18287798adaf"
+    },
+    {
+      "path": "src/Support/TransactionLogChain.php",
+      "sha256": "4b98237058f994498212ca2fdd5331ce3745d2d16e76bad1ed79c5f3bb58d69f"
+    },
+    {
+      "path": "src/Support/TransactionLogKeys.php",
+      "sha256": "9a2d5a2bb18158e439bc7ca0b9857e2ef6b757180b1302558037d958592ff999"
+    },
+    {
+      "path": "src/Support/TransactionLogVerifier.php",
+      "sha256": "e405caae6dbe9ca478e28732f1f0fdf4dc4915997ac58fcbab9815f5ce740fa7"
+    },
+    {
+      "path": "src/Support/VerificationResult.php",
+      "sha256": "1fc5f98bff42113db60a880c737234dcf2c9279d423ac4824c0c84a39bad5121"
+    },
+    {
+      "path": "src/Testing/MockOpenIDConnectClient.php",
+      "sha256": "de03a0da3dc1fdfd5c12eee2505d5e5e76d78a1c0466f68aa8e0a048eae52611"
+    },
+    {
+      "path": "src/Traits/SpidAuthenticatesUsers.php",
+      "sha256": "c546d466c1a39a9dbcc3086c1aabd04f587078475d8a16cd788e2dad95aef1aa"
+    },
+    {
+      "path": "tests/Feature/AuthControllerTest.php",
+      "sha256": "20b70179dec566af18876c44903c6d0bac6ce8719014f25ec02a5686fcff20f4"
+    },
+    {
+      "path": "tests/Feature/AuthenticateFromSpidTest.php",
+      "sha256": "beefc4c6a954d7dcb62c92beb39ba5b534779c0032e32d25402596d4c38e669e"
+    },
+    {
+      "path": "tests/Feature/CheckSpidTransactionLogsTest.php",
+      "sha256": "615581c8e56b1beb73dde84fe64a1374bf5cfb18e0d1a25d218318fc7e429eb9"
+    },
+    {
+      "path": "tests/Feature/ConfigurationTest.php",
+      "sha256": "3cb9295190ee8f2aa322849e66b349b62206a2cdd50e76e8bc844bc126da8c8f"
+    },
+    {
+      "path": "tests/Feature/EnsureValidSpidTokenTest.php",
+      "sha256": "b5b5f00178f5a684ddf443d667ec5e82807421028b9d0836187b005c0a5cd4a0"
+    },
+    {
+      "path": "tests/Feature/LaravelOpenIDConnectClientTest.php",
+      "sha256": "bab683a90cf98a81a97451ac4e5b608a499d5e95b06d4e21fc113eba968d4826"
+    },
+    {
+      "path": "tests/Feature/LocalSimulatorTest.php",
+      "sha256": "53d3c78ef1037bbfef21f69b79f3980fd2e89b1e04cab6731893b3c8af181885"
+    },
+    {
+      "path": "tests/Feature/LoginButtonTest.php",
+      "sha256": "7ea0c17bd47f79fc94497421fb27d57001b88fb5ab778d8927f89688de58beea"
+    },
+    {
+      "path": "tests/Feature/MockOpenIDConnectClientTest.php",
+      "sha256": "53746da9e9b98ef2e43ff175ff4349194330d65f7f3788ecfbe73466e5d800e0"
+    },
+    {
+      "path": "tests/Feature/NormalizeFiscalCodesTest.php",
+      "sha256": "bc8c9526cb8e9ceed94d853122643f0cf5da33d5d701efcc3a65ca309b0fc46c"
+    },
+    {
+      "path": "tests/Feature/PruneCheckpointTest.php",
+      "sha256": "dff707735a4105d015a217793bea1981274351ecfe0c3a6d31d4e01bd669886e"
+    },
+    {
+      "path": "tests/Feature/RedirectToTest.php",
+      "sha256": "9d4ff2159bb3450c6401911b7e8d654cbef4ddc786e66438a0d4ac871d74e2c1"
+    },
+    {
+      "path": "tests/Feature/RefreshSpidTokenIfNeededTest.php",
+      "sha256": "d851f159cf1167315f07ad745521dac78e4d225db1ff0d54b1d0aff63afd59cd"
+    },
+    {
+      "path": "tests/Feature/RouteThrottlingTest.php",
+      "sha256": "301ce9c6a70ff5eff8f16cd989bbabd5c9b6bdd25421a07dc84983979f5eafc7"
+    },
+    {
+      "path": "tests/Feature/ServiceProviderTest.php",
+      "sha256": "fc32ab649f9155fb6b74585e7a67b58ad3b395ce3d559b8d0a63f221fe73ec6f"
+    },
+    {
+      "path": "tests/Feature/SessionFallbackTest.php",
+      "sha256": "4514bb0a658e1f1958c39964c738088ec1861f13eadeac2a852b8ec07d23f677"
+    },
+    {
+      "path": "tests/Feature/SpidLevelEnforcementTest.php",
+      "sha256": "ce266c930e73b032712ad2f475b379ef52d966065b76b5c4023fd1aee86c44f0"
+    },
+    {
+      "path": "tests/Feature/SpidTransactionLoggerTest.php",
+      "sha256": "91bd2e65a389508dffe9f7475d8f4177097a1d5e40c0f50f328403ea6d2d278b"
+    },
+    {
+      "path": "tests/Feature/SpidTrentinoServiceTest.php",
+      "sha256": "b38add3bb8040a76cd1c4e533b3d188a60478b5d66139601bfaf6c30940e1b11"
+    },
+    {
+      "path": "tests/Feature/TransactionLogChainHardeningTest.php",
+      "sha256": "6a6271de2efbd39add1174048c9c82794279ee76c3c0611f781afa252a13187f"
+    },
+    {
+      "path": "tests/Feature/TransactionLogChainTest.php",
+      "sha256": "9bd637641f9f81f011fc85f7b8a3f087604a39c17554935f40b746e119afab0a"
+    },
+    {
+      "path": "tests/Feature/TransactionLogFailClosedTest.php",
+      "sha256": "b60343263268fea51acd191c0b9119343d2a78bb5b2b5c308e072feb6385dd37"
+    },
+    {
+      "path": "tests/Feature/VerifySpidTransactionLogsTest.php",
+      "sha256": "69924ba2f3b2cc9abf0654311fd942c276caefa16de8351436e149c57d4a2f28"
+    },
+    {
+      "path": "tests/Feature/WriteSpidTransactionLogDigestTest.php",
+      "sha256": "ab62fd41be8f2f5501fdaba430a0ad60c0a9d1893b32037e04879e5f189ca1d8"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/spid-laravel-trentino/v3/index.md",
+      "route": "/spid-laravel-trentino/v3/",
+      "sha256": "1b85e9f2bc60ad5d40be15e6252442c4ca159d53dad63748566cd7161bea1d48"
+    }
+  ]
+}
