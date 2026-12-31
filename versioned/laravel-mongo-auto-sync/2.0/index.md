@@ -9,7 +9,7 @@ documentationArchive: generated-tag
 ---
 # Laravel MongoDB Relationships 2.0
 
-This archived page describes tag `2.0` of [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-mongo-auto-sync/) for the maintained release (3.1.1).
+This archived page describes tag `2.0` of [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/laravel-mongo-auto-sync/) for the maintained release (v4.6.0).
 
 ## Release
 
@@ -19,7 +19,7 @@ This archived page describes tag `2.0` of [offline-agency/laravel-mongo-auto-syn
 | Commit | [`faab81e3d10d6ad232ee9d0bb6c67b8b5fdea58c`](https://github.com/offline-agency/laravel-mongo-auto-sync/tree/faab81e3d10d6ad232ee9d0bb6c67b8b5fdea58c) |
 | Commit date | 2022-05-21 |
 | Composer package | `offline-agency/laravel-mongo-auto-sync` |
-| Packagist | Version `2.0`, source reference matches this commit (checked 2026-11-23) |
+| Packagist | Version `2.0`, source reference matches this commit (checked 2026-12-29) |
 | Declared license | MIT |
 
 ## Requirements

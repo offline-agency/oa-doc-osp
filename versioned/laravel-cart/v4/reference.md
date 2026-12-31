@@ -1,10 +1,10 @@
 ---
-title: Full API reference — v4 · 4.2.0
+title: Full API reference — v4 · 4.3.0
 description: >-
   Public Laravel Cart methods, signatures, return types, models, resources,
   events, commands and exceptions.
-packageVersion: 4.2.0
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+packageVersion: 4.3.0
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 permalink: /laravel-cart/v4/reference/
 documentationSnapshot: true
 documentationKey: v4
@@ -13,9 +13,9 @@ documentationChannel: stable
 
 # Full API reference
 
-> **Release 4.2.0.** This guide describes the selected `4.2.0` release, pinned below. **Since 4.1.0:** built-in atomic live mutations, repricing that preserves and reapplies item coupons, and opt-in live guest-cart transfer. **Since 4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/v4/post-discount-tax/) post-discount allocation per row and VAT rate, and executable adoption recipes. These guarantees must not be assumed for the earlier 4.0.3 release. See the [capability map](/laravel-cart/v4/capabilities/), [storage](/laravel-cart/v4/storage/), [money and tax](/laravel-cart/v4/money-and-tax/) and [authentication](/laravel-cart/v4/authentication/). Public amounts remain floats; legacy VAT methods still precede cart coupons, and the allocation is not fiscal certification.
+> **Release 4.3.0.** This guide describes the selected `4.3.0` release, pinned below. **Since 4.1.0:** built-in atomic live mutations, repricing that preserves and reapplies item coupons, and opt-in live guest-cart transfer. **Since 4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/v4/post-discount-tax/) post-discount allocation per row and VAT rate, and executable adoption recipes. **Since 4.2.1:** product lookups match the [exact string ID](/laravel-cart/v4/product-identity/), so `042` no longer finds product 42. **Since 4.3.0:** PHP 8.6 support, tested with Laravel 13 only. These guarantees must not be assumed for the earlier 4.0.3 release. See the [capability map](/laravel-cart/v4/capabilities/), [storage](/laravel-cart/v4/storage/), [money and tax](/laravel-cart/v4/money-and-tax/) and [authentication](/laravel-cart/v4/authentication/). Public amounts remain floats; legacy VAT methods still precede cart coupons, and the allocation is not fiscal certification.
 
-Release 4.2.0 documentation: see the [capability map](/laravel-cart/v4/capabilities/) for the release
+Release 4.3.0 documentation: see the [capability map](/laravel-cart/v4/capabilities/) for the release
 that introduced each feature.
 
 This is the expanded v4 reference retained from the README. For updated guarantees,
@@ -39,10 +39,11 @@ read [money and tax](/laravel-cart/v4/money-and-tax/), [storage](/laravel-cart/v
 |:---:|:---:|:---:|
 | 8.4 | Yes | Yes |
 | 8.5 | Yes | Yes |
+| 8.6 | Not tested (see below) | Yes |
 
-- Tested floors: `illuminate/*` `^12.69.2 || ^13.32`. CI runs all supported PHP/Laravel combinations at highest dependencies. Lowest jobs run PHP 8.4 only; inspect their printed resolved versions.
+- Tested floors: `illuminate/*` `^12.69.2 || ^13.32`. CI runs all supported PHP/Laravel combinations at highest dependencies. Laravel 12 is not tested on PHP 8.6: its Pest 4 / Testbench 10 tooling has no PHP 8.6 release yet, and Laravel 12 itself emits PHP 8.6 deprecations (for example `spl_object_hash()`), so use Laravel 13 on PHP 8.6. Lowest jobs run PHP 8.4 only; inspect their printed resolved versions.
 - Laravel 13 is the preferred target. Laravel 12 is supported while it receives security fixes.
-- PHP 8.2 and 8.3 are not supported by this package (package policy). PHP 8.6 pre-releases are not supported yet.
+- PHP 8.2 and 8.3 are not supported by this package (package policy). PHP pre-releases are not supported.
 - For Laravel 10 or 11, use the `3.x` line of this package.
 
 ---
@@ -50,7 +51,7 @@ read [money and tax](/laravel-cart/v4/money-and-tax/), [storage](/laravel-cart/v
 ### Installation
 
 ```bash
-composer require offline-agency/laravel-cart:4.2.0
+composer require offline-agency/laravel-cart:4.3.0
 ```
 
 The service provider and the `Cart` facade are auto-discovered. Publish what you need:
@@ -318,7 +319,7 @@ Cart::sync([
 ]);
 ```
 
-Sync identifies rows by product ID **and options**, not product ID alone. Matching rows receive the new quantity and keep existing prices; absent variants are removed and new variants are added. Supplying an ID without its previous options replaces that variant. Duplicate target identities are rejected. See [variants and wishlist](/laravel-cart/v4/variants-and-wishlist/) and the [released mutation tests](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/tests/Regression/MutationCorrectnessTest.php).
+Sync identifies rows by product ID **and options**, not product ID alone. Matching rows receive the new quantity and keep existing prices; absent variants are removed and new variants are added. Supplying an ID without its previous options replaces that variant. Duplicate target identities are rejected. See [variants and wishlist](/laravel-cart/v4/variants-and-wishlist/) and the [released mutation tests](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Regression/MutationCorrectnessTest.php).
 
 ---
 
@@ -371,7 +372,7 @@ Cart::numberFormat(Cart::total(), null, null, null); // "1,234.50" with the conf
 
 This legacy method is not a final fiscal receipt calculation after cart coupons.
 Use the additive [payableTaxBreakdown()](/laravel-cart/v4/post-discount-tax/) for the documented
-post-discount allocation (since 4.2.0).
+post-discount allocation.
 
 
 ```php
@@ -556,7 +557,7 @@ The user column is nullable and indexed. Its schema type comes from `cart.users.
 #### Custom drivers
 
 The following RedisCartStorage is **illustrative custom-driver code**, not a shipped Redis
-driver. Redis-backed sessions are a separate [recipe](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/recipes/redis-sessions.md).
+driver. Redis-backed sessions are a separate [recipe](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/redis-sessions.md).
 Implement `OfflineAgency\LaravelCart\Contracts\CartStorage`:
 
 ```php
@@ -754,26 +755,26 @@ composer analyse        # PHPStan (Larastan) at max level
 composer lint           # fix code style (Pint)
 ```
 
-See [CONTRIBUTING.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/CONTRIBUTING.md) for running the suite against PostgreSQL, lowest-dependency checks and pull request conventions, and [LARASTAN.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LARASTAN.md) for static analysis.
+See [CONTRIBUTING.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/CONTRIBUTING.md) for running the suite against PostgreSQL, lowest-dependency checks and pull request conventions, and [LARASTAN.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LARASTAN.md) for static analysis.
 
 ---
 
 ### Releases
 
-Every pull request merged into `main` gets its own SemVer tag (unprefixed, e.g. `4.0.0`) and GitHub Release once CI has passed on its merge commit. The bump comes from a `release:major|minor|patch` label or the Conventional Commit title. See [.github/RELEASING.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/.github/RELEASING.md). Changes are listed in [CHANGELOG.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/CHANGELOG.md).
+Every pull request merged into `main` gets its own SemVer tag (unprefixed, e.g. `4.0.0`) and GitHub Release once CI has passed on its merge commit. The bump comes from a `release:major|minor|patch` label or the Conventional Commit title. See [.github/RELEASING.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/.github/RELEASING.md). Changes are listed in [CHANGELOG.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/CHANGELOG.md).
 
 ---
 
 ### Upgrading
 
-See [UPGRADE.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/UPGRADE.md) for upgrading from 3.x to 4.x.
+See [UPGRADE.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/UPGRADE.md) for upgrading from 3.x to 4.x.
 
 ---
 
 ### License
 
-Open-source software licensed under the [MIT License](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE).
+Open-source software licensed under the [MIT License](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE).
 
 ---
 
-Imported from [docs/v4/reference.md](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/docs/v4/reference.md) at `e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2` (release `4.2.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/LICENSE) retained in the frozen import.
+Imported from [docs/v4/reference.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/reference.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.

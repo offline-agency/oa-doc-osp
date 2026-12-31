@@ -726,15 +726,15 @@
     },
     {
       "name": "offline-agency/laravel-cart",
-      "version": "4.2.0",
+      "version": "4.3.0",
       "documentationKey": "v4",
       "channel": "stable",
       "supportStatus": "Current stable documentation. Package support window is not documented.",
-      "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+      "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "composerRequirements": {
-        "php": "~8.4.0 || ~8.5.0",
+        "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-bcmath": "*",
         "illuminate/auth": "^12.69.2 || ^13.32",
         "illuminate/console": "^12.69.2 || ^13.32",
@@ -749,11 +749,11 @@
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "4.2.0",
-        "sourceReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
-        "distReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+        "version": "4.3.0",
+        "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/v4/",
       "pages": [
@@ -776,7 +776,7 @@
           "file": "versioned/laravel-cart/v4/alternatives.md",
           "currentRoute": "/laravel-cart/alternatives/",
           "route": "/laravel-cart/v4/alternatives/",
-          "title": "Alternatives — checked 2026-10-15"
+          "title": "Alternatives — primary sources checked 2026-10-16"
         },
         {
           "source": "laravel-cart/api-and-mobile.md",
@@ -842,11 +842,25 @@
           "title": "Money and tax"
         },
         {
+          "source": "laravel-cart/performance.md",
+          "file": "versioned/laravel-cart/v4/performance.md",
+          "currentRoute": "/laravel-cart/performance/",
+          "route": "/laravel-cart/v4/performance/",
+          "title": "Reproducible read-path measurements"
+        },
+        {
           "source": "laravel-cart/post-discount-tax.md",
           "file": "versioned/laravel-cart/v4/post-discount-tax.md",
           "currentRoute": "/laravel-cart/post-discount-tax/",
           "route": "/laravel-cart/v4/post-discount-tax/",
           "title": "Post-discount tax allocation"
+        },
+        {
+          "source": "laravel-cart/product-identity.md",
+          "file": "versioned/laravel-cart/v4/product-identity.md",
+          "currentRoute": "/laravel-cart/product-identity/",
+          "route": "/laravel-cart/v4/product-identity/",
+          "title": "Product identity (lookup fix in 4.2.1)"
         },
         {
           "source": "laravel-cart/redis-sessions.md",
@@ -910,6 +924,11 @@
           "version": "4.1.0",
           "commit": "b89d3219202703203453890e2e46467e79ad415d",
           "verifiedOn": "2026-10-16"
+        },
+        {
+          "version": "4.2.0",
+          "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+          "verifiedOn": "2026-11-23"
         }
       ]
     },
@@ -1133,10 +1152,10 @@
       "version": "0.1.0",
       "commit": "1f521df76b569f3f330764c2ab9c2d4c20523fde",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 0.1.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 0.1.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 0.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "illuminate/support": "5.1.*|5.2.*|5.3.*|5.4.*|5.5.*|5.6.*|5.7.*|5.8.*",
@@ -1149,7 +1168,7 @@
         "sourceReference": "1f521df76b569f3f330764c2ab9c2d4c20523fde",
         "distReference": "1f521df76b569f3f330764c2ab9c2d4c20523fde",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/0.1.0/",
       "pages": [
@@ -1167,10 +1186,10 @@
       "version": "0.1.1",
       "commit": "141d80a01411c0d92a43147bf4eb96c09d9f90b3",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 0.1.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 0.1.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 0.1.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1184,7 +1203,7 @@
         "sourceReference": "141d80a01411c0d92a43147bf4eb96c09d9f90b3",
         "distReference": "141d80a01411c0d92a43147bf4eb96c09d9f90b3",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/0.1.1/",
       "pages": [
@@ -1202,10 +1221,10 @@
       "version": "1.0.0",
       "commit": "3c02d04e42cf37aa9a2af847be2c73b0fdf61aa6",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 1.0.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 1.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1219,7 +1238,7 @@
         "sourceReference": "3c02d04e42cf37aa9a2af847be2c73b0fdf61aa6",
         "distReference": "3c02d04e42cf37aa9a2af847be2c73b0fdf61aa6",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/1.0.0/",
       "pages": [
@@ -1237,10 +1256,10 @@
       "version": "1.0.1",
       "commit": "a3344e91a5b82e75a85968ebf72a3dfa69e499ab",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 1.0.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 1.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1254,7 +1273,7 @@
         "sourceReference": "a3344e91a5b82e75a85968ebf72a3dfa69e499ab",
         "distReference": "a3344e91a5b82e75a85968ebf72a3dfa69e499ab",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/1.0.1/",
       "pages": [
@@ -1272,10 +1291,10 @@
       "version": "1.0.2",
       "commit": "ea7d5744893ab25c675add058ef7735a5dcf6950",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.2, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 1.0.2, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 1.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1289,7 +1308,7 @@
         "sourceReference": "ea7d5744893ab25c675add058ef7735a5dcf6950",
         "distReference": "ea7d5744893ab25c675add058ef7735a5dcf6950",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/1.0.2/",
       "pages": [
@@ -1307,10 +1326,10 @@
       "version": "1.0.3",
       "commit": "dfa2a736b2c56102c28558403b74ce89748e9c5f",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.3, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 1.0.3, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 1.0.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1324,7 +1343,7 @@
         "sourceReference": "dfa2a736b2c56102c28558403b74ce89748e9c5f",
         "distReference": "dfa2a736b2c56102c28558403b74ce89748e9c5f",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/1.0.3/",
       "pages": [
@@ -1342,10 +1361,10 @@
       "version": "1.0.4",
       "commit": "4aaa8c025d7067112caefccaaa432250cdc4fc49",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.4, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 1.0.4, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 1.0.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1359,7 +1378,7 @@
         "sourceReference": "4aaa8c025d7067112caefccaaa432250cdc4fc49",
         "distReference": "4aaa8c025d7067112caefccaaa432250cdc4fc49",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/1.0.4/",
       "pages": [
@@ -1377,10 +1396,10 @@
       "version": "2.0.0",
       "commit": "350fb97da95604671817ca3ba081bafe6a43c821",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 2.0.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 2.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1394,7 +1413,7 @@
         "sourceReference": "350fb97da95604671817ca3ba081bafe6a43c821",
         "distReference": "350fb97da95604671817ca3ba081bafe6a43c821",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/2.0.0/",
       "pages": [
@@ -1412,10 +1431,10 @@
       "version": "2.0.1",
       "commit": "a8ca963788a2006495e54679718797a747ab87b1",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 2.0.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 2.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1429,7 +1448,7 @@
         "sourceReference": "a8ca963788a2006495e54679718797a747ab87b1",
         "distReference": "a8ca963788a2006495e54679718797a747ab87b1",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/2.0.1/",
       "pages": [
@@ -1447,10 +1466,10 @@
       "version": "2.0.2",
       "commit": "f046c2f32676362e270a037a3761785f7835e129",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.2, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 2.0.2, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 2.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1464,7 +1483,7 @@
         "sourceReference": "f046c2f32676362e270a037a3761785f7835e129",
         "distReference": "f046c2f32676362e270a037a3761785f7835e129",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/2.0.2/",
       "pages": [
@@ -1482,10 +1501,10 @@
       "version": "3.0.0",
       "commit": "4150de7f14bb528a526ebabae949318ae2a5e2ed",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1499,7 +1518,7 @@
         "sourceReference": "4150de7f14bb528a526ebabae949318ae2a5e2ed",
         "distReference": "4150de7f14bb528a526ebabae949318ae2a5e2ed",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.0.0/",
       "pages": [
@@ -1517,10 +1536,10 @@
       "version": "3.0.1",
       "commit": "5783a400397bf0eecafb557e58b3972e56d40160",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.0.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.0.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1534,7 +1553,7 @@
         "sourceReference": "5783a400397bf0eecafb557e58b3972e56d40160",
         "distReference": "5783a400397bf0eecafb557e58b3972e56d40160",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.0.1/",
       "pages": [
@@ -1552,10 +1571,10 @@
       "version": "3.1.0",
       "commit": "6541084367e18eb417419d228822f9c70f719c22",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1569,7 +1588,7 @@
         "sourceReference": "6541084367e18eb417419d228822f9c70f719c22",
         "distReference": "6541084367e18eb417419d228822f9c70f719c22",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.0/",
       "pages": [
@@ -1587,10 +1606,10 @@
       "version": "3.1.1",
       "commit": "0374f7305fe5c36ecb269c93a9c89f5dbd17733e",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1604,7 +1623,7 @@
         "sourceReference": "0374f7305fe5c36ecb269c93a9c89f5dbd17733e",
         "distReference": "0374f7305fe5c36ecb269c93a9c89f5dbd17733e",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.1/",
       "pages": [
@@ -1622,10 +1641,10 @@
       "version": "3.1.2",
       "commit": "4f4c105a405242c33ca9028147ed5ea00f20fc82",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.2, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.2, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1639,7 +1658,7 @@
         "sourceReference": "4f4c105a405242c33ca9028147ed5ea00f20fc82",
         "distReference": "4f4c105a405242c33ca9028147ed5ea00f20fc82",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.2/",
       "pages": [
@@ -1657,10 +1676,10 @@
       "version": "3.1.3",
       "commit": "23c1278dcbb96495d54ca5371d7624da03e3a42c",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.3, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.3, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1674,7 +1693,7 @@
         "sourceReference": "23c1278dcbb96495d54ca5371d7624da03e3a42c",
         "distReference": "23c1278dcbb96495d54ca5371d7624da03e3a42c",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.3/",
       "pages": [
@@ -1692,10 +1711,10 @@
       "version": "3.1.4",
       "commit": "53c4e3e90140b74edab0b87f3dc89449ada7c82b",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.4, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.4, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1709,7 +1728,7 @@
         "sourceReference": "53c4e3e90140b74edab0b87f3dc89449ada7c82b",
         "distReference": "53c4e3e90140b74edab0b87f3dc89449ada7c82b",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.4/",
       "pages": [
@@ -1727,10 +1746,10 @@
       "version": "3.1.5",
       "commit": "a363d0f8d69f5c85d709be3344b30b5b33166244",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.5, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.1.5, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.1.5: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -1745,7 +1764,7 @@
         "sourceReference": "a363d0f8d69f5c85d709be3344b30b5b33166244",
         "distReference": "a363d0f8d69f5c85d709be3344b30b5b33166244",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.1.5/",
       "pages": [
@@ -1763,10 +1782,10 @@
       "version": "3.2.0",
       "commit": "278f1136fc30d720fb46cf3b5fb6b455d4b3bf79",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.2.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 3.2.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 3.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -1781,7 +1800,7 @@
         "sourceReference": "278f1136fc30d720fb46cf3b5fb6b455d4b3bf79",
         "distReference": "278f1136fc30d720fb46cf3b5fb6b455d4b3bf79",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/3.2.0/",
       "pages": [
@@ -1799,10 +1818,10 @@
       "version": "4.0.0",
       "commit": "0e83ed87e464118cb11962d724a7b561871e847b",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 4.0.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 4.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1823,7 +1842,7 @@
         "sourceReference": "0e83ed87e464118cb11962d724a7b561871e847b",
         "distReference": "0e83ed87e464118cb11962d724a7b561871e847b",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/4.0.0/",
       "pages": [
@@ -1841,10 +1860,10 @@
       "version": "4.0.1",
       "commit": "8004a18f3c2dc7e803f46b91fd3f857fd1a5e7c3",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.1, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 4.0.1, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 4.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1865,7 +1884,7 @@
         "sourceReference": "8004a18f3c2dc7e803f46b91fd3f857fd1a5e7c3",
         "distReference": "8004a18f3c2dc7e803f46b91fd3f857fd1a5e7c3",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/4.0.1/",
       "pages": [
@@ -1883,10 +1902,10 @@
       "version": "4.0.2",
       "commit": "3992ffb5a4cbb230168448269e84be8ea14a7abe",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.2, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 4.0.2, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 4.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1907,7 +1926,7 @@
         "sourceReference": "3992ffb5a4cbb230168448269e84be8ea14a7abe",
         "distReference": "3992ffb5a4cbb230168448269e84be8ea14a7abe",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/4.0.2/",
       "pages": [
@@ -1925,10 +1944,10 @@
       "version": "4.1.0",
       "commit": "b89d3219202703203453890e2e46467e79ad415d",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.1.0, generated from the repository; superseded by 4.2.0.",
+      "supportStatus": "Archived tag 4.1.0, generated from the repository; superseded by 4.3.0.",
       "archiveNote": "Archived 4.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1950,7 +1969,7 @@
         "sourceReference": "b89d3219202703203453890e2e46467e79ad415d",
         "distReference": "b89d3219202703203453890e2e46467e79ad415d",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-cart/4.1.0/",
       "pages": [
@@ -1960,6 +1979,92 @@
           "currentRoute": "/laravel-cart/",
           "route": "/laravel-cart/4.1.0/",
           "title": "Laravel Cart v4 — 4.1.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-cart",
+      "version": "4.2.0",
+      "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+      "repository": "https://github.com/offline-agency/laravel-cart",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag 4.2.0, generated from the repository; superseded by 4.3.0.",
+      "archiveNote": "Archived 4.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "~8.4.0 || ~8.5.0",
+        "ext-bcmath": "*",
+        "illuminate/auth": "^12.69.2 || ^13.32",
+        "illuminate/console": "^12.69.2 || ^13.32",
+        "illuminate/contracts": "^12.69.2 || ^13.32",
+        "illuminate/database": "^12.69.2 || ^13.32",
+        "illuminate/events": "^12.69.2 || ^13.32",
+        "illuminate/http": "^12.69.2 || ^13.32",
+        "illuminate/session": "^12.69.2 || ^13.32",
+        "illuminate/support": "^12.69.2 || ^13.32",
+        "nesbot/carbon": "^3.8",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "4.2.0",
+        "sourceReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+        "distReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-cart/4.2.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-cart/4.2.0/index.md",
+          "file": "versioned/laravel-cart/4.2.0/index.md",
+          "currentRoute": "/laravel-cart/",
+          "route": "/laravel-cart/4.2.0/",
+          "title": "Laravel Cart v4 — 4.2.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-cart",
+      "version": "4.2.1",
+      "commit": "5f431bf707fac9c45bdcca6ef59f46814779a582",
+      "repository": "https://github.com/offline-agency/laravel-cart",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag 4.2.1, generated from the repository; superseded by 4.3.0.",
+      "archiveNote": "Archived 4.2.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "~8.4.0 || ~8.5.0",
+        "ext-bcmath": "*",
+        "illuminate/auth": "^12.69.2 || ^13.32",
+        "illuminate/console": "^12.69.2 || ^13.32",
+        "illuminate/contracts": "^12.69.2 || ^13.32",
+        "illuminate/database": "^12.69.2 || ^13.32",
+        "illuminate/events": "^12.69.2 || ^13.32",
+        "illuminate/http": "^12.69.2 || ^13.32",
+        "illuminate/session": "^12.69.2 || ^13.32",
+        "illuminate/support": "^12.69.2 || ^13.32",
+        "nesbot/carbon": "^3.8",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "4.2.1",
+        "sourceReference": "5f431bf707fac9c45bdcca6ef59f46814779a582",
+        "distReference": "5f431bf707fac9c45bdcca6ef59f46814779a582",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-cart/4.2.1/",
+      "pages": [
+        {
+          "source": "versioned/laravel-cart/4.2.1/index.md",
+          "file": "versioned/laravel-cart/4.2.1/index.md",
+          "currentRoute": "/laravel-cart/",
+          "route": "/laravel-cart/4.2.1/",
+          "title": "Laravel Cart v4 — 4.2.1"
         }
       ]
     },
@@ -2556,10 +2661,10 @@
       "version": "1.0",
       "commit": "d20ce4213cb5d88ccce267206dfea5fda6829ab6",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.0, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2574,7 +2679,7 @@
         "sourceReference": "d20ce4213cb5d88ccce267206dfea5fda6829ab6",
         "distReference": "d20ce4213cb5d88ccce267206dfea5fda6829ab6",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.0/",
       "pages": [
@@ -2592,10 +2697,10 @@
       "version": "1.1",
       "commit": "dd891a5b88bd3747407d1da6bad4c32f34de13c5",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.1, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.1, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2609,7 +2714,7 @@
         "sourceReference": "dd891a5b88bd3747407d1da6bad4c32f34de13c5",
         "distReference": "dd891a5b88bd3747407d1da6bad4c32f34de13c5",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.1/",
       "pages": [
@@ -2627,10 +2732,10 @@
       "version": "1.2",
       "commit": "0bc9d4af1f43a1e53d6b9b82ae291626e58d4a9e",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.2, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.2, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2644,7 +2749,7 @@
         "sourceReference": "0bc9d4af1f43a1e53d6b9b82ae291626e58d4a9e",
         "distReference": "0bc9d4af1f43a1e53d6b9b82ae291626e58d4a9e",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.2/",
       "pages": [
@@ -2662,10 +2767,10 @@
       "version": "1.3",
       "commit": "cbd5282187be213add1340a2665c00954bfd04f9",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.3, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.3, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2679,7 +2784,7 @@
         "sourceReference": "cbd5282187be213add1340a2665c00954bfd04f9",
         "distReference": "cbd5282187be213add1340a2665c00954bfd04f9",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.3/",
       "pages": [
@@ -2697,10 +2802,10 @@
       "version": "1.4",
       "commit": "e7c191ea0bbc21330bed682d136571dc76753578",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.4, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.4, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2718,7 +2823,7 @@
         "sourceReference": "e7c191ea0bbc21330bed682d136571dc76753578",
         "distReference": "e7c191ea0bbc21330bed682d136571dc76753578",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.4/",
       "pages": [
@@ -2736,10 +2841,10 @@
       "version": "1.5",
       "commit": "42898a5835295daa6554273931403209ad6bb081",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.5, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.5, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.5: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2757,7 +2862,7 @@
         "sourceReference": "42898a5835295daa6554273931403209ad6bb081",
         "distReference": "42898a5835295daa6554273931403209ad6bb081",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.5/",
       "pages": [
@@ -2775,10 +2880,10 @@
       "version": "1.6",
       "commit": "e8c7114cf0ff6c12e0f8c1254df198925cfb0f78",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.6, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.6, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.6: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2796,7 +2901,7 @@
         "sourceReference": "e8c7114cf0ff6c12e0f8c1254df198925cfb0f78",
         "distReference": "e8c7114cf0ff6c12e0f8c1254df198925cfb0f78",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.6/",
       "pages": [
@@ -2814,10 +2919,10 @@
       "version": "1.7",
       "commit": "a15d81f2c84e802d5d7b00e1288ff06f5c3cc669",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.7, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.7, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.7: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2835,7 +2940,7 @@
         "sourceReference": "a15d81f2c84e802d5d7b00e1288ff06f5c3cc669",
         "distReference": "a15d81f2c84e802d5d7b00e1288ff06f5c3cc669",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.7/",
       "pages": [
@@ -2853,10 +2958,10 @@
       "version": "1.8",
       "commit": "3e7dc71dc3035777dd6527b392f61f007e92b1da",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.8, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.8, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.8: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2874,7 +2979,7 @@
         "sourceReference": "3e7dc71dc3035777dd6527b392f61f007e92b1da",
         "distReference": "3e7dc71dc3035777dd6527b392f61f007e92b1da",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.8/",
       "pages": [
@@ -2892,10 +2997,10 @@
       "version": "1.9",
       "commit": "3497b3b893a1ff7cc5e2196f1a68f252fe4a8763",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.9, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.9, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.9: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2913,7 +3018,7 @@
         "sourceReference": "3497b3b893a1ff7cc5e2196f1a68f252fe4a8763",
         "distReference": "3497b3b893a1ff7cc5e2196f1a68f252fe4a8763",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.9/",
       "pages": [
@@ -2931,10 +3036,10 @@
       "version": "1.10",
       "commit": "3073da48c0ecdafdade9eb44295f5c34842db200",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.10, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.10, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.10: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2952,7 +3057,7 @@
         "sourceReference": "3073da48c0ecdafdade9eb44295f5c34842db200",
         "distReference": "3073da48c0ecdafdade9eb44295f5c34842db200",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.10/",
       "pages": [
@@ -2970,10 +3075,10 @@
       "version": "1.11",
       "commit": "9c939dd1c9ceb230e44d75fefcd3c9320c8e914e",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.11, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.11, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.11: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -2991,7 +3096,7 @@
         "sourceReference": "9c939dd1c9ceb230e44d75fefcd3c9320c8e914e",
         "distReference": "9c939dd1c9ceb230e44d75fefcd3c9320c8e914e",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.11/",
       "pages": [
@@ -3009,10 +3114,10 @@
       "version": "1.12",
       "commit": "248934d5303e3a5550d46c01994a6e25c32a7d67",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.12, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.12, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.12: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -3030,7 +3135,7 @@
         "sourceReference": "248934d5303e3a5550d46c01994a6e25c32a7d67",
         "distReference": "248934d5303e3a5550d46c01994a6e25c32a7d67",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.12/",
       "pages": [
@@ -3048,10 +3153,10 @@
       "version": "1.13",
       "commit": "bec53e7259e432aa402e0a1420ec19a603a28f03",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.13, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.13, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.13: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -3069,7 +3174,7 @@
         "sourceReference": "bec53e7259e432aa402e0a1420ec19a603a28f03",
         "distReference": "bec53e7259e432aa402e0a1420ec19a603a28f03",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.13/",
       "pages": [
@@ -3087,10 +3192,10 @@
       "version": "1.14",
       "commit": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.14, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.14, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.14: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -3108,7 +3213,7 @@
         "sourceReference": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
         "distReference": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.14/",
       "pages": [
@@ -3126,10 +3231,10 @@
       "version": "1.15",
       "commit": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.15, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.15, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.15: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -3147,7 +3252,7 @@
         "sourceReference": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
         "distReference": "3e4247fd97c37ec837fedd3a2ab27ede9514eb3f",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.15/",
       "pages": [
@@ -3165,10 +3270,10 @@
       "version": "1.16",
       "commit": "8a253faf06333bb49f1fef1945f78b1756f8f0af",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.16, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.16, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.16: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.0",
@@ -3186,7 +3291,7 @@
         "sourceReference": "8a253faf06333bb49f1fef1945f78b1756f8f0af",
         "distReference": "8a253faf06333bb49f1fef1945f78b1756f8f0af",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.16/",
       "pages": [
@@ -3204,10 +3309,10 @@
       "version": "1.17",
       "commit": "a8e4d483be24c54eee6f1f3429448c2c6da443ba",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.17, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.17, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.17: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.1",
@@ -3225,7 +3330,7 @@
         "sourceReference": "a8e4d483be24c54eee6f1f3429448c2c6da443ba",
         "distReference": "a8e4d483be24c54eee6f1f3429448c2c6da443ba",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.17/",
       "pages": [
@@ -3243,10 +3348,10 @@
       "version": "1.18",
       "commit": "81b17d6dc437054aba3118e6ac05eb8826b73997",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.18, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.18, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.18: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.1",
@@ -3264,7 +3369,7 @@
         "sourceReference": "81b17d6dc437054aba3118e6ac05eb8826b73997",
         "distReference": "81b17d6dc437054aba3118e6ac05eb8826b73997",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.18/",
       "pages": [
@@ -3282,10 +3387,10 @@
       "version": "1.19",
       "commit": "e4aaafdfa1006c00fa73a763b6cb1668621b2749",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.19, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.19, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.19: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.1",
@@ -3303,7 +3408,7 @@
         "sourceReference": "e4aaafdfa1006c00fa73a763b6cb1668621b2749",
         "distReference": "e4aaafdfa1006c00fa73a763b6cb1668621b2749",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.19/",
       "pages": [
@@ -3321,10 +3426,10 @@
       "version": "1.20",
       "commit": "2a7d70828298cf8151df4fd6a997f31e77ec5fb8",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.20, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 1.20, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 1.20: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.1",
@@ -3342,7 +3447,7 @@
         "sourceReference": "2a7d70828298cf8151df4fd6a997f31e77ec5fb8",
         "distReference": "2a7d70828298cf8151df4fd6a997f31e77ec5fb8",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/1.20/",
       "pages": [
@@ -3360,10 +3465,10 @@
       "version": "2.0-alpha.1",
       "commit": "6530d83984ddebab1547d138558b114308bb47c8",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0-alpha.1, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 2.0-alpha.1, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 2.0-alpha.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.1",
@@ -3381,7 +3486,7 @@
         "sourceReference": "6530d83984ddebab1547d138558b114308bb47c8",
         "distReference": "6530d83984ddebab1547d138558b114308bb47c8",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/2.0-alpha.1/",
       "pages": [
@@ -3399,10 +3504,10 @@
       "version": "2.0-alpha.2",
       "commit": "88d271ad227fd47f9fbef3c6d783d96f344af9b4",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0-alpha.2, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 2.0-alpha.2, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 2.0-alpha.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.2",
@@ -3421,7 +3526,7 @@
         "sourceReference": "88d271ad227fd47f9fbef3c6d783d96f344af9b4",
         "distReference": "88d271ad227fd47f9fbef3c6d783d96f344af9b4",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/2.0-alpha.2/",
       "pages": [
@@ -3439,10 +3544,10 @@
       "version": "2.0",
       "commit": "faab81e3d10d6ad232ee9d0bb6c67b8b5fdea58c",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 2.0, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.4",
@@ -3460,7 +3565,7 @@
         "sourceReference": "faab81e3d10d6ad232ee9d0bb6c67b8b5fdea58c",
         "distReference": "faab81e3d10d6ad232ee9d0bb6c67b8b5fdea58c",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/2.0/",
       "pages": [
@@ -3478,10 +3583,10 @@
       "version": "3.0.0",
       "commit": "3da52d3df23c7d931e1c6f1a7c6449546ec3e173",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 3.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.4",
@@ -3499,7 +3604,7 @@
         "sourceReference": "3da52d3df23c7d931e1c6f1a7c6449546ec3e173",
         "distReference": "3da52d3df23c7d931e1c6f1a7c6449546ec3e173",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/3.0.0/",
       "pages": [
@@ -3517,10 +3622,10 @@
       "version": "3.1.0",
       "commit": "f9575a87c870488e8696c7ad15de47303c9c6042",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by 3.1.1.",
+      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by v4.6.0.",
       "archiveNote": "Archived 3.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.4",
@@ -3538,7 +3643,7 @@
         "sourceReference": "f9575a87c870488e8696c7ad15de47303c9c6042",
         "distReference": "f9575a87c870488e8696c7ad15de47303c9c6042",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/laravel-mongo-auto-sync/3.1.0/",
       "pages": [
@@ -4445,10 +4550,10 @@
       "version": "v2.0.0",
       "commit": "28944c619e1f2c78370676405772a9a669185eba",
       "repository": "https://github.com/offline-agency/spid-laravel-trentino",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag v2.0.0, generated from the repository; superseded by v2.3.0.",
+      "supportStatus": "Archived tag v2.0.0, generated from the repository; superseded by v3.0.0.",
       "archiveNote": "Archived v2.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -4472,7 +4577,7 @@
         "sourceReference": "28944c619e1f2c78370676405772a9a669185eba",
         "distReference": "28944c619e1f2c78370676405772a9a669185eba",
         "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/spid-laravel-trentino/v2.0.0/",
       "pages": [
@@ -4490,10 +4595,10 @@
       "version": "v2.1.0",
       "commit": "3a2f93f119cf4f42de8d84d9dfff212bb6450678",
       "repository": "https://github.com/offline-agency/spid-laravel-trentino",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag v2.1.0, generated from the repository; superseded by v2.3.0.",
+      "supportStatus": "Archived tag v2.1.0, generated from the repository; superseded by v3.0.0.",
       "archiveNote": "Archived v2.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -4517,7 +4622,7 @@
         "sourceReference": "3a2f93f119cf4f42de8d84d9dfff212bb6450678",
         "distReference": "3a2f93f119cf4f42de8d84d9dfff212bb6450678",
         "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/spid-laravel-trentino/v2.1.0/",
       "pages": [
@@ -4535,10 +4640,10 @@
       "version": "v2.2.0",
       "commit": "2b7f3d28c6979bae53034537c5390b6aec05ec8d",
       "repository": "https://github.com/offline-agency/spid-laravel-trentino",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag v2.2.0, generated from the repository; superseded by v2.3.0.",
+      "supportStatus": "Archived tag v2.2.0, generated from the repository; superseded by v3.0.0.",
       "archiveNote": "Archived v2.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -4564,7 +4669,7 @@
         "sourceReference": "2b7f3d28c6979bae53034537c5390b6aec05ec8d",
         "distReference": "2b7f3d28c6979bae53034537c5390b6aec05ec8d",
         "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "route": "/spid-laravel-trentino/v2.2.0/",
       "pages": [
@@ -5061,6 +5166,310 @@
           "currentRoute": "/image-puzzle/",
           "route": "/image-puzzle/1.0.2/",
           "title": "Image Puzzle — 1.0.2"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.6.0",
+      "commit": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.6.0",
+        "sourceReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+        "distReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.6.0/",
+      "pages": [
+        {
+          "source": "laravel-mongo-auto-sync.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.6.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.6.0/",
+          "title": "Laravel MongoDB Relationships"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.0.0",
+      "commit": "3a1fac845c41c42c17534b48481810971dd63098",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.0.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.4",
+        "laravel/framework": "^12.69|^13.30",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.0.0",
+        "sourceReference": "3a1fac845c41c42c17534b48481810971dd63098",
+        "distReference": "3a1fac845c41c42c17534b48481810971dd63098",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.0.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.0.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.0.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.0.0/",
+          "title": "Laravel MongoDB Relationships — v4.0.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.1.0",
+      "commit": "917b8a101df0e6169be2f25c04f773fe52d0835d",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.1.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.1.0",
+        "sourceReference": "917b8a101df0e6169be2f25c04f773fe52d0835d",
+        "distReference": "917b8a101df0e6169be2f25c04f773fe52d0835d",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.1.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.1.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.1.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.1.0/",
+          "title": "Laravel MongoDB Relationships — v4.1.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.2.0",
+      "commit": "9c5f959cd702710915885bccd8d4ff770781c531",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.2.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.2.0",
+        "sourceReference": "9c5f959cd702710915885bccd8d4ff770781c531",
+        "distReference": "9c5f959cd702710915885bccd8d4ff770781c531",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.2.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.2.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.2.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.2.0/",
+          "title": "Laravel MongoDB Relationships — v4.2.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.3.0",
+      "commit": "9be9b141c6334670fa1145327e1c9e828c9a6115",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.3.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.3.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.3.0",
+        "sourceReference": "9be9b141c6334670fa1145327e1c9e828c9a6115",
+        "distReference": "9be9b141c6334670fa1145327e1c9e828c9a6115",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.3.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.3.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.3.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.3.0/",
+          "title": "Laravel MongoDB Relationships — v4.3.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.4.0",
+      "commit": "2742e160927bc54f63d50346c7293b80b8957f93",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.4.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.4.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.4.0",
+        "sourceReference": "2742e160927bc54f63d50346c7293b80b8957f93",
+        "distReference": "2742e160927bc54f63d50346c7293b80b8957f93",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.4.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.4.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.4.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.4.0/",
+          "title": "Laravel MongoDB Relationships — v4.4.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-mongo-auto-sync",
+      "version": "v4.5.0",
+      "commit": "8a849494bfd748555f2c67078573be7c0edd4fb5",
+      "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
+      "verifiedOn": "2026-12-29",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag v4.5.0, generated from the repository; superseded by v4.6.0.",
+      "archiveNote": "Archived v4.5.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v4.5.0",
+        "sourceReference": "8a849494bfd748555f2c67078573be7c0edd4fb5",
+        "distReference": "8a849494bfd748555f2c67078573be7c0edd4fb5",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/laravel-mongo-auto-sync/v4.5.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-mongo-auto-sync/v4.5.0/index.md",
+          "file": "versioned/laravel-mongo-auto-sync/v4.5.0/index.md",
+          "currentRoute": "/laravel-mongo-auto-sync/",
+          "route": "/laravel-mongo-auto-sync/v4.5.0/",
+          "title": "Laravel MongoDB Relationships — v4.5.0"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/spid-laravel-trentino",
+      "version": "v3.0.0",
+      "documentationKey": "v3",
+      "channel": "stable",
+      "supportStatus": "Support status not documented.",
+      "commit": "c5b86032295010509aa16f847fd56f0760598c7e",
+      "repository": "https://github.com/offline-agency/spid-laravel-trentino",
+      "verifiedOn": "2026-12-29",
+      "projectType": "composer-library",
+      "composerRequirements": {
+        "php": "^8.4",
+        "illuminate/auth": "^12.69|^13.30",
+        "illuminate/cache": "^12.69|^13.30",
+        "illuminate/config": "^12.69|^13.30",
+        "illuminate/console": "^12.69|^13.30",
+        "illuminate/contracts": "^12.69|^13.30",
+        "illuminate/database": "^12.69|^13.30",
+        "illuminate/encryption": "^12.69|^13.30",
+        "illuminate/events": "^12.69|^13.30",
+        "illuminate/filesystem": "^12.69|^13.30",
+        "illuminate/http": "^12.69|^13.30",
+        "illuminate/log": "^12.69|^13.30",
+        "illuminate/routing": "^12.69|^13.30",
+        "illuminate/session": "^12.69|^13.30",
+        "illuminate/support": "^12.69|^13.30",
+        "illuminate/validation": "^12.69|^13.30",
+        "illuminate/view": "^12.69|^13.30",
+        "jumbojett/openid-connect-php": "^1.0.2"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "v3.0.0",
+        "sourceReference": "c5b86032295010509aa16f847fd56f0760598c7e",
+        "distReference": "c5b86032295010509aa16f847fd56f0760598c7e",
+        "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
+        "verifiedOn": "2026-12-29"
+      },
+      "route": "/spid-laravel-trentino/v3/",
+      "pages": [
+        {
+          "source": "spid-laravel-trentino.md",
+          "file": "versioned/spid-laravel-trentino/v3/index.md",
+          "currentRoute": "/spid-laravel-trentino/",
+          "route": "/spid-laravel-trentino/v3/",
+          "title": "SPID Laravel Trentino"
         }
       ]
     },
@@ -5593,7 +6002,7 @@
   "redirects": [
     {
       "route": "/spid-laravel-trentino/",
-      "target": "/spid-laravel-trentino/v2/"
+      "target": "/spid-laravel-trentino/v3/"
     },
     {
       "route": "/spid-laravel-trentino/v2.3.0/",
@@ -5800,6 +6209,14 @@
     {
       "route": "/laravel-cart/post-discount-tax/",
       "target": "/laravel-cart/v4/post-discount-tax/"
+    },
+    {
+      "route": "/laravel-cart/performance/",
+      "target": "/laravel-cart/v4/performance/"
+    },
+    {
+      "route": "/laravel-cart/product-identity/",
+      "target": "/laravel-cart/v4/product-identity/"
     },
     {
       "route": "/filament-mongodb/",

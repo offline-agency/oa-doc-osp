@@ -1,136 +1,252 @@
 ---
 title: Laravel MongoDB Relationships
-description: Configure MongoDB embedded relationship synchronization with Laravel Mongo Auto Sync 3.1.1.
-meta:
-  - name: description
-    content: Configure MongoDB embedded relationship synchronization with Laravel Mongo Auto Sync 3.1.1.
+description: Keep embedded MongoDB copies in sync on Laravel 12/13 with Laravel Mongo Auto Sync 4.6.0, synchronously or on a queue.
 gitName: laravel-mongo-auto-sync
-packageVersion: '3.1.1'
-sourceCommit: 487a622ab48017f8839f4b90a0844d5c8fcbae7f
+packageVersion: 'v4.6.0'
+sourceCommit: 0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d
 ---
 
 # Laravel MongoDB Relationships
 
-`offline-agency/laravel-mongo-auto-sync` adds explicit CRUD methods for synchronizing configured embedded copies between MongoDB documents. This guide describes published [3.1.1](https://github.com/offline-agency/laravel-mongo-auto-sync/releases/tag/3.1.1), checked against its [released source](https://github.com/offline-agency/laravel-mongo-auto-sync/tree/487a622ab48017f8839f4b90a0844d5c8fcbae7f) and [Packagist distribution](https://packagist.org/packages/offline-agency/laravel-mongo-auto-sync) on 16 October 2026.
+`offline-agency/laravel-mongo-auto-sync` keeps the embedded copies of related MongoDB documents in sync. You declare a relationship and its inverse once; `storeWithSync()`, `updateWithSync()` and `destroyWithSync()` then write the document and every copy of it, in the same call or on a Laravel queue. It extends [mongodb/laravel-mongodb](https://github.com/mongodb/laravel-mongodb): your models stay Eloquent models and your reads stay plain queries.
 
-::: warning Documented release compatibility
-The stable release uses `Jenssegers\Mongodb\Eloquent\Model` and Illuminate 5–8 constraints. It is not a Laravel 12/13 integration. Development proposals, including a possible 4.x API, are not part of this release.
+This guide describes [v4.6.0](https://github.com/offline-agency/laravel-mongo-auto-sync/releases/tag/v4.6.0), checked against its [released source](https://github.com/offline-agency/laravel-mongo-auto-sync/tree/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d) and its [Packagist distribution](https://packagist.org/packages/offline-agency/laravel-mongo-auto-sync) on 29 December 2026.
+
+::: warning Still on 3.x?
+Version 3.1.1 uses `jenssegers/mongodb` and Laravel 5 to 8. Read the [3.1.1 guide](/laravel-mongo-auto-sync/3.1.1/), then [upgrade from 3.x](#upgrade-from-3-x): the driver, the PHP version and several behaviors change.
 :::
 
 ## Installation
 
 ### Prerequisites
 
-Install the [MongoDB PHP extension](https://www.php.net/manual/en/mongodb.installation.php), JSON support and a MongoDB server accessible from your application. Use an isolated development database for the examples.
+You need a MongoDB server, the [MongoDB PHP extension](https://www.php.net/manual/en/mongodb.installation.php) and a Laravel application. Transactions and the durable outbox also need a replica set or a sharded cluster.
 
-### Package version Compatibility
+### Package version compatibility
 
-These are the constraints in the released `composer.json`, rather than a tested combination matrix:
-
-| Dependency | Declared requirement in 3.1.1 |
+| Dependency | Requirement in 4.6.0 |
 | --- | --- |
-| PHP | `>=7.4` |
-| Extensions | `ext-json`, `ext-mongodb` |
-| Illuminate Support, Container, Database, Events | `^5.0|^6.0|^7.0|^8.0` |
-| `jenssegers/mongodb` | `^3.6|^3.7|^3.8` |
+| PHP | `^8.4` |
+| Extensions | `ext-json`, `ext-mongodb` `^2.5.10` |
+| `laravel/framework` | `^12.77` or `^13.46` |
+| `mongodb/laravel-mongodb` | `^5.12.2` |
+| `nunomaduro/termwind` | `^2.3` |
 
-### PHP Version Compatibility
+Version 4.0.0 accepted older minimums (`ext-mongodb` `^2.4`, Laravel `^12.69` or `^13.30`); 4.1.0 raised them.
 
-A PHP lower bound does not ensure that every newer PHP runtime can resolve and run the 3.1.1 dependency stack. The checked workflow defines PHP 7.4, 8.0 and 8.1 against MongoDB 3.6, 4.0, 4.2, 5.0, 6.0 and 7.0. Current passing results for that matrix were not verified. No PHP 8.5 database execution was performed for this documentation.
+### PHP version compatibility
 
-Install the exact documented release in a compatible application:
+The [release CI](https://github.com/offline-agency/laravel-mongo-auto-sync/actions/runs/49764291461) passed on these combinations, each with MongoDB 7.0 and 8.0:
+
+| PHP | Laravel 12 | Laravel 13 |
+| --- | --- | --- |
+| 8.4 | Tested | Tested |
+| 8.5 | Tested | Tested |
+| 8.6 | Tested | Not tested |
+
+A separate job covers transactions on a MongoDB 8.0 replica set.
 
 ```bash
-composer require offline-agency/laravel-mongo-auto-sync:3.1.1
+composer require offline-agency/laravel-mongo-auto-sync:^4.6
 ```
 
-The Composer vendor name contains a hyphen: `offline-agency`. Laravel discovers the service provider automatically.
+Laravel discovers the service provider. Publishing the configuration is optional:
+
+```bash
+php artisan vendor:publish --provider="OfflineAgency\MongoAutoSync\MongoAutoSyncServiceProvider" --tag="config"
+```
 
 ## Features
 
-The implemented synchronization paths cover `EmbedsOne` and `EmbedsMany`. You describe scalar fields in `$items`, embedded fields in `$mongoRelation`, and explicitly call `storeWithSync()`, `updateWithSync()` or `destroyWithSync()`. Ordinary `save()` calls do not acquire the package's synchronization workflow.
+- Inverse copies for `EmbedsMany` and `EmbedsOne`, limited to the fields you list in a mini model.
+- Synchronous writes by default, or a queued `SyncTargetJob` per relationship.
+- Referenced children (`HasOne`, `HasMany`) written through their parent, with ownership checks.
+- Console commands that validate the configuration, find broken copies and repair them.
 
 <a id="example-without-our-package"></a>
-Without synchronization, changing a source document leaves manually duplicated embedded fields to application code.
+Without the package, renaming a post means finding and rewriting its copy in every tag, in each controller, job and import that writes. The driver's own `embedsMany()` stores the copy but does not link it to the original document.
 
 <a id="example-with-our-package"></a>
-With configured target relationships, these methods write the current document and update selected embedded copies on related documents. These are sequential writes: they do not provide atomic cross-collection updates, foreign-key enforcement or a general cascade-delete guarantee. An exception can leave earlier writes applied.
+With the package, the same rename is one call: `Post::findOrFail($id)->updateWithSync($request)`.
+
+| Available since | What it adds |
+| --- | --- |
+| 4.0.0 | Laravel 12/13 and `mongodb/laravel-mongodb` 5, background sync, `HasOne`/`HasMany`, the `mongo-sync:*` commands |
+| 4.1.0 | Model events fired once per call; global scopes of the target model applied to target writes |
+| 4.2.0 | Protection against stale writes; `clean_embeds_one_targets` |
+| 4.3.0 | Durable outbox: `durable_sync` and `mongo-sync:outbox` |
+| 4.4.0 | Growth limits; deep analysis, dry run, scope options and JSON output for `mongo-sync:analyse` |
+| 4.5.0 | `mongo-sync:watch` for writes made outside the package |
+| 4.6.0 | Experimental nested targets, off by default |
 
 ## Use cases
 
-The package targets applications that deliberately duplicate selected fields to make reads simpler, such as articles containing category summaries and categories containing article summaries. Consider the write cost and repair strategy for those copies before adopting it.
+The package fits read-heavy pages, such as catalogs, blogs and dashboards, where one document should hold everything a page needs. Each write does more work in exchange.
+
+Choose something else when:
+
+- most writes bypass Laravel;
+- a relationship grows without bound or a copied field changes constantly: a reference and a query cost less;
+- the copy must never change, such as an order line: declare it with `has-target => false`.
 
 ### Before starting
 
-Configure a connection named `mongodb` in your application's `config/database.php`; `MDModel` selects that connection by default. For example, merge this connection into the existing configuration:
+Configure a connection named `mongodb` in `config/database.php`; package models use it by default.
 
 ```php
-return [
-    'connections' => [
-        'mongodb' => [
-            'driver' => 'mongodb',
-            'host' => env('MONGO_HOST', '127.0.0.1'),
-            'port' => (int) env('MONGO_PORT', 27017),
-            'database' => env('MONGO_DATABASE', 'mongo_sync_example'),
-        ],
+'connections' => [
+    'mongodb' => [
+        'driver' => 'mongodb',
+        'dsn' => env('MONGODB_URI', 'mongodb://127.0.0.1:27017'),
+        'database' => env('MONGODB_DATABASE', 'mongo_sync_example'),
     ],
-];
+],
 ```
 
-This is application connection configuration. The environment names above are conventions chosen by your application, not package-specific settings. Configure authentication and connection options as required by your MongoDB server and the installed Jenssegers driver.
+The two environment names are your application's choice. Use a development database for the examples below.
 
 ## Model setup
 
-Extend `OfflineAgency\MongoAutoSync\Http\Models\MDModel`, which extends the Jenssegers model. The following minimal model has no relationships, so it demonstrates the CRUD contract without requiring counterpart collections. Save it as `app/Models/Article.php`:
+In this example a post embeds a copy of its tags, and each tag embeds a copy of its posts. Create four files in `app/Models`.
+
+`Tag.php`:
 
 ```php
+<?php
+
 namespace App\Models;
 
 use OfflineAgency\MongoAutoSync\Http\Models\MDModel;
 
-class Article extends MDModel
+class Tag extends MDModel
 {
-    protected $collection = 'articles';
-
     protected $items = [
-        'title' => [],
-        'code' => ['is-editable' => false],
+        'name' => [],
+        'slug' => [],
     ];
 
-    protected $mongoRelation = [];
+    protected $mongoRelation = [
+        'posts' => [
+            'type' => 'EmbedsMany',
+            'model' => MiniPost::class,        // the copy of a post stored in the tag
+            'modelTarget' => Post::class,      // the other side of the relationship
+            'methodOnTarget' => 'tags',        // the inverse relationship on Post
+            'modelOnTarget' => MiniTag::class, // the copy of this tag stored in the post
+        ],
+    ];
+
+    public function posts()
+    {
+        return $this->embedsMany(MiniPost::class);
+    }
 }
 ```
 
+`Post.php`:
+
+```php
+<?php
+
+namespace App\Models;
+
+use OfflineAgency\MongoAutoSync\Http\Models\MDModel;
+
+class Post extends MDModel
+{
+    protected $items = [
+        'title' => [],
+        'body' => [],
+    ];
+
+    protected $mongoRelation = [
+        'tags' => [
+            'type' => 'EmbedsMany',
+            'model' => MiniTag::class,
+            'modelTarget' => Tag::class,
+            'methodOnTarget' => 'posts',
+            'modelOnTarget' => MiniPost::class,
+        ],
+    ];
+
+    public function tags()
+    {
+        return $this->embedsMany(MiniTag::class);
+    }
+}
+```
+
+`MiniTag.php`:
+
+```php
+<?php
+
+namespace App\Models;
+
+use OfflineAgency\MongoAutoSync\Http\Models\DefaultMini;
+
+class MiniTag extends DefaultMini
+{
+    protected $items = [
+        'ref_id' => [],
+        'name' => [],
+        'slug' => [],
+    ];
+}
+```
+
+`MiniPost.php`:
+
+```php
+<?php
+
+namespace App\Models;
+
+use OfflineAgency\MongoAutoSync\Http\Models\DefaultMini;
+
+class MiniPost extends DefaultMini
+{
+    protected $items = [
+        'ref_id' => [],
+        'title' => [],
+    ];
+}
+```
+
+Check the declarations before you write data:
+
+```bash
+php artisan mongo-sync:check-config
+```
+
+The command reports missing or invalid relationship keys. It does not check that the `tags()` and `posts()` methods exist.
+
 ### Fields
 
-Each `$items` key names a request field. Values are option arrays. Validate and authorize incoming data before invoking the package; the options do not replace Laravel validation.
+Each key of `$items` is a field read from the request; its value is an array of options. The options do not validate input: validate and authorize the request in your application first.
 
-#### Field Types
+#### Field types
 
-| Option | Behavior observed in 3.1.1 |
-| --- | --- |
-| No flag (`[]`) | Assign the incoming value without a special cast |
-| `is-ml` | Merge the incoming value under `config('app.locale')` |
-| `is-md` | Convert a date string to `MongoDB\BSON\UTCDateTime`; empty/null becomes null |
-| `is-editable` | Default true; false skips assignment on update, while creation still assigns |
-| `is-array` | Used when building target mini-model values; null becomes an empty array |
-| `is-carbon-date` | Used when building target mini-model date values |
+| Option | Default | Effect |
+| --- | --- | --- |
+| `is-ml` | `false` | Multi-language field, stored as a map of locales |
+| `is-md` | `false` | Date string stored as a MongoDB `UTCDateTime`; an empty value stores `null` |
+| `is-editable` | `true` | When `false`, only `storeWithSync()` writes the field |
+| `is-carbon-date` | `false` | On a mini model: the copied value is stored as `UTCDateTime` |
+| `is-array` | `false` | On a mini model: the copied value must be an array; `null` becomes `[]` |
 
 <a id="array-is-array"></a>
-`is-array` is not a general validation/casting rule for ordinary `$items`: the plain-field writer only branches on `is-ml` and `is-md`.
+`is-array` and `is-carbon-date` apply to mini models only.
 
 <a id="date"></a>
-Date handling differs between plain fields and generated mini-models; use the flags only on the path for which they are implemented.
+Use `is-md` for a date on the document itself and `is-carbon-date` for its copy.
 
 <a id="multi-language-is-ml"></a>
-Multilingual values use the configured application locale as their array key; the package does not translate text.
+An `is-ml` value is stored under the current locale and merged with the locales already stored. The package does not translate text.
 
 <a id="editable-is-editable"></a>
-A non-editable field can still be required in a full update request: request presence is checked before editability. Use an explicit partial request when omitting it.
+A field that is not editable must still be present in a full update request, and targets receive its stored value.
 
 <a id="default"></a>
-An empty option array means pass-through assignment, not a default value.
-
 <a id="boolean"></a>
 <a id="double"></a>
 <a id="geojson-objects"></a>
@@ -138,172 +254,239 @@ An empty option array means pass-through assignment, not a default value.
 <a id="slug"></a>
 <a id="string"></a>
 <a id="default-value"></a>
-Dedicated boolean, double, GeoJSON, integer, slug, string and default-value field features advertised as TODO in older documentation are not implemented as general field flags. Prepare and validate those values in application code.
+With no option, the value is stored as the request sends it. There are no options for booleans, numbers, strings, slugs, GeoJSON or default values: prepare those in your application.
 
 ### Relationship
 
-Mini-models describe the fields embedded into a parent. Extend `DefaultMini` for the conventional `ref_id` primary key and declare its `$items`. In a relationship with targets, `ref_id` identifies an existing target document; it does not create the target automatically.
-
-This is the shape of a targeted relationship configuration, based on the release's [Article and Category test models](https://github.com/offline-agency/laravel-mongo-auto-sync/tree/487a622ab48017f8839f4b90a0844d5c8fcbae7f/tests/Models). It is an extension to a fully configured model pair, not a standalone model:
-
-```php
-class Article extends \OfflineAgency\MongoAutoSync\Http\Models\MDModel
-{
-    protected $items = ['title' => []];
-
-    protected $mongoRelation = [
-        'categories' => [
-            'type' => 'EmbedsMany',
-            'model' => 'App\Models\MiniCategory',
-            'modelTarget' => 'App\Models\Category',
-            'methodOnTarget' => 'articles',
-            'modelOnTarget' => 'App\Models\MiniArticle',
-            'typeOnTarget' => 'EmbedsMany',
-        ],
-    ];
-
-    public function categories()
-    {
-        return $this->embedsMany('App\Models\MiniCategory');
-    }
-}
-```
-
 | Key | Meaning |
 | --- | --- |
-| Relationship array key | Embedded attribute/method on the current model |
-| `type` | `EmbedsOne` or `EmbedsMany` |
-| `model` | Mini-model embedded into the current document |
-| `has-target` | Defaults to true; set false for an embed without target synchronization |
-| `modelTarget` | Model class used to find related documents by `ref_id` |
-| `methodOnTarget` | Embedded attribute/method to update on that target |
-| `modelOnTarget` | Mini-model representing the current document inside the target |
-| `typeOnTarget` | Target embed type; defaults to `EmbedsMany` |
+| `type` | `EmbedsMany`, `EmbedsOne`, `HasMany` or `HasOne` |
+| `model` | The mini model embedded in this document, or the child model of a referenced relationship |
+| `has-target` | `true` by default; `false` stores a copy with no inverse |
+| `modelTarget` | The model of the target documents |
+| `methodOnTarget` | The inverse relationship on the target |
+| `modelOnTarget` | The mini model of this document stored on the target |
+| `typeOnTarget` | `EmbedsMany` by default, or `EmbedsOne` |
 
-Declare matching `embedsOne()`/`embedsMany()` methods so embedded data is returned as models. Initialize target embed attributes and provide every field declared by the relevant mini-model. The target writer rejects missing/uninitialized attributes in some paths; a missing target document is skipped. `mode` does not control synchronization in this implementation.
+Every relationship also needs a method of the same name that returns `embedsMany()` or `embedsOne()`.
 
-`HasOne` and `HasMany` synchronization branches remain TODO. Nested target propagation beyond one level is also TODO. For target `EmbedsOne`, the delete helper explicitly does nothing; do not assume deleting a source clears every inverse single embed.
+`HasOne` and `HasMany` write separate child documents. They need a `foreignKey` and a matching relation method. Children missing from a `HasMany` payload are **deleted**, so read [referenced relationships](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/docs/4.x/referenced-relationships.md) before using them.
 
 ## Operations
 
 ### Store
 
 <a id="usage"></a>
-Run the following application code against your development connection after creating the minimal `Article` model above:
+Pass a request that contains every item and every relationship of the model. An empty relationship is `null`, `""` or `"[]"`.
 
 ```php
-use App\Models\Article;
+use App\Models\Post;
+use App\Models\Tag;
 use Illuminate\Http\Request;
 
-$article = (new Article)->storeWithSync(new Request([
-    'title' => 'First article',
-    'code' => 'article-001',
+$tag = (new Tag)->storeWithSync(new Request([
+    'name' => 'Laravel',
+    'slug' => 'laravel',
+    'posts' => null,
 ]));
-
-if ($article === null) {
-    throw new \RuntimeException('The stored article could not be reloaded.');
-}
-
-$id = $article->id;
 ```
 
-The signatures are `storeWithSync(Request $request, array $additionalData = [], array $options = [], array $target_additional_data = [])` and the same arguments for `updateWithSync()`. Additional data is merged into the supplied request, overriding matching request keys; it is still processed through model configuration. The fourth argument can override fields used to generate target mini-models, keyed by their class name. Store and update return `fresh()` (a reloaded model or `null`), rather than a boolean.
+#### Store relationships
 
-#### Store Relationships
+A relationship is a JSON **string** that holds a list of objects, also for `EmbedsOne`. Each object carries every field of the mini model, `ref_id` included.
 
-Relationship request fields contain JSON strings encoding an **array of objects**, including for `EmbedsOne`. Every object must include the fields expected by its mini-model. A typical `EmbedsMany` value is:
+```php
+$post = (new Post)->storeWithSync(new Request([
+    'title' => 'Hello MongoDB',
+    'body' => 'First post',
+    'tags' => json_encode([
+        ['ref_id' => $tag->id, 'name' => $tag->name, 'slug' => $tag->slug],
+    ]),
+]));
+```
+
+The tag now holds a copy of the post, with no extra code:
 
 ```json
-[{"ref_id":"existing-category-id","name":"News"}]
+{
+    "_id": "TAG_ID",
+    "name": "Laravel",
+    "slug": "laravel",
+    "posts": [
+        {"ref_id": "POST_ID", "title": "Hello MongoDB"}
+    ]
+}
 ```
 
-Encode with `json_encode()` before adding the field to an Illuminate request. Define all participating classes/configuration first; copying this payload into the relation-free quickstart does not create a relationship.
+The post stores the tag name that the request sends; the package does not read it from the tag. When the client is not trusted, build the payload on the server as shown above.
+
+Both write methods share one signature:
+
+```php
+storeWithSync(Request $request, array $additionalData = [], array $options = [], array $target_additional_data = [])
+```
+
+`$additionalData` is merged into the request and wins over it. `$options` accepts `request_type`, `sync_targets` and `transaction`.
 
 ### Update
 
 <a id="usage-2"></a>
 <a id="field"></a>
-Full requests require declared fields to be present. For the model above, use the saved ID to reload it and supply a partial request:
+A full update also contains every item and every relationship. Otherwise the package throws `InvalidRequestException` before it writes anything.
 
-#### Update With Partial Request
+#### Update a relationships
+
+Send the new list to add or remove targets. An empty list removes the post from all its tags:
 
 ```php
-$article = \App\Models\Article::findOrFail($id);
-$article = $article->updateWithSync(
-    new \Illuminate\Http\Request(['title' => 'Revised article']),
+$post = $post->updateWithSync(new Request([
+    'title' => 'Hello again',
+    'body' => 'First post',
+    'tags' => '[]',
+]));
+```
+
+#### Update with partial request
+
+Use a partial request when a form sends only some fields. Missing fields and relationships keep their stored value, and the targets still receive the updated copy:
+
+```php
+$post = $post->updateWithSync(
+    new Request(['title' => 'Hello again']),
     [],
     ['request_type' => 'partial']
 );
-
-if ($article === null) {
-    throw new \RuntimeException('The updated article could not be reloaded.');
-}
 ```
-
-The option is exactly `request_type => partial`. Absent scalar fields are skipped. This is not a blanket suppression of errors or relationship processing.
-
-<a id="update-a-relationships"></a>
-For relationships, absent values are skipped only when there is no target (`has-target => false`). Targeted relationships may still be processed from generated request data containing existing references, so changed scalar data can propagate to target mini-models. Explicit relationship updates can replace current embeds and remove/rebuild target entries. Review [the partial-update tests](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/487a622ab48017f8839f4b90a0844d5c8fcbae7f/tests/UpdateWithSyncTest.php) for the configured relationship patterns before using this on existing collections.
 
 ### Destroy
 
 <a id="usage-3"></a>
-Delete only the development record created in the example:
+`destroyWithSync()` deletes the document and removes its copies from `EmbedsMany` targets:
 
 ```php
-$article = \App\Models\Article::findOrFail($id);
-$deletedArticle = $article->destroyWithSync();
+$post->destroyWithSync();
 ```
 
-`destroyWithSync()` attempts configured target cleanup, deletes the current record, and returns that deleted instance. It does not return a count. Its cleanup scope is the configured relationships, with the target `EmbedsOne` limitation described above.
+In synchronous mode, a copy held by an `EmbedsOne` target stays there unless you set `clean_embeds_one_targets` to `true`.
+
+To write a document without touching its targets, use `$post->withoutTargetSync(fn () => ...)`, or pass `['sync_targets' => false]` to a write method.
+
+## Synchronous and background sync
+
+| | Synchronous (default) | Background |
+| --- | --- | --- |
+| Who writes the copies | The call, before it returns | A queue worker |
+| Consistency | Current when the call returns | Eventual |
+| Plain `save()` and `delete()` | Copies are not updated | A job is queued when copied fields change |
+| `EmbedsOne` copies after a delete | Kept, unless `clean_embeds_one_targets` is on | Removed |
+
+To move the copies to a queue, set these variables and run a worker on the same connection and queue:
+
+```dotenv
+MONGO_AUTO_SYNC_BACKGROUND_SYNC=true
+MONGO_AUTO_SYNC_QUEUE_CONNECTION=redis
+MONGO_AUTO_SYNC_QUEUE_NAME=mongo_auto_sync
+```
+
+```bash
+php artisan queue:work redis --queue=mongo_auto_sync --tries=3
+```
+
+Pass `--tries`: the job sets no retry count of its own. It reloads the stored document each time, so retrying a failed job is safe.
+
+If the process stops between the write and the queue push, that job is lost. On a replica set, the [durable outbox](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/docs/4.x/durable-sync.md) closes this gap: run `mongo-sync:outbox --setup` once, keep `mongo-sync:outbox` running, then set `MONGO_AUTO_SYNC_DURABLE_SYNC=outbox`.
+
+## Configuration
+
+| Key | Environment variable | Default |
+| --- | --- | --- |
+| `use_background_sync` | `MONGO_AUTO_SYNC_BACKGROUND_SYNC` | `false` |
+| `queue_connection` | `MONGO_AUTO_SYNC_QUEUE_CONNECTION` | Application default |
+| `queue_name` | `MONGO_AUTO_SYNC_QUEUE_NAME` | Connection default |
+| `missing_relationships` | `MONGO_AUTO_SYNC_MISSING_RELATIONSHIPS` | `throw`; `keep` keeps the stored relationship |
+| `clean_embeds_one_targets` | `MONGO_AUTO_SYNC_CLEAN_EMBEDS_ONE_TARGETS` | `false` |
+| `durable_sync` | `MONGO_AUTO_SYNC_DURABLE_SYNC` | `false`; `outbox` needs a replica set |
+| `limits.*` | None | `null`, unlimited |
+| `change_streams.*` | None | No models watched |
+| `nested_targets.enabled` | `MONGO_AUTO_SYNC_NESTED_TARGETS` | `false`, experimental |
+| `logging` | `MONGO_AUTO_SYNC_LOGGING` | `false` |
+| `context_resolver` | None | `null`; set a class for tenant databases |
+| `model_path`, `model_namespace`, `other_models` | None | Where the commands look for models |
+
+MongoDB rejects documents over 16 MiB. If a target can collect many copies, set `limits` so that the package refuses the write before it starts; see the [operations runbook](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/docs/4.x/operations.md#growth-limits).
+
+Nested targets are experimental and outside the package's semantic versioning promise: they can change in a minor release.
 
 ## Utilities
 
-The provider merges `config/laravel-mongo-auto-sync.php` under the `laravel-mongo-auto-sync` key. It registers **no publish tag**. To override model discovery, create that configuration file in your application manually:
-
-```php
-return [
-    'model_path' => app_path('Models'),
-    'model_namespace' => 'App\Models',
-    'other_models' => [
-        'user' => [
-            'model_path' => app_path(),
-            'model_namespace' => 'App',
-        ],
-    ],
-];
-```
-
-#### Generate Model Documentation
-
-```bash
-php artisan model-doc:generate Article
-```
-
-The command prints a PHPDoc block derived from `$items` and `$mongoRelation`; it does not edit your model. Discovery uses the configured paths/namespaces and can throw when a model cannot be found.
-
-#### Drop Collection
-
-The registered signature is `drop:collection {collection_name}`. `php artisan drop:collection Article` loads all matching model records and invokes `destroyWithSync()` on each. This deletes data and can modify configured target documents; it does not simply drop the underlying MongoDB collection. It is not part of the quickstart.
+| Command | Purpose |
+| --- | --- |
+| `mongo-sync:check-config` | Validates the relationship declarations |
+| `mongo-sync:analyse` | Finds missing or conflicting copies |
+| `mongo-sync:sync-collection "App\Models\Post"` | Queues a job that rewrites the copies of every document |
+| `mongo-sync:outbox` | Applies the intents of the durable outbox |
+| `mongo-sync:watch` | Syncs writes made outside the package, from a change stream |
+| `mongo-sync:benchmark "App\Models\Post"` | Times basic operations on temporary documents |
 
 <a id="check-db-consistency"></a>
-A database-consistency checker is not implemented in this release.
+Check consistency and preview the repairs before you run them:
 
-## Historical demo
+```bash
+php artisan mongo-sync:analyse --deep
+php artisan mongo-sync:analyse --deep --fix --dry-run
+php artisan mongo-sync:analyse --deep --fix
+```
 
-The [Laravel MongoDB blog demo](https://github.com/offline-agency/laravel-mongodb-blog/tree/802f653ed4bbd9fdf33d5ff482fb56b961d12a97) is historical reference material. Its checked `master` commit is `802f653ed4bbd9fdf33d5ff482fb56b961d12a97`; no GitHub release was found. Its manifest requires PHP `^7.2`, Laravel `^6.20` and Mongo Auto Sync `^1.0`. It is not a current quickstart for 3.1.1, and it has not been upgraded or executed here.
+`--deep` also finds stale, duplicate and orphan copies. `--fix` queues jobs, so it needs a running worker; add `--remove-orphans` to delete orphan copies too. The command exits with `1` when it finds a problem, and `--format=json` prints a report for CI.
+
+#### Generate model documentation
+
+```bash
+php artisan model-doc:generate Post
+```
+
+The command prints a PHPDoc block built from `$items` and `$mongoRelation`. It does not edit the model.
+
+#### Drop collection
+
+::: danger This deletes data
+`php artisan drop:collection Post` runs `destroyWithSync()` on every document of the model, and changes the related targets. Outside the `local` and `testing` environments it needs `--force`.
+:::
+
+## Upgrade from 3.x
+
+1. Drain the queue first: 4.x cannot read jobs queued by 3.x.
+2. Move to PHP 8.4, Laravel 12 or 13 and `ext-mongodb` 2.5.10.
+3. Replace `Jenssegers\Mongodb\...` with `MongoDB\Laravel\...`, `protected $collection` with `protected $table`, and `DB::collection()` with `DB::table()`.
+4. Copy the application helpers you still use, such as `getBySlug()` or `hasPermission()`, from the [extracted methods file](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/docs/upgrade/extracted_methods.php). The package no longer includes them.
+5. Send every relationship in full requests. `"0"`, `"false"` and invalid JSON now throw `InvalidRequestException`.
+6. Move any logic that relied on model events of the **target** documents: target writes no longer fire them.
+7. Run `mongo-sync:check-config` and `mongo-sync:analyse`, then your own test suite.
+
+Read the [4.0](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/UPGRADE-4.0.md), [4.1](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/UPGRADE-4.1.md) and [4.2](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/UPGRADE-4.2.md) upgrade guides for every change. Version 4.2 adds bookkeeping fields (`_sync_revision`, `_sync_epoch`, `_sync_refs`) and needs no migration; drain the queue before rolling back from it.
+
+## Limits
+
+- A write is not atomic across documents unless you pass `['transaction' => true]`, which needs a replica set or a sharded cluster. Without it, an error can leave some targets updated.
+- Raw queries and other services do not update the copies. `mongo-sync:watch` covers them on a replica set. In 4.6.0 this command needs the PHP `pcntl` extension: without it, it stops with `Undefined constant SIGTERM`.
+- Copies inside copies are not synchronized, except through the experimental nested targets.
+- A target outside the global scopes of its model is never written.
+
+::: tip Reading the upstream documentation at v4.6.0
+Some repository pages still mark features released in 4.2.0 to 4.6.0 as “Unreleased”, and `known-limitations.md` still describes 4.1. The table under [Features](#features) gives the tag in which each one shipped.
+:::
 
 <a id="roadmap"></a>
-Proposed work in [PR #40](https://github.com/offline-agency/laravel-mongo-auto-sync/pull/40), [PR #99](https://github.com/offline-agency/laravel-mongo-auto-sync/pull/99) and [PR #100](https://github.com/offline-agency/laravel-mongo-auto-sync/pull/100) was open when checked. It does not establish released support for new Laravel versions or a published 4.x API.
+The [changelog](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/CHANGELOG.md) records changes and known issues.
 
 ## Verification
 
-PHP examples were syntax-checked and compared with the released methods and tests. A compatible runtime/dependency/database fixture for 3.1.1 was unavailable locally, so these CRUD examples and the upstream suite were not executed against MongoDB. No database performance, atomicity or passing CI claim is made.
+On 29 December 2026 the PHP examples in [Model setup](#model-setup) and [Operations](#operations) ran against a real MongoDB 8.0 server, with PHP 8.4, Laravel 13.49 and `mongodb/laravel-mongodb` 5.13.1. The package's own test suite passed on the same setup: 1,228 tests passed and 69 were skipped, because the server was not a replica set. Transactions, the strict outbox and real change streams were therefore not run here; the release CI covers them.
 
 ## Questions & issues
 
-Use [GitHub issues](https://github.com/offline-agency/laravel-mongo-auto-sync/issues) for package questions. Report security issues privately to support@offlineagency.com.
+Use [GitHub issues](https://github.com/offline-agency/laravel-mongo-auto-sync/issues) for questions and bugs. Report security issues privately to support@offlineagency.com.
 
-## About Us
+## About us
 
-[Offline Agency](https://offlineagency.it) maintains the package with its [contributors](https://github.com/offline-agency/laravel-mongo-auto-sync/graphs/contributors). The released package uses the [MIT license](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/487a622ab48017f8839f4b90a0844d5c8fcbae7f/LICENSE.md).
+[Offline Agency](https://offlineagency.it) maintains the package with its [contributors](https://github.com/offline-agency/laravel-mongo-auto-sync/graphs/contributors), under the [MIT license](https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/LICENSE.md).

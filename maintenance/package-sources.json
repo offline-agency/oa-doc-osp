@@ -9,12 +9,12 @@
       "route": "/laravel-cart/",
       "repository": "https://github.com/offline-agency/laravel-cart",
       "defaultBranch": "main",
-      "selectedTag": "4.2.0",
-      "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+      "selectedTag": "4.3.0",
+      "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
       "status": "current-release",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-12-29",
       "composerRequirements": {
-        "php": "~8.4.0 || ~8.5.0",
+        "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-bcmath": "*",
         "illuminate/auth": "^12.69.2 || ^13.32",
         "illuminate/console": "^12.69.2 || ^13.32",
@@ -29,23 +29,35 @@
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "4.2.0",
-        "sourceReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
-        "distReference": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
+        "version": "4.3.0",
+        "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-11-23"
+        "verifiedOn": "2026-12-29"
       },
       "sourcePaths": [
+        ".github/RELEASING.md",
         ".github/workflows/ci.yml",
         ".github/workflows/release-metadata.yml",
         ".github/workflows/release.yml",
         "CHANGELOG.md",
         "CONTRIBUTING.md",
+        "LARASTAN.md",
         "LICENSE",
         "README.md",
+        "SECURITY.md",
         "UPGRADE.md",
+        "benchmarks/cart-read.php",
+        "benchmarks/results/2026-10-16-php85-array-session.json",
         "composer.json",
         "config/cart.php",
+        "database/migrations/0000_00_00_000000_create_cart_table.php",
+        "database/migrations/0001_00_00_000001_add_coupons_column_to_cart_table.php",
+        "database/migrations/0002_00_00_000002_create_carts_table.php",
+        "database/migrations/0003_00_00_000003_create_cart_items_table.php",
+        "database/migrations/0004_00_00_000004_add_meta_column_to_cart_table.php",
+        "docs/proposals/exact-money.md",
+        "docs/proposals/redis-cart-storage.md",
         "docs/v4/agents.md",
         "docs/v4/alternatives.md",
         "docs/v4/authentication.md",
@@ -55,8 +67,11 @@
         "docs/v4/index.md",
         "docs/v4/installation.md",
         "docs/v4/money-and-tax.md",
+        "docs/v4/performance.md",
         "docs/v4/post-discount-tax.md",
+        "docs/v4/product-identity.md",
         "docs/v4/recipes/api-mobile.md",
+        "docs/v4/recipes/coupons-checkout.md",
         "docs/v4/recipes/index.md",
         "docs/v4/recipes/inertia-vue.md",
         "docs/v4/recipes/livewire.md",
@@ -69,11 +84,18 @@
         "docs/v4/upgrading.md",
         "docs/v4/usage.md",
         "examples/CartActions.php",
+        "examples/CheckoutValidation.php",
         "examples/RedisSessionExample.php",
         "examples/payable-tax.php",
         "examples/quick-start.php",
+        "resources/boost/guidelines/core.blade.php",
+        "resources/boost/skills/laravel-cart-development/SKILL.md",
+        "scripts/boost-smoke.php",
         "scripts/consumer-smoke.mjs",
         "scripts/docs.mjs",
+        "scripts/release-dry-run.mjs",
+        "scripts/test/benchmark.test.mjs",
+        "scripts/test/docs.test.mjs",
         "src/CanBeBought.php",
         "src/Cart.php",
         "src/CartCoupon.php",
@@ -171,16 +193,19 @@
         "tests/Feature/CartRoundingModeTest.php",
         "tests/Feature/CartSyncTest.php",
         "tests/Feature/CartUtilityMethodsTest.php",
+        "tests/Feature/CheckoutValidationRecipeTest.php",
         "tests/Feature/DocumentationExamplesTest.php",
         "tests/Feature/GuestTransferPolicyTest.php",
         "tests/Feature/GuestTransferTest.php",
         "tests/Feature/PayableTaxBreakdownTest.php",
+        "tests/Feature/StatelessApiOwnershipTest.php",
         "tests/FeatureTestCase.php",
         "tests/Fixtures/BareBuyable.php",
         "tests/Fixtures/BuyableProduct.php",
         "tests/Fixtures/Codec/CodecModel.php",
         "tests/Fixtures/Codec/ExplodingBuyable.php",
         "tests/Fixtures/Codec/WakeupGadget.php",
+        "tests/Fixtures/IdentityLookupModel.php",
         "tests/Fixtures/LegacyStorage.php",
         "tests/Fixtures/PlainPromo.php",
         "tests/Fixtures/ProductModel.php",
@@ -198,6 +223,7 @@
         "tests/Regression/LegacyCartContentCodecTest.php",
         "tests/Regression/LegacyStoreInstancesTest.php",
         "tests/Regression/MutationCorrectnessTest.php",
+        "tests/Regression/ProductIdentityTest.php",
         "tests/Regression/PruneInstanceFilterTest.php",
         "tests/Regression/PublishedMigrationsTest.php",
         "tests/Regression/ServerConcurrencyTest.php",
@@ -209,9 +235,9 @@
         "tests/phpstan/pest-functions.stub"
       ],
       "sourceLinks": {
-        "release": "https://github.com/offline-agency/laravel-cart/releases/tag/4.2.0",
-        "manifest": "https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/composer.json",
-        "sourceTree": "https://github.com/offline-agency/laravel-cart/tree/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2"
+        "release": "https://github.com/offline-agency/laravel-cart/releases/tag/4.3.0",
+        "manifest": "https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/composer.json",
+        "sourceTree": "https://github.com/offline-agency/laravel-cart/tree/46d204f2d5a8fb912ec613f30c11eebaa63aa525"
       },
       "unavailableChecks": [
         "Post-cart-discount VAT allocation (payableTaxBreakdown) is read-only and additive since 4.2.0; legacy before-cart-coupon tax methods are unchanged.",
@@ -224,22 +250,35 @@
         "category": "Current projects",
         "maintenanceStatus": "maintained",
         "ecosystem": "php",
-        "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts"
+        "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts",
+        "topic": "Payments",
+        "contact": "Building a shop on Laravel?",
+        "news": {
+          "version": "4.3.0",
+          "text": "PHP 8.6 support, with Laravel 13."
+        },
+        "upgrade": {
+          "from": "an earlier version",
+          "target": "/laravel-cart/v4/upgrading/"
+        }
       },
       "documentation": {
         "strategy": "compatibility",
         "landing": "static-redirect",
         "supportStatus": "Current stable documentation. Package support window is not documented.",
         "importer": "scripts/import-cart.mjs",
-        "discoveryEvidence": "maintenance/evidence/cart42-release.json",
-        "provenanceDate": "2026-11-23",
+        "discoveryEvidence": "maintenance/evidence/cart43-release.json",
+        "provenanceDate": "2026-12-29",
         "availability": {
           "atomicMutations": "4.1.0",
           "databaseConcurrency": "4.1.0",
           "optInGuestTransfer": "4.1.0",
           "repricingCorrections": "4.1.0",
           "payableTaxAllocation": "4.2.0",
-          "adoptionRecipes": "4.2.0"
+          "adoptionRecipes": "4.2.0",
+          "exactStringProductIdentity": "4.2.1",
+          "checkoutPolicyRecipe": "4.2.1",
+          "php86": "4.3.0"
         },
         "topicAliases": {
           "quick-start": "usage",
@@ -283,7 +322,7 @@
         }
       },
       "trust": {
-        "verifiedOn": "2026-11-23",
+        "verifiedOn": "2026-12-29",
         "publisher": "OFFLINE Agency",
         "issues": "https://github.com/offline-agency/laravel-cart/issues",
         "license": {
@@ -297,9 +336,9 @@
         "workflows": ".github/workflows",
         "ciResult": {
           "status": "passed",
-          "checkedOn": "2026-11-23",
-          "url": "https://github.com/offline-agency/laravel-cart/actions/runs/39325964295",
-          "summary": "CI workflow passed on the release commit (PHP 8.4/8.5, Laravel 12/13, MySQL 8.4, PostgreSQL 17)"
+          "checkedOn": "2026-12-29",
+          "url": "https://github.com/offline-agency/laravel-cart/actions/runs/51673318933",
+          "summary": "CI workflow passed on the release commit (PHP 8.4/8.5 with Laravel 12/13, PHP 8.6 with Laravel 13, MySQL 8.4, PostgreSQL 17)"
         },
         "supportPolicy": null,
         "releases": {
@@ -535,6 +574,26 @@
           },
           "4.0.3": {
             "security": null
+          },
+          "4.2.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": "SECURITY.md",
+            "workflows": ".github/workflows"
+          },
+          "4.2.1": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": "SECURITY.md",
+            "workflows": ".github/workflows"
           }
         }
       }
@@ -785,7 +844,13 @@
         "details": "Webex Meetings and Messaging APIs with per-request bearer tokens, typed results and guarded pagination.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Building with Webex on Laravel?",
+        "upgrade": {
+          "from": "1.x",
+          "target": "#upgrading-from-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1102,7 +1167,14 @@
         "requirements": "API v2",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Payments",
+        "contact": "Connecting your software to Fatture in Cloud?",
+        "upgrade": {
+          "from": "1.x or 2.x",
+          "target": "#upgrading-from-older-releases"
+        },
+        "replaces": "offline-agency/laravel-fatture-in-cloud"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1318,7 +1390,9 @@
         "details": "Aruba SMS notification channel, message builder, sandbox mode and credit monitoring.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Sending SMS from a Laravel application?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -1365,114 +1439,213 @@
       "route": "/laravel-mongo-auto-sync/",
       "repository": "https://github.com/offline-agency/laravel-mongo-auto-sync",
       "defaultBranch": "master",
-      "selectedTag": "3.1.1",
-      "commit": "487a622ab48017f8839f4b90a0844d5c8fcbae7f",
+      "selectedTag": "v4.6.0",
+      "commit": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
       "status": "current-release",
-      "verifiedOn": "2026-10-16",
+      "verifiedOn": "2026-12-29",
       "composerRequirements": {
-        "php": ">=7.4",
+        "php": "^8.4",
         "ext-json": "*",
-        "ext-mongodb": "*",
-        "illuminate/support": "^5.0|^6.0|^7.0|^8.0",
-        "illuminate/container": "^5.0|^6.0|^7.0|^8.0",
-        "illuminate/database": "^5.0|^6.0|^7.0|^8.0",
-        "illuminate/events": "^5.0|^6.0|^7.0|^8.0",
-        "jenssegers/mongodb": "^3.6|^3.7|^3.8"
+        "ext-mongodb": "^2.5.10",
+        "laravel/framework": "^12.77|^13.46",
+        "mongodb/laravel-mongodb": "^5.12.2",
+        "nunomaduro/termwind": "^2.3"
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "3.1.1",
-        "sourceReference": "487a622ab48017f8839f4b90a0844d5c8fcbae7f",
-        "distReference": "487a622ab48017f8839f4b90a0844d5c8fcbae7f",
+        "version": "v4.6.0",
+        "sourceReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
+        "distReference": "0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-mongo-auto-sync.json",
-        "verifiedOn": "2026-10-16"
+        "verifiedOn": "2026-12-29"
       },
       "sourcePaths": [
         ".github/workflows/build-ci.yml",
+        "CHANGELOG.md",
         "CONTRIBUTING.md",
         "LICENSE.md",
         "README.md",
+        "UPGRADE-4.0.md",
+        "UPGRADE-4.1.md",
+        "UPGRADE-4.2.md",
         "composer.json",
         "config/laravel-mongo-auto-sync.php",
+        "docs/4.x/README.md",
+        "docs/4.x/alternatives.md",
+        "docs/4.x/api-reference.md",
+        "docs/4.x/change-streams.md",
+        "docs/4.x/compatibility.md",
+        "docs/4.x/concurrency.md",
+        "docs/4.x/configuration.md",
+        "docs/4.x/consistency.md",
+        "docs/4.x/console-commands.md",
+        "docs/4.x/denormalized-read-models.md",
+        "docs/4.x/durable-sync.md",
+        "docs/4.x/embedded-relationships.md",
+        "docs/4.x/embedsone-embedsmany-propagation.md",
+        "docs/4.x/error-handling.md",
+        "docs/4.x/faq.md",
+        "docs/4.x/getting-started.md",
+        "docs/4.x/installation.md",
+        "docs/4.x/inverse-embedded-relationship-sync.md",
+        "docs/4.x/inverse-sync.md",
+        "docs/4.x/known-limitations.md",
+        "docs/4.x/migration-3x-to-4x.md",
+        "docs/4.x/multi-tenancy.md",
+        "docs/4.x/native-interoperability.md",
+        "docs/4.x/nested-targets.md",
+        "docs/4.x/operations.md",
+        "docs/4.x/performance.md",
+        "docs/4.x/queue-workers.md",
+        "docs/4.x/queued-denormalized-sync.md",
+        "docs/4.x/referenced-relationships.md",
+        "docs/4.x/security.md",
+        "docs/4.x/sync-modes.md",
+        "docs/4.x/transactions.md",
+        "docs/4.x/troubleshooting.md",
+        "docs/compatibility/test-matrix.md",
+        "docs/upgrade/extracted_methods.php",
+        "phpunit.xml.dist",
+        "src/ChangeStreams/ChangeEventFailed.php",
+        "src/ChangeStreams/ChangeEventSynced.php",
+        "src/ChangeStreams/ChangeStreamOpener.php",
+        "src/ChangeStreams/ChangeStreamReconnecting.php",
+        "src/ChangeStreams/ChangeStreamState.php",
+        "src/ChangeStreams/ChangeStreamWorker.php",
+        "src/Console/Analyse/TargetReader.php",
+        "src/Console/AnalyseDatabase.php",
+        "src/Console/BenchmarkCommand.php",
+        "src/Console/CheckModelConfig.php",
         "src/Console/DropCollection.php",
         "src/Console/GenerateModelDocumentation.php",
+        "src/Console/OutboxCommand.php",
+        "src/Console/SyncCollection.php",
+        "src/Console/WatchChangeStreams.php",
+        "src/Context/SyncContext.php",
+        "src/Context/SyncContextResolver.php",
+        "src/Eloquent/Builder.php",
+        "src/Eloquent/EmbedsRelationships.php",
+        "src/Eloquent/Model.php",
+        "src/Exceptions/ChangeStreamLeaseException.php",
+        "src/Exceptions/ChangeStreamResyncRequiredException.php",
+        "src/Exceptions/ConstrainedWriteMissedException.php",
+        "src/Exceptions/DurableSyncException.php",
+        "src/Exceptions/InvalidConfigurationException.php",
+        "src/Exceptions/InvalidRelationshipException.php",
+        "src/Exceptions/InvalidRequestException.php",
+        "src/Exceptions/ModelNotFoundException.php",
+        "src/Exceptions/MongoAutoSyncException.php",
+        "src/Exceptions/NestedTargetBudgetExceededException.php",
+        "src/Exceptions/ReferencedConflictException.php",
+        "src/Exceptions/SyncContextException.php",
+        "src/Exceptions/SyncLimitExceededException.php",
         "src/Extensions/MongoCollection.php",
+        "src/Helpers/IdBatch.php",
+        "src/Helpers/RandomSampler.php",
+        "src/Helpers/SyncHelper.php",
+        "src/Helpers/SyncLimits.php",
         "src/Http/Models/DefaultGeo.php",
         "src/Http/Models/DefaultMini.php",
         "src/Http/Models/MDModel.php",
         "src/Http/Models/MSModel.php",
+        "src/Jobs/SyncTargetJob.php",
         "src/MongoAutoSyncServiceProvider.php",
+        "src/Nested/NestedTargetPath.php",
+        "src/Nested/NestedTargetSyncJob.php",
+        "src/Nested/NestedTargets.php",
+        "src/Observers/MongoAutoSyncObserver.php",
+        "src/Outbox/DurableSync.php",
+        "src/Outbox/OutboxWorker.php",
+        "src/Relationships/EmbedsMany.php",
+        "src/Relationships/EmbedsOne.php",
+        "src/Relationships/EmbedsOneOrMany.php",
+        "src/Relationships/ReferencedWritePlan.php",
+        "src/Relationships/ReferencedWritePlanner.php",
+        "src/Relationships/SyncStamp.php",
+        "src/Relationships/TargetWriter.php",
         "src/Traits/Helper.php",
         "src/Traits/MainMongoTrait.php",
         "src/Traits/ModelAdditionalMethod.php",
         "src/Traits/PlainMongoTrait.php",
         "src/Traits/RelationshipMongoTrait.php",
         "src/syncUtils.php",
-        "tests/BrowserKitTestCase.php",
-        "tests/CreatesApplication.php",
-        "tests/DropCollectionTest.php",
-        "tests/GenerateModelDocumentationTest.php",
-        "tests/HelperTest.php",
-        "tests/MDModelTest.php",
-        "tests/MainMongoTraitTest.php",
-        "tests/ModelAdditionalMethodTest.php",
-        "tests/Models/Article.php",
-        "tests/Models/Category.php",
-        "tests/Models/Item.php",
-        "tests/Models/MiniArticle.php",
-        "tests/Models/MiniCategory.php",
-        "tests/Models/MiniItem.php",
-        "tests/Models/MiniNavigation.php",
-        "tests/Models/MiniPermission.php",
-        "tests/Models/MiniRole.php",
-        "tests/Models/MiniSubItem.php",
-        "tests/Models/MiniUser.php",
-        "tests/Models/Navigation.php",
-        "tests/Models/Permission.php",
-        "tests/Models/Role.php",
-        "tests/Models/SubItem.php",
-        "tests/Models/User.php",
-        "tests/MongoCollectionTest.php",
-        "tests/MongoSyncTraitTest.php",
-        "tests/SimpleTestCase.php",
-        "tests/StoreWIthSyncTest.php",
-        "tests/SyncTestCase.php",
-        "tests/SyncUtilsTest.php",
-        "tests/TestCase.php",
-        "tests/UpdateWithSyncTest.php",
-        "tests/config/database.php",
-        "tests/config/queue.php"
+        "tests/Console/ConsoleReadmeQuickstartTest.php",
+        "tests/Docs/ArtisanCommandsTest.php",
+        "tests/Docs/BadgesTest.php",
+        "tests/Docs/BenchmarkResultsCheckerTest.php",
+        "tests/Docs/BenchmarkResultsTest.php",
+        "tests/Docs/BenchmarkSummaryTest.php",
+        "tests/Docs/ComposerCommandsTest.php",
+        "tests/Docs/ConfigurationDocsTest.php",
+        "tests/Docs/ExamplesTest.php",
+        "tests/Docs/LlmsTxtTest.php",
+        "tests/Docs/PhpSnippetsTest.php",
+        "tests/Docs/SecretsTest.php",
+        "tests/Docs/Support/BenchmarkResultsChecker.php",
+        "tests/Docs/Support/DocsExamples.php",
+        "tests/Docs/Support/Markdown.php",
+        "tests/Docs/Support/SecretScanner.php",
+        "tests/Docs/VersionsTest.php",
+        "tests/Docs/fixtures/benchmark-summary/BENCHMARK.md",
+        "tests/Docs/fixtures/benchmark-summary/README.md",
+        "tests/Docs/fixtures/benchmark-summary/docs/benchmarks/v4.1.0-smoke.json",
+        "tests/Docs/fixtures/benchmark/README.md",
+        "tests/Docs/fixtures/benchmark/bad-json.md",
+        "tests/Docs/fixtures/benchmark/docs/benchmarks/incomplete.json",
+        "tests/Docs/fixtures/benchmark/docs/benchmarks/results.json",
+        "tests/Docs/fixtures/benchmark/pending.md",
+        "tests/Docs/fixtures/benchmark/stray.md",
+        "tests/Docs/fixtures/benchmark/unknown-value.md",
+        "tests/Docs/fixtures/benchmark/unreferenced.md",
+        "tests/Limits/SyncLimitsTest.php",
+        "tests/Pest.php",
+        "tests/TestCase.php"
       ],
       "sourceLinks": {
-        "release": "https://github.com/offline-agency/laravel-mongo-auto-sync/releases/tag/3.1.1",
-        "manifest": "https://github.com/offline-agency/laravel-mongo-auto-sync/blob/487a622ab48017f8839f4b90a0844d5c8fcbae7f/composer.json",
-        "sourceTree": "https://github.com/offline-agency/laravel-mongo-auto-sync/tree/487a622ab48017f8839f4b90a0844d5c8fcbae7f"
+        "release": "https://github.com/offline-agency/laravel-mongo-auto-sync/releases/tag/v4.6.0",
+        "manifest": "https://github.com/offline-agency/laravel-mongo-auto-sync/blob/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d/composer.json",
+        "sourceTree": "https://github.com/offline-agency/laravel-mongo-auto-sync/tree/0ffffd2a14fa4ab572b8d64ab6a8fe3d231af49d"
       },
       "unavailableChecks": [
-        "Full upstream CI matrix not re-executed in this documentation change"
+        "Site check ran on PHP 8.4 and one standalone MongoDB 8.0 server; replica-set features rely on the upstream CI run"
       ],
       "catalog": {
         "title": "laravel-mongo-auto-sync",
-        "details": "Synchronize configured embedded copies between MongoDB documents through explicit CRUD methods.",
-        "requirements": "See requirements",
+        "details": "Keep embedded copies of related MongoDB documents in sync, in the same request or on a Laravel queue.",
+        "requirements": "Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Building on Laravel and MongoDB?",
+        "news": {
+          "version": "v4.6.0",
+          "text": "Experimental nested targets, off by default."
+        },
+        "upgrade": {
+          "from": "3.x",
+          "target": "#upgrade-from-3-x"
+        }
       },
       "trust": {
-        "verifiedOn": "2026-10-16",
+        "verifiedOn": "2026-12-29",
         "publisher": "OFFLINE Agency",
         "issues": "https://github.com/offline-agency/laravel-mongo-auto-sync/issues",
         "license": {
           "spdx": "MIT",
           "path": "LICENSE.md"
         },
-        "changelog": null,
+        "changelog": "CHANGELOG.md",
         "contributing": "CONTRIBUTING.md",
         "security": null,
         "privateVulnerabilityReporting": false,
         "workflows": ".github/workflows",
-        "ciResult": null,
+        "ciResult": {
+          "status": "passed",
+          "checkedOn": "2026-12-29",
+          "url": "https://github.com/offline-agency/laravel-mongo-auto-sync/actions/runs/49764291461",
+          "summary": "CI passed on the release commit (PHP 8.4/8.5 with Laravel 12/13, PHP 8.6 with Laravel 12, MongoDB 7.0/8.0, replica-set transactions)"
+        },
         "supportPolicy": null,
         "releases": {
           "1.0": {
@@ -1734,6 +1907,76 @@
             "contributing": "CONTRIBUTING.md",
             "security": null,
             "workflows": ".github/workflows"
+          },
+          "3.1.1": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": null,
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.0.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.1.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.2.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.3.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.4.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
+          },
+          "v4.5.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": null,
+            "workflows": ".github/workflows"
           }
         }
       }
@@ -1819,7 +2062,8 @@
         "details": "Wrapper for API v1, retired by the provider from 31 January 2023. Migration reference only; use the API v2 guide for new work.",
         "category": "Legacy",
         "maintenanceStatus": "legacy",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Payments"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2110,7 +2354,8 @@
         "requirements": "Laravel 11 / 12 · pre-1.0",
         "category": "Legacy",
         "maintenanceStatus": "legacy",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data"
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -2224,7 +2469,9 @@
         "details": "Bank of Italy exchange-rate data through the released CSV API wrapper, with explicit query and error handling.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Working with exchange rates in Laravel?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2330,7 +2577,9 @@
         "requirements": "Source release",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Data",
+        "contact": "Working with open data products?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2464,7 +2713,9 @@
         "requirements": "Evaluation only",
         "category": "Current projects",
         "maintenanceStatus": "next",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Payments",
+        "contact": "Taking payments in a Vue 3 app?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2577,7 +2828,9 @@
         "requirements": "GitHub release",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "javascript"
+        "ecosystem": "javascript",
+        "topic": "Interface",
+        "contact": "Building an interface with Vue 3?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -2614,39 +2867,107 @@
       "route": "/spid-laravel-trentino/",
       "repository": "https://github.com/offline-agency/spid-laravel-trentino",
       "defaultBranch": "master",
-      "selectedTag": "v2.3.0",
-      "commit": "0fdb1e870606e471a39d35c144cde58158e023d6",
+      "selectedTag": "v3.0.0",
+      "commit": "c5b86032295010509aa16f847fd56f0760598c7e",
       "status": "current-release",
       "projectType": "composer-library",
-      "verifiedOn": "2026-10-16",
+      "verifiedOn": "2026-12-29",
       "sourcePaths": [
+        ".github/workflows/tests.yml",
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        "LICENSE.md",
         "README.md",
+        "SECURITY.md",
+        "UPGRADE.md",
         "composer.json",
         "config/spid-laravel-trentino.php",
+        "database/migrations/add_spid_trentino_columns_to_users_table.php",
+        "database/migrations/create_spid_transaction_logs_table.php",
+        "database/migrations/spid_transaction_logs_add_tamper_evidence.php",
+        "docs/architecture.md",
+        "docs/authentication-flow.md",
+        "docs/configuration.md",
+        "docs/development.md",
+        "docs/events.md",
+        "docs/extending.md",
+        "docs/installation.md",
+        "docs/known-issues.md",
+        "docs/local-simulator.md",
+        "docs/middleware.md",
+        "docs/security.md",
+        "docs/session-and-tokens.md",
+        "docs/transaction-log.md",
+        "docs/troubleshooting.md",
+        "docs/user-dto.md",
+        "docs/user-model.md",
+        "resources/views/components/login-button.blade.php",
+        "resources/views/local-aac.blade.php",
         "routes/spid-trentino-auth.php",
-        "src/SpidTrentinoServiceProvider.php",
-        "src/SpidTrentino.php",
-        "src/SpidTrentinoUser.php",
-        "src/Traits/SpidAuthenticatesUsers.php",
+        "routes/spid-trentino-local-simulator.php",
+        "src/Console/Commands/CheckSpidTransactionLogs.php",
+        "src/Console/Commands/Concerns/ParsesDateOptions.php",
+        "src/Console/Commands/NormalizeFiscalCodes.php",
+        "src/Console/Commands/PruneSpidTransactionLogs.php",
+        "src/Console/Commands/VerifySpidTransactionLogs.php",
+        "src/Console/Commands/WriteSpidTransactionLogDigest.php",
+        "src/Events/SpidTrentinoLoggedIn.php",
+        "src/Events/SpidTrentinoLoggedOut.php",
+        "src/Exceptions/AuthenticationRejected.php",
+        "src/Exceptions/TransactionLogUnavailable.php",
+        "src/Http/Controllers/LocalAacController.php",
         "src/Http/Controllers/SpidAuthController.php",
         "src/Http/Middleware/EnsureValidSpidToken.php",
         "src/Http/Middleware/RefreshSpidTokenIfNeeded.php",
-        "src/Support/TokenResponse.php",
-        "src/Support/SessionExpiry.php",
+        "src/LocalSimulator/LocalAacClient.php",
+        "src/Models/SpidTransactionLog.php",
+        "src/OpenIdConnect/LaravelOpenIDConnectClient.php",
+        "src/Services/SpidTransactionLogger.php",
+        "src/SessionKeys.php",
+        "src/SpidTrentino.php",
+        "src/SpidTrentinoFacade.php",
+        "src/SpidTrentinoServiceProvider.php",
+        "src/SpidTrentinoUser.php",
+        "src/Support/ClaimPath.php",
+        "src/Support/FiscalCode.php",
         "src/Support/LogRedactor.php",
-        "src/Console/Commands/CheckSpidTransactionLogs.php",
-        "src/Console/Commands/PruneSpidTransactionLogs.php",
-        "database/migrations/add_spid_trentino_columns_to_users_table.php",
-        "database/migrations/create_spid_transaction_logs_table.php",
-        "docs/transaction-log.md",
-        "docs/known-issues.md",
+        "src/Support/RouteThrottle.php",
+        "src/Support/SessionExpiry.php",
+        "src/Support/SpidLevel.php",
+        "src/Support/TokenResponse.php",
+        "src/Support/TransactionLogChain.php",
+        "src/Support/TransactionLogKeys.php",
+        "src/Support/TransactionLogVerifier.php",
+        "src/Support/VerificationResult.php",
         "src/Testing/MockOpenIDConnectClient.php",
+        "src/Traits/SpidAuthenticatesUsers.php",
+        "tests/Feature/AuthControllerTest.php",
+        "tests/Feature/AuthenticateFromSpidTest.php",
+        "tests/Feature/CheckSpidTransactionLogsTest.php",
+        "tests/Feature/ConfigurationTest.php",
+        "tests/Feature/EnsureValidSpidTokenTest.php",
+        "tests/Feature/LaravelOpenIDConnectClientTest.php",
+        "tests/Feature/LocalSimulatorTest.php",
+        "tests/Feature/LoginButtonTest.php",
+        "tests/Feature/MockOpenIDConnectClientTest.php",
+        "tests/Feature/NormalizeFiscalCodesTest.php",
+        "tests/Feature/PruneCheckpointTest.php",
+        "tests/Feature/RedirectToTest.php",
+        "tests/Feature/RefreshSpidTokenIfNeededTest.php",
+        "tests/Feature/RouteThrottlingTest.php",
+        "tests/Feature/ServiceProviderTest.php",
+        "tests/Feature/SessionFallbackTest.php",
+        "tests/Feature/SpidLevelEnforcementTest.php",
+        "tests/Feature/SpidTransactionLoggerTest.php",
+        "tests/Feature/SpidTrentinoServiceTest.php",
+        "tests/Feature/TransactionLogChainHardeningTest.php",
+        "tests/Feature/TransactionLogChainTest.php",
         "tests/Feature/TransactionLogFailClosedTest.php",
-        "LICENSE.md"
+        "tests/Feature/VerifySpidTransactionLogsTest.php",
+        "tests/Feature/WriteSpidTransactionLogDigestTest.php"
       ],
       "unavailableChecks": [
-        "GitHub Actions outcomes not queried",
-        "Complete upstream suites and coverage not executed"
+        "Live AAC Trentino interoperability not exercised; upstream KI-01 records that claim names are unconfirmed"
       ],
       "composerRequirements": {
         "php": "^8.4",
@@ -2658,39 +2979,47 @@
         "illuminate/database": "^12.69|^13.30",
         "illuminate/encryption": "^12.69|^13.30",
         "illuminate/events": "^12.69|^13.30",
+        "illuminate/filesystem": "^12.69|^13.30",
         "illuminate/http": "^12.69|^13.30",
         "illuminate/log": "^12.69|^13.30",
         "illuminate/routing": "^12.69|^13.30",
         "illuminate/session": "^12.69|^13.30",
         "illuminate/support": "^12.69|^13.30",
+        "illuminate/validation": "^12.69|^13.30",
         "illuminate/view": "^12.69|^13.30",
         "jumbojett/openid-connect-php": "^1.0.2"
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "v2.3.0",
-        "sourceReference": "0fdb1e870606e471a39d35c144cde58158e023d6",
-        "distReference": "0fdb1e870606e471a39d35c144cde58158e023d6",
+        "version": "v3.0.0",
+        "sourceReference": "c5b86032295010509aa16f847fd56f0760598c7e",
+        "distReference": "c5b86032295010509aa16f847fd56f0760598c7e",
         "url": "https://repo.packagist.org/p2/offline-agency/spid-laravel-trentino.json",
-        "verifiedOn": "2026-10-16"
+        "verifiedOn": "2026-12-29"
       },
       "documentation": {
         "strategy": "compatibility",
         "category": "Laravel / authentication",
         "supportStatus": "Support status not documented.",
         "landing": "static-redirect",
-        "discoveryEvidence": "maintenance/evidence/spid-pgr-lines.json",
-        "provenanceDate": "2026-10-16"
+        "discoveryEvidence": "maintenance/evidence/spid-trentino-3.0.0.json",
+        "provenanceDate": "2026-12-29"
       },
       "catalog": {
         "title": "SPID Laravel Trentino",
-        "details": "Laravel login through AAC Trentino OpenID Connect, with PKCE, token middleware and transaction logs.",
+        "details": "Laravel login through AAC Trentino OpenID Connect, with PKCE, SPID level checks and tamper-evident logs.",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Sign-in",
+        "contact": "Adding SPID login in Trentino?",
+        "upgrade": {
+          "from": "2.x",
+          "target": "#upgrade-from-2-x"
+        }
       },
       "trust": {
-        "verifiedOn": "2026-10-16",
+        "verifiedOn": "2026-12-29",
         "publisher": "OFFLINE Agency",
         "issues": "https://github.com/offline-agency/spid-laravel-trentino/issues",
         "license": {
@@ -2702,7 +3031,12 @@
         "security": "SECURITY.md",
         "privateVulnerabilityReporting": false,
         "workflows": ".github/workflows",
-        "ciResult": null,
+        "ciResult": {
+          "status": "passed",
+          "checkedOn": "2026-12-29",
+          "url": "https://github.com/offline-agency/spid-laravel-trentino/actions/runs/49752251637",
+          "summary": "Tests workflow passed on the release commit (PHP 8.4/8.5, Laravel 12/13, lowest and stable dependencies, PHPStan, Pint, coverage)"
+        },
         "supportPolicy": null,
         "releases": {
           "v2.0.0": {
@@ -2726,6 +3060,16 @@
             "workflows": ".github/workflows"
           },
           "v2.2.0": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE.md"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": "SECURITY.md",
+            "workflows": ".github/workflows"
+          },
+          "v2.3.0": {
             "license": {
               "spdx": "MIT",
               "path": "LICENSE.md"
@@ -2816,7 +3160,13 @@
         "requirements": "Filament 3–5 · Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Sign-in",
+        "contact": "Adding SPID to a Filament panel?",
+        "upgrade": {
+          "from": "0.1.x",
+          "target": "#upgrading-from-0-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -2992,7 +3342,13 @@
         "requirements": "Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Messaging",
+        "contact": "Connecting Laravel to EmailChef?",
+        "upgrade": {
+          "from": "1.x",
+          "target": "#upgrading-from-1-x"
+        }
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -3144,7 +3500,9 @@
         "requirements": "PHP 8.4+ · ext-gd",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Interface",
+        "contact": "Processing images in PHP?"
       },
       "trust": {
         "verifiedOn": "2026-10-19",
@@ -3338,7 +3696,9 @@
         "requirements": "Research use",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "postgresql"
+        "ecosystem": "postgresql",
+        "topic": "Data",
+        "contact": "Building routing on PostgreSQL?"
       },
       "trust": {
         "verifiedOn": "2026-10-16",
@@ -3425,7 +3785,9 @@
         "requirements": "Filament 5 · Laravel 12 / 13",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Building a Filament panel on MongoDB?"
       },
       "trust": {
         "verifiedOn": "2026-12-30",
@@ -3624,7 +3986,9 @@
         "requirements": "PHP 8.5+ · MapServer 8.4",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Publishing maps from Laravel?"
       },
       "trust": {
         "verifiedOn": "2026-12-30",
@@ -3795,7 +4159,9 @@
         "requirements": "PHP 8.4+",
         "category": "Current projects",
         "maintenanceStatus": "maintained",
-        "ecosystem": "php"
+        "ecosystem": "php",
+        "topic": "Data",
+        "contact": "Working with geographic data in PHP?"
       },
       "trust": {
         "verifiedOn": "2026-12-30",

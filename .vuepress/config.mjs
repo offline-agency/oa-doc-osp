@@ -1,6 +1,6 @@
-import { resolve } from 'node:path'
+import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { readFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { defineUserConfig } from 'vuepress'
 import { viteBundler } from '@vuepress/bundler-vite'
@@ -9,7 +9,9 @@ import { searchPlugin } from '@vuepress/plugin-search'
 import { markdownContainerPlugin } from '@vuepress/plugin-markdown-container'
 import footnote from 'markdown-it-footnote'
 import { pagePolicy } from '../scripts/site-publication.mjs'
-import { headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor, currentOverviews } from '../scripts/site-metadata.mjs'
+import { catalog } from '../scripts/catalog.mjs'
+import { groupedNav, homeProjects, installCommand, isLastOfLine, laravelRange, markdownCopy, packageView, versionGroups } from '../scripts/package-view.mjs'
+import { baseTitle, headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
 
 const require = createRequire(import.meta.url)
 const { versionContext } = require('../scripts/documentation-versions.cjs')
@@ -18,19 +20,10 @@ const root = resolve(directory, '..')
 const sources = JSON.parse(readFileSync(resolve(root, 'maintenance/package-sources.json'), 'utf8'))
 const versions = JSON.parse(readFileSync(resolve(root, 'maintenance/documentation-versions.json'), 'utf8'))
 const history = JSON.parse(readFileSync(resolve(root, 'maintenance/content-history.json'), 'utf8')).pages
-const currentOverviewFiles = new Set(currentOverviews(versions.releases, sources.packages).map(page => page.source))
-// Full-page loader for the first load only (route changes use the theme's progress bar).
-// The class is set by script, so pages without JavaScript never show it; a timeout guarantees it clears.
-// The client re-creates head tags after hydration, which runs the script again once the page has loaded:
-// the data-oa-loader guard and the readyState check keep that second run from showing the loader again.
-const pageLoader = [
-  ['style', {}, 'html.oa-loading body::before{content:"";position:fixed;inset:0;z-index:9999;background:#fff;transition:opacity .3s}'
-    + '@media (prefers-color-scheme:dark){html.oa-loading:not(.light) body::before{background:#1b1b1f}}html.dark.oa-loading body::before{background:#1b1b1f}'
-    + 'html.oa-loading body::after{content:"";position:fixed;top:50%;left:50%;z-index:10000;width:40px;height:40px;margin:-20px 0 0 -20px;box-sizing:border-box;border:3px solid rgba(53,112,112,.25);border-top-color:#357070;border-radius:50%;animation:oa-spin .8s linear infinite;transition:opacity .3s}'
-    + 'html.oa-loaded body::before,html.oa-loaded body::after{opacity:0;pointer-events:none}'
-    + '@keyframes oa-spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){html.oa-loading body::after{animation:none}}'],
-  ['script', {}, '(function(){var h=document.documentElement;if(h.hasAttribute("data-oa-loader")||document.readyState==="complete"){h.classList.add("oa-js");return}h.setAttribute("data-oa-loader","");h.classList.add("oa-js","oa-loading");var done=function(){if(!h.classList.contains("oa-loading")||h.classList.contains("oa-loaded"))return;h.classList.add("oa-loaded");setTimeout(function(){h.classList.remove("oa-loading","oa-loaded")},300)};window.addEventListener("load",done,{once:true});setTimeout(done,10000)})()'],
-]
+// Marks pages where scripts run, so controls that need JavaScript stay hidden without it.
+const scriptFlag = [['script', {}, 'document.documentElement.classList.add("oa-js")']]
+const signals = JSON.parse(readFileSync(resolve(root, 'maintenance/package-signals.json'), 'utf8'))
+const builtAt = Date.now()
 const versionSidebars = Object.fromEntries(versions.releases.map(release => [release.route, release.pages.map(page => ({ text: page.title, link: page.route }))]))
 // Sidebar pages for the documentation layout; the longest matching prefix wins.
 const sidebars = {
@@ -64,16 +57,30 @@ const publication = {
     const meta = { route, title: page.title, frontmatter: page.frontmatter }
     const title = headTitle(meta, context, versions.releases, sources.packages)
     const description = page.frontmatter.description || siteDescription
-    const crumbs = breadcrumbs(meta, context, versions.releases)
+    // Sidebar pages for the documentation layout; breadcrumbs reuse their short names.
+    const key = Object.keys(sidebars).filter(prefix => route.startsWith(prefix)).sort((a, b) => b.length - a.length)[0]
+    page.data.docNav = key && sidebars[key].length > 1 ? sidebars[key] : null
+    page.data.navGroups = groupedNav(key, page.data.docNav)
+    const label = page.data.navGroups?.flatMap(group => group.pages).find(item => item.link === route)?.text
+    const crumbs = breadcrumbs({ ...meta, label: label && baseTitle(label) }, context, versions.releases, sources.packages)
     const facts = projectFacts(route, context, versions.releases, sources.packages, history)
     const release = context?.snapshot ? releaseFor(route, versions.releases) : null
     const source = release && sources.packages.find(item => item.name === release.name)
     page.data.headTitle = title
     page.data.breadcrumbs = crumbs
-    page.data.projectFacts = facts && { ...facts, anchor: page.markdownEnv.overviewAnchor }
-    // Sidebar pages, edit target and revision date for the documentation layout.
-    const key = Object.keys(sidebars).filter(prefix => route.startsWith(prefix)).sort((a, b) => b.length - a.length)[0]
-    page.data.docNav = key ? sidebars[key] : null
+    page.data.projectFacts = facts
+    page.data.heading = page.markdownEnv.pageHeading || null
+    // Versions, package column, edit target and revision date for the documentation layout.
+    page.data.versionGroups = versionGroups(context, versions.releases)
+    const view = packageView(context, sources.packages, signals, builtAt)
+    page.data.packageView = view && {
+      ...view, laravel: view.state === 'previous' ? laravelRange(facts?.laravel) : facts?.laravel?.join(' / ') || null,
+      lastOfLine: view.state === 'previous' && isLastOfLine(active.name, context.version, versions.releases),
+      // Generated archive pages state the commit date in their release table.
+      date: view.state === 'archive' ? page.content.match(/^\| Commit date \| (\d{4}-\d{2}-\d{2}) \|$/m)?.[1] || null : null,
+      install: facts && ['current', 'previous'].includes(view.state) ? installCommand(page.content, `offline-agency/${view.name}`) : null,
+    }
+    if (route === '/') page.data.homeProjects = homeProjects(catalog(sources.packages).projects, sources.packages, versions.releases, signals, builtAt)
     const releasePage = release?.pages.find(item => item.route === route)
     page.data.editPath = releasePage ? (release.commit === source?.commit ? releasePage.source : releasePage.file) : page.filePathRelative
     page.data.revisedOn = history[route]?.changedOn || null
@@ -81,6 +88,15 @@ const publication = {
     if (!policy.redirect && route !== '/404.html') {
       page.frontmatter.head.push(...socialHead({ canonical: policy.canonical, title, description, home: route === '/' }))
       page.frontmatter.head.push(['script', { type: 'application/ld+json' }, jsonLd(structuredData(page, { canonical: policy.canonical, title, description, crumbs, facts, context, release, source, revisedOn: history[route]?.changedOn }))])
+    }
+  },
+  onGenerated(app) {
+    // Plain Markdown next to every page, used by "Copy as Markdown".
+    for (const page of app.pages) {
+      if (page.path === '/' || page.path === '/404.html' || page.data.documentationSeo?.redirect) continue
+      const file = app.dir.dest(`${page.path.slice(1)}index.md`)
+      mkdirSync(dirname(file), { recursive: true })
+      writeFileSync(file, markdownCopy(page.content))
     }
   },
   onPrepared(app) {
@@ -93,7 +109,7 @@ export default defineUserConfig({
   lang: 'en', title: 'Documentation | OFFLINE Agency',
   description: siteDescription,
   base: '/',
-  head: [['link', { rel: 'icon', href: '/favicon.png' }], ...pageLoader],
+  head: [['link', { rel: 'icon', href: '/favicon.png' }], ...scriptFlag],
   pagePatterns: ['**/*.md', '!node_modules/**', '!maintenance/**', '!scripts/**', '!**/AGENTS.md'],
   bundler: viteBundler(),
   theme: defaultTheme({
@@ -104,7 +120,7 @@ export default defineUserConfig({
     // Publication metadata is provided by the shared registry/postbuild contract.
     // copyCode stays registered (disabling it breaks the theme's Sass imports) but matches no block:
     // client.mjs adds the template's labelled Copy button instead.
-    themePlugins: { linksCheck: false, seo: false, sitemap: false, copyCode: { selector: '[data-oa-copy-code-plugin]' }, prismjs: { theme: 'one-dark', lineNumbers: false } },
+    themePlugins: { backToTop: false, linksCheck: false, seo: false, sitemap: false, copyCode: { selector: '[data-oa-copy-code-plugin]' }, prismjs: { theme: 'one-dark', lineNumbers: false } },
   }),
   plugins: [
     publication,
@@ -121,16 +137,28 @@ export default defineUserConfig({
     // Render the code-block Copy button at build time so hydration matches; client.mjs handles the click.
     const fence = md.renderer.rules.fence
     md.renderer.rules.fence = (...args) => fence(...args).replace(/^(<div class="language-[^>]*>)/, '$1<button type="button" class="copy-code" aria-label="Copy code">Copy</button>')
-    // Package overviews render their H1 in the page hero; drop the Markdown one so each page keeps exactly one H1.
-    md.core.ruler.push('overview-heading', state => {
-      const frontmatter = state.env.frontmatter || {}
-      const versioned = frontmatter.documentationSnapshot && /^\/[^/]+\/[^/]+\/$/.test(frontmatter.permalink || '')
-      if (!versioned && !currentOverviewFiles.has(state.env.filePathRelative)) return
+    // The layout renders each page's H1 in the title band; drop the Markdown one so pages keep exactly one H1.
+    md.core.ruler.push('page-heading', state => {
+      if (!state.env.filePathRelative || state.env.filePathRelative === 'README.md') return
       const index = state.tokens.findIndex(token => token.type === 'heading_open' && token.tag === 'h1')
       if (index < 0) return
-      // The hero H1 keeps the removed heading's id, so existing #anchors still resolve.
-      state.env.overviewAnchor = state.tokens[index].attrGet('id')
+      const inline = state.tokens[index + 1]
+      // Keeps the removed heading's id, so existing #anchors still resolve.
+      const text = inline.children.filter(token => ['text', 'code_inline'].includes(token.type)).map(token => token.content).join('').trim()
+      state.env.pageHeading = { text, anchor: state.tokens[index].attrGet('id') }
       state.tokens.splice(index, 3)
+    })
+    // Small tables become label/value blocks on phones; the labels come from the header row.
+    md.core.ruler.push('table-labels', state => {
+      let labels = [], column = 0, table = null
+      for (let i = 0; i < state.tokens.length; i++) {
+        const token = state.tokens[i]
+        if (token.type === 'table_open') { table = token; labels = [] }
+        if (token.type === 'th_open') labels.push(state.tokens[i + 1].children.map(child => child.content).join('').trim())
+        if (token.type === 'thead_close' && labels.length <= 3) table.attrJoin('class', 'stacked')
+        if (token.type === 'tr_open') column = 0
+        if (token.type === 'td_open' && labels.length <= 3) token.attrSet('data-label', labels[column++] || '')
+      }
     })
   },
 })

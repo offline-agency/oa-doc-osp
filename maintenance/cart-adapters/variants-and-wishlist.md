@@ -1,23 +1,23 @@
 ---
 title: Variants, wishlist and Buyable models
-description: Validated options, product identity, wishlist instances and the released 4.2.0 Buyable contract.
-packageVersion: '4.2.0'
-sourceCommit: e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2
+description: Validated options, product identity, wishlist instances and the released 4.3.0 Buyable contract.
+packageVersion: '4.3.0'
+sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 ---
 
 # Variants, wishlist and Buyable models
 
-Requires PHP 8.4/8.5, BCMath and supported Laravel 12/13 dependencies:
+Requires PHP 8.4, 8.5 or 8.6 (8.6 with Laravel 13), BCMath and supported Laravel 12/13 dependencies:
 
 ```sh
-composer require offline-agency/laravel-cart:4.2.0
+composer require offline-agency/laravel-cart:4.3.0
 ```
 
 Default session storage needs no package tables. For database carts, [publish the live-cart migrations](/laravel-cart/installation/).
 
 ## Product id and row id are different
 
-Use real server catalog product ids. A row id derives from the product id plus options; the same product in M and L is two rows. Do not invent string product ids to simulate variants. Normalize allowed options consistently: top-level keys are sorted for identity, but nested option structures are not recursively canonicalized. Name, amount and associated model do not distinguish rows.
+Use real server catalog product ids. A row id derives from the product id plus options; the same product in M and L is two rows. Since 4.2.1, `isAlreadyAdded()` and `searchById()` compare ids as exact strings: `42` and `"42"` match, `"042"` does not. See [product identity](/laravel-cart/product-identity/). Do not invent string product ids to simulate variants. Normalize allowed options consistently: top-level keys are sorted for identity, but nested option structures are not recursively canonicalized. Name, amount and associated model do not distinguish rows.
 
 Using the complete, authenticated synthetic catalog service from [integrations](/laravel-cart/integrations/#trusted-server-mutation), this server-side illustration adds two validated variants:
 
@@ -107,4 +107,4 @@ The second argument selects quantity (default 1), overriding `getQty()`. Options
 
 Recheck current authorization, variant availability, stock, prices, tax and coupons at checkout. The package reserves no inventory. Cart-level coupons are not allocated into VAT buckets, and amounts are floats; see [money and tax](/laravel-cart/money-and-tax/).
 
-Source: [Buyable contract](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/src/Contracts/Buyable.php), [CanBeBought getters](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/src/CanBeBought.php), [variant and repricing regressions](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/tests/Regression/MutationCorrectnessTest.php), [options tests](https://github.com/offline-agency/laravel-cart/blob/e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2/tests/Feature/CartOptionsTest.php).
+Source: [Buyable contract](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Contracts/Buyable.php), [CanBeBought getters](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/CanBeBought.php), [variant and repricing regressions](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Regression/MutationCorrectnessTest.php), [options tests](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/CartOptionsTest.php).

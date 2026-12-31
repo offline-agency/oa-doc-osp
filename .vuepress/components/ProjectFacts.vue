@@ -4,10 +4,11 @@ import { usePageData } from 'vuepress/client'
 // Verified repository facts for a package overview; unavailable items stay explicit.
 const page = usePageData()
 const facts = computed(() => page.value.projectFacts)
+const support = computed(() => { const v = page.value.documentationVersion; return [v?.preOne && `Pre-1.0 compatibility line ${v.key}.`, v?.supportStatus].filter(Boolean).join(' ') })
 </script>
 <template>
   <section v-if="facts" class="project-facts" aria-labelledby="project-facts-title">
-    <h2 id="project-facts-title" class="visually-hidden">Project facts</h2>
+    <h2 id="project-facts-title">Project facts</h2>
     <dl>
       <div>
         <dt>Published by</dt>
@@ -58,7 +59,7 @@ const facts = computed(() => page.value.projectFacts)
       </div>
       <div>
         <dt>Support</dt>
-        <dd>No support agreement is published.<template v-if="facts.security"> Any supported-version or response commitments are in the security policy.</template></dd>
+        <dd><template v-if="support">{{ support }} </template>No support agreement is published.<template v-if="facts.security"> Any supported-version or response commitments are in the security policy.</template></dd>
       </div>
       <div>
         <dt>This page</dt>

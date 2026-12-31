@@ -9,7 +9,7 @@ documentationArchive: generated-tag
 ---
 # SPID Laravel Trentino v2.0.0
 
-This archived page describes tag `v2.0.0` of [offline-agency/spid-laravel-trentino](https://github.com/offline-agency/spid-laravel-trentino). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/spid-laravel-trentino/) for the maintained release (v2.3.0).
+This archived page describes tag `v2.0.0` of [offline-agency/spid-laravel-trentino](https://github.com/offline-agency/spid-laravel-trentino). It is generated from the repository at that tag: the manifest, the history since the previous tag and the README shipped with the release. It is not a reviewed guide; read the [current documentation](/spid-laravel-trentino/) for the maintained release (v3.0.0).
 
 ## Release
 
@@ -19,7 +19,7 @@ This archived page describes tag `v2.0.0` of [offline-agency/spid-laravel-trenti
 | Commit | [`28944c619e1f2c78370676405772a9a669185eba`](https://github.com/offline-agency/spid-laravel-trentino/tree/28944c619e1f2c78370676405772a9a669185eba) |
 | Commit date | 2026-10-07 |
 | Composer package | `offline-agency/spid-laravel-trentino` |
-| Packagist | Version `v2.0.0`, source reference matches this commit (checked 2026-11-23) |
+| Packagist | Version `v2.0.0`, source reference matches this commit (checked 2026-12-29) |
 | Declared license | MIT |
 
 ## Requirements

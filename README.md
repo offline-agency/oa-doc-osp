@@ -49,7 +49,7 @@ projects:
     type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
-    release: v4.2.0
+    release: v4.3.0
     requirements: Laravel 12 / 13
     github: offline-agency/laravel-cart
     packagist: offline-agency/laravel-cart
@@ -90,13 +90,13 @@ projects:
   - title: laravel-mongo-auto-sync
     link: /laravel-mongo-auto-sync/
     details: >-
-      Synchronize configured embedded copies between MongoDB documents through
-      explicit CRUD methods.
+      Keep embedded copies of related MongoDB documents in sync, in the same
+      request or on a Laravel queue.
     type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
-    release: v3.1.1
-    requirements: See requirements
+    release: v4.6.0
+    requirements: Laravel 12 / 13
     github: offline-agency/laravel-mongo-auto-sync
     packagist: offline-agency/laravel-mongo-auto-sync
   - title: laravel-fatture-in-cloud
@@ -170,12 +170,12 @@ projects:
   - title: SPID Laravel Trentino
     link: /spid-laravel-trentino/
     details: >-
-      Laravel login through AAC Trentino OpenID Connect, with PKCE, token
-      middleware and transaction logs.
+      Laravel login through AAC Trentino OpenID Connect, with PKCE, SPID level
+      checks and tamper-evident logs.
     type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
-    release: v2.3.0
+    release: v3.0.0
     github: offline-agency/spid-laravel-trentino
     packagist: offline-agency/spid-laravel-trentino
   - title: Filament SPID
@@ -286,8 +286,7 @@ work:
     logo: /images/work/urbanspaces-logo.png
     text: >-
       One web application that brings together topographic, cadastral, address
-      and planning data. Its product site reports 100+ municipalities and 1000+
-      users.
+      and planning data.
     tags:
       - Cadastre
       - Urban planning certificates
@@ -306,7 +305,7 @@ Documentation versions belong to each project, independently of VuePress. Each p
 ### Compatibility lines
 
 - [Laravel Cart v4](/laravel-cart/v4/)
-- [SPID v2](/spid-laravel-trentino/v2/)
+- [SPID v3](/spid-laravel-trentino/v3/)
 - [Burger Menu v1](/vue3-burger-menu/v1/)
 - [pgr_dmmsy v0.1](/pgr_dmmsy/v0.1/)
 
