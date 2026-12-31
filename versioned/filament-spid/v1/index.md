@@ -29,6 +29,17 @@ This is the **v1 compatibility-line guide**, verified against release [1.0.0](ht
 
 It is a community package, not an official Filament plugin and not an AgID product. Installing it does not make a service accredited to SPID: accreditation is AgID's own procedure.
 
+## Detailed guides
+
+This page covers the whole package. These pages go deeper on one topic each:
+
+- [Installation and installer](/filament-spid/v1/installation/)
+- [Configuration and authorization](/filament-spid/v1/configuration/)
+- [Doctor and metadata validation](/filament-spid/v1/diagnostics/)
+- [Troubleshooting](/filament-spid/v1/troubleshooting/)
+- [Security and acceptance limits](/filament-spid/v1/security/)
+- [AI agent reference](/filament-spid/v1/agents/)
+
 ## Versions and compatibility
 
 | Documentation line | Latest stable | Status |

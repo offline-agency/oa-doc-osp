@@ -965,6 +965,48 @@
           "currentRoute": "/filament-spid/",
           "route": "/filament-spid/v1/",
           "title": "Filament SPID"
+        },
+        {
+          "source": "filament-spid/agents.md",
+          "file": "versioned/filament-spid/v1/agents.md",
+          "currentRoute": "/filament-spid/agents/",
+          "route": "/filament-spid/v1/agents/",
+          "title": "Filament SPID AI agent reference"
+        },
+        {
+          "source": "filament-spid/configuration.md",
+          "file": "versioned/filament-spid/v1/configuration.md",
+          "currentRoute": "/filament-spid/configuration/",
+          "route": "/filament-spid/v1/configuration/",
+          "title": "Configure Filament SPID"
+        },
+        {
+          "source": "filament-spid/diagnostics.md",
+          "file": "versioned/filament-spid/v1/diagnostics.md",
+          "currentRoute": "/filament-spid/diagnostics/",
+          "route": "/filament-spid/v1/diagnostics/",
+          "title": "Filament SPID diagnostics"
+        },
+        {
+          "source": "filament-spid/installation.md",
+          "file": "versioned/filament-spid/v1/installation.md",
+          "currentRoute": "/filament-spid/installation/",
+          "route": "/filament-spid/v1/installation/",
+          "title": "Install Filament SPID"
+        },
+        {
+          "source": "filament-spid/security.md",
+          "file": "versioned/filament-spid/v1/security.md",
+          "currentRoute": "/filament-spid/security/",
+          "route": "/filament-spid/v1/security/",
+          "title": "Filament SPID security and acceptance"
+        },
+        {
+          "source": "filament-spid/troubleshooting.md",
+          "file": "versioned/filament-spid/v1/troubleshooting.md",
+          "currentRoute": "/filament-spid/troubleshooting/",
+          "route": "/filament-spid/v1/troubleshooting/",
+          "title": "Filament SPID troubleshooting"
         }
       ]
     },
@@ -6189,6 +6231,30 @@
     {
       "route": "/filament-spid/",
       "target": "/filament-spid/v1/"
+    },
+    {
+      "route": "/filament-spid/agents/",
+      "target": "/filament-spid/v1/agents/"
+    },
+    {
+      "route": "/filament-spid/configuration/",
+      "target": "/filament-spid/v1/configuration/"
+    },
+    {
+      "route": "/filament-spid/diagnostics/",
+      "target": "/filament-spid/v1/diagnostics/"
+    },
+    {
+      "route": "/filament-spid/installation/",
+      "target": "/filament-spid/v1/installation/"
+    },
+    {
+      "route": "/filament-spid/security/",
+      "target": "/filament-spid/v1/security/"
+    },
+    {
+      "route": "/filament-spid/troubleshooting/",
+      "target": "/filament-spid/v1/troubleshooting/"
     },
     {
       "route": "/image-puzzle/",

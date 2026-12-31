@@ -3125,7 +3125,9 @@
         "CHANGELOG.md",
         "SECURITY.md",
         "CONTRIBUTING.md",
-        "LICENSE.md"
+        "LICENSE.md",
+        "docs/snippets/quickstart.sh",
+        "resources/boost/guidelines/core.blade.php"
       ],
       "unavailableChecks": [
         "No site-owned PHP fixture: the guide relies on the upstream CI run on the release commit",

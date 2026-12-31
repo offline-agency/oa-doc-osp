@@ -134,13 +134,51 @@
     {
       "path": "LICENSE.md",
       "sha256": "96b119f2f39bb3ea7eade03ead977c2aea543ccd3ac836b0a8e68258914b8117"
+    },
+    {
+      "path": "docs/snippets/quickstart.sh",
+      "sha256": "d5f539438cbe4ae956bc715fa30a9a3b0fc2aa37af7fe882c9f3e3746815024a"
+    },
+    {
+      "path": "resources/boost/guidelines/core.blade.php",
+      "sha256": "1c96c8fc7e0834b4d70258affbdc1315c211afda50561cbe3cbfab7fe58cfcec"
     }
   ],
   "generatedPages": [
     {
       "path": "versioned/filament-spid/v1/index.md",
       "route": "/filament-spid/v1/",
-      "sha256": "b2f8a0a0b9859641e54c5df4c831493b99c8627fcedd47ba26e9068747010ae7"
+      "sha256": "947317bbdc68d77db83236bedc2a8c6507dd7330a58ecafa3155648bbe5156c7"
+    },
+    {
+      "path": "versioned/filament-spid/v1/agents.md",
+      "route": "/filament-spid/v1/agents/",
+      "sha256": "535c85b0ed07d0f6fda2840b40a438c2030d9373e3e92a20fd8787f7a2a9a2f3"
+    },
+    {
+      "path": "versioned/filament-spid/v1/configuration.md",
+      "route": "/filament-spid/v1/configuration/",
+      "sha256": "5a9151481054fc6c061e8d1be38ce6487bd6c7b852d4a9a1cdd464ba7d831ae2"
+    },
+    {
+      "path": "versioned/filament-spid/v1/diagnostics.md",
+      "route": "/filament-spid/v1/diagnostics/",
+      "sha256": "d99ac7df609d4501da636b243adb56d352f8562ab29ac523cb4cc3c95a8b6aaf"
+    },
+    {
+      "path": "versioned/filament-spid/v1/installation.md",
+      "route": "/filament-spid/v1/installation/",
+      "sha256": "8c818636d8b7761f0a108d08249648baac5d440e45d4508b6837c04158dd06f3"
+    },
+    {
+      "path": "versioned/filament-spid/v1/security.md",
+      "route": "/filament-spid/v1/security/",
+      "sha256": "323bb66bbb60dafaea3b04a55b640ecb13b68b3f893c37a33df40be775ff1597"
+    },
+    {
+      "path": "versioned/filament-spid/v1/troubleshooting.md",
+      "route": "/filament-spid/v1/troubleshooting/",
+      "sha256": "a856bbd5a40a0f11482254c5edc11aa648b0efa7fb6196885b07a09b2fdae4cd"
     }
   ]
 }
