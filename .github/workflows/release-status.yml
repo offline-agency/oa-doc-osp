@@ -1,0 +1,73 @@
+name: Release status
+# Records the latest package releases, reports guides that are behind and proposes the refreshed file in one PR.
+on:
+  # Off until production publishing and the Actions budget are back.
+  # schedule:
+  #   - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-status
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Refresh package signals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/signals.mjs --update
+      - name: Open and close delay issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --app github-actions --state all --limit 1000 --json number,state,title > "$RUNNER_TEMP/issues.json"
+          node scripts/signals.mjs --issues "$RUNNER_TEMP/issues.json" > "$RUNNER_TEMP/plan.json"
+          jq -c '.open[]' "$RUNNER_TEMP/plan.json" | while read -r issue; do
+            gh issue create --title "$(jq -r .title <<< "$issue")" --body "$(jq -r .body <<< "$issue")"
+          done
+          jq -r '.close[]' "$RUNNER_TEMP/plan.json" | while read -r number; do
+            gh issue close "$number" --comment 'The guide now covers this release.'
+          done
+      - name: Detect changes
+        id: signals
+        run: |
+          if git diff --quiet -- maintenance/package-signals.json; then echo 'changed=false'; else echo 'changed=true'; fi >> "$GITHUB_OUTPUT"
+      - if: steps.signals.outputs.changed == 'true'
+        run: npm run docs:verify
+      # master accepts only pull requests; each run replaces the content of the open one.
+      - name: Propose the refreshed file
+        if: steps.signals.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: automation/release-status
+          TITLE: 'chore(signals): refresh package release signals'
+        run: |
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$BRANCH"
+          git commit -m "$TITLE" -- maintenance/package-signals.json
+          git push --force origin "$BRANCH"
+          if [ "$(gh pr list --head "$BRANCH" --base master --state open --json number --jq length)" = 0 ]; then
+            gh pr create --head "$BRANCH" --base master --title "$TITLE" --body 'Refreshes `maintenance/package-signals.json` from GitHub and Packagist. `docs:verify` passed in the workflow run. No guide is changed.'
+          fi
