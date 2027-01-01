@@ -191,7 +191,7 @@ html.oa-js .sub-headings:not(.open) { display: none; }
 .install-command, .doc-body div[class*='language-'] { position: relative; border-radius: 6px; background: var(--oa-code); color: #fff; }
 .install-command { display: flex; align-items: center; margin-top: 18px; padding: 5px 5px 5px 0;
   pre { flex: 1; min-width: 0; min-height: 44px; margin: 0 12px 0 0; padding: 11px 0 11px 18px; overflow-x: auto; background: none; font: 15px/22px var(--code-font-family); box-sizing: border-box; }
-  code { padding: 0; background: none; color: #fff; font: inherit; white-space: pre; } }
+  code { padding: 0; background: none; color: #fff; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; } }
 .copy-code { min-width: 70px; padding: 6px 14px; border: 1px solid #8fa1ae; border-radius: 4px; background: var(--oa-code); color: #fff; font-size: 15px !important; line-height: 22px; cursor: pointer;
   &:hover { background: #34444f; } html:not(.oa-js) & { display: none; } }
 .install-command .copy-code { flex: none; min-height: 44px; }
@@ -224,10 +224,11 @@ html.oa-js .sub-headings:not(.open) { display: none; }
   blockquote { margin: 18px 0; padding: 4px 18px; border-left: 3px solid var(--oa-input-line); color: var(--oa-text); }
   div[class*='language-'] {
     margin: 0 0 20px; overflow: hidden;
-    &::before { content: attr(data-ext); position: static; display: block; width: auto; height: 46px; padding: 0 18px; border-bottom: 1px solid #42515e; color: #d5dde3; font: 15px/46px var(--font-family); text-align: left; opacity: 1; }
+    // !important: the registered copy plugin hides this label on hover.
+    &::before { content: attr(data-ext); position: static; display: block !important; width: auto; height: 46px; padding: 0 18px; border-bottom: 1px solid #42515e; color: #d5dde3; font: 15px/46px var(--font-family); text-align: left; opacity: 1; }
     &[data-title]::before { content: attr(data-title); }
     pre { margin: 0; padding: 18px; overflow-x: auto; background: transparent; font-size: 15px; line-height: 1.65; }
-    pre code { padding: 0; background: none; color: #eef2f5; font-family: var(--code-font-family); }
+    pre code { padding: 0; background: none; color: #eef2f5; font-family: var(--code-font-family); white-space: pre-wrap; overflow-wrap: anywhere; }
     .line-numbers { display: none; }
     .token.comment, .token.prolog, .token.cdata { color: #a9b8c4; }
     .copy-code { position: absolute; top: 5px; right: 5px; z-index: 1; }
