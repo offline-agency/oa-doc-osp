@@ -1,17 +1,15 @@
 ---
 title: "Money and tax"
 description: "Net, gross, VAT, rounding and mixed tax rates; legacy VAT methods precede cart coupons, payableTaxBreakdown() allocates them since 4.2.0."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/money-and-tax.md"
 permalink: /laravel-cart/money-and-tax/
 ---
 
 # Money and tax
 
-> **Release 4.3.0.** This guide describes the selected `4.3.0` release, pinned below. **Since 4.1.0:** built-in atomic live mutations, repricing that preserves and reapplies item coupons, and opt-in live guest-cart transfer. **Since 4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/post-discount-tax/) post-discount allocation per row and VAT rate, and executable adoption recipes. **Since 4.2.1:** product lookups match the [exact string ID](/laravel-cart/product-identity/), so `042` no longer finds product 42. **Since 4.3.0:** PHP 8.6 support, tested with Laravel 13 only. These guarantees must not be assumed for the earlier 4.0.3 release. See the [capability map](/laravel-cart/capabilities/), [storage](/laravel-cart/storage/), [money and tax](/laravel-cart/money-and-tax/) and [authentication](/laravel-cart/authentication/). Public amounts remain floats; legacy VAT methods still precede cart coupons, and the allocation is not fiscal certification.
-
-Release 4.3.0 documentation: see the [capability map](/laravel-cart/capabilities/) for the release
-that introduced each feature.
+See the [capability map](/laravel-cart/capabilities/) for the release that introduced each feature.
 
 The normalized database schema uses DECIMAL(12,4); keep persisted unit amounts within
 that range and use at most four decimal places. Public amounts remain floats, rounded using `cart.format.decimals` (default 2)
@@ -53,4 +51,4 @@ separate deterministic post-discount allocation without changing those methods.
 
 ---
 
-Imported from [docs/v4/money-and-tax.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/money-and-tax.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/money-and-tax.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/money-and-tax.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

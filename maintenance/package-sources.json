@@ -9,10 +9,10 @@
       "route": "/laravel-cart/",
       "repository": "https://github.com/offline-agency/laravel-cart",
       "defaultBranch": "main",
-      "selectedTag": "4.3.0",
-      "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+      "selectedTag": "4.3.1",
+      "commit": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
       "status": "current-release",
-      "verifiedOn": "2026-12-29",
+      "verifiedOn": "2027-01-01",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-bcmath": "*",
@@ -29,11 +29,11 @@
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "4.3.0",
-        "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
-        "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "version": "4.3.1",
+        "sourceReference": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
+        "distReference": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-12-29"
+        "verifiedOn": "2027-01-01"
       },
       "sourcePaths": [
         ".github/RELEASING.md",
@@ -235,9 +235,9 @@
         "tests/phpstan/pest-functions.stub"
       ],
       "sourceLinks": {
-        "release": "https://github.com/offline-agency/laravel-cart/releases/tag/4.3.0",
-        "manifest": "https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/composer.json",
-        "sourceTree": "https://github.com/offline-agency/laravel-cart/tree/46d204f2d5a8fb912ec613f30c11eebaa63aa525"
+        "release": "https://github.com/offline-agency/laravel-cart/releases/tag/4.3.1",
+        "manifest": "https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/composer.json",
+        "sourceTree": "https://github.com/offline-agency/laravel-cart/tree/2b24c5737229fc96824e1341540fe2f6d1ba34ef"
       },
       "unavailableChecks": [
         "Post-cart-discount VAT allocation (payableTaxBreakdown) is read-only and additive since 4.2.0; legacy before-cart-coupon tax methods are unchanged.",
@@ -253,10 +253,6 @@
         "seoTitle": "Laravel Cart v4: VAT, coupons and persistent carts",
         "topic": "Payments",
         "contact": "Building a shop on Laravel?",
-        "news": {
-          "version": "4.3.0",
-          "text": "PHP 8.6 support, with Laravel 13."
-        },
         "upgrade": {
           "from": "an earlier version",
           "target": "/laravel-cart/v4/upgrading/"
@@ -266,9 +262,8 @@
         "strategy": "compatibility",
         "landing": "static-redirect",
         "supportStatus": "Current stable documentation. Package support window is not documented.",
-        "importer": "scripts/import-cart.mjs",
-        "discoveryEvidence": "maintenance/evidence/cart43-release.json",
-        "provenanceDate": "2026-12-29",
+        "importer": "scripts/import-docs.mjs",
+        "provenanceDate": "2027-01-01",
         "availability": {
           "atomicMutations": "4.1.0",
           "databaseConcurrency": "4.1.0",
@@ -319,10 +314,18 @@
             "about-us": "/laravel-cart/legacy/#about-us",
             "license": "/laravel-cart/legacy/#license"
           }
+        },
+        "docs": {
+          "path": "docs/v{major}",
+          "exclude": [
+            "recipes/"
+          ],
+          "sitePages": "maintenance/cart-adapters",
+          "additions": "maintenance/cart-additions"
         }
       },
       "trust": {
-        "verifiedOn": "2026-12-29",
+        "verifiedOn": "2027-01-01",
         "publisher": "OFFLINE Agency",
         "issues": "https://github.com/offline-agency/laravel-cart/issues",
         "license": {
@@ -336,9 +339,9 @@
         "workflows": ".github/workflows",
         "ciResult": {
           "status": "passed",
-          "checkedOn": "2026-12-29",
-          "url": "https://github.com/offline-agency/laravel-cart/actions/runs/51673318933",
-          "summary": "CI workflow passed on the release commit (PHP 8.4/8.5 with Laravel 12/13, PHP 8.6 with Laravel 13, MySQL 8.4, PostgreSQL 17)"
+          "checkedOn": "2027-01-01",
+          "url": "https://github.com/offline-agency/laravel-cart/actions/runs/53088799505",
+          "summary": "CI passed on the release commit"
         },
         "supportPolicy": null,
         "releases": {
@@ -586,6 +589,16 @@
             "workflows": ".github/workflows"
           },
           "4.2.1": {
+            "license": {
+              "spdx": "MIT",
+              "path": "LICENSE"
+            },
+            "changelog": "CHANGELOG.md",
+            "contributing": "CONTRIBUTING.md",
+            "security": "SECURITY.md",
+            "workflows": ".github/workflows"
+          },
+          "4.3.0": {
             "license": {
               "spdx": "MIT",
               "path": "LICENSE"

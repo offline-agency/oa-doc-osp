@@ -1,8 +1,8 @@
 ---
 title: API resources and mobile carts
-description: Authenticated owner selection, trusted catalog mutations and JSON resources in Laravel Cart 4.3.0.
-packageVersion: '4.3.0'
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+description: Authenticated owner selection, trusted catalog mutations and JSON resources in Laravel Cart 4.3.1.
+packageVersion: '4.3.1'
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
 ---
 
 # API resources and mobile carts
@@ -10,7 +10,7 @@ sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 Requires PHP 8.4, 8.5 or 8.6 (8.6 with Laravel 13), BCMath and supported Laravel 12/13 dependencies; start with:
 
 ```sh
-composer require offline-agency/laravel-cart:4.3.0
+composer require offline-agency/laravel-cart:4.3.1
 ```
 
 For token-authenticated devices, use the database live driver and [publish its migrations](/laravel-cart/installation/). Set `CART_STORAGE_DRIVER=database`. The package resolves the owner with Laravel's active `auth()->id()`; configure your token middleware/guard so that this is the same authenticated user as `$request->user()`. There is no package method for selecting an arbitrary user's live cart from a request payload.
@@ -67,4 +67,4 @@ For update/remove, accept a row id and resolve it only through `Cart::instance('
 
 Since 4.1.0, database package mutations lock the owner/instance before reading and persist their candidate state atomically. This protects accepted package mutations across device sessions, but does not reserve stock or make your inventory/payment workflow atomic. Session blocking applies to a shared browser session, not independently authenticated mobile sessions. Recheck current authorization, prices, stock, variants, taxes and coupons when creating the order; return a review/reprice response when anything changes. Cart-level discounts are not allocated into VAT buckets, and amount fields are floats.
 
-Source: [owner resolution](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Storage/DatabaseStorage.php), [CartResource](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Resources/CartResource.php), [canonical executed example and resource assertion](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/DocumentationExamplesTest.php).
+Source: [owner resolution](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/src/Storage/DatabaseStorage.php), [CartResource](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/src/Resources/CartResource.php), [canonical executed example and resource assertion](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Feature/DocumentationExamplesTest.php).

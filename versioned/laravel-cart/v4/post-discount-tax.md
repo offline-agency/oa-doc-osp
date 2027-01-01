@@ -1,10 +1,11 @@
 ---
-title: Post-discount tax allocation — v4 · 4.3.0
+title: Post-discount tax allocation — v4 · 4.3.1
 description: >-
   Since 4.2.0: read-only payableTaxBreakdown() allocating cart-coupon discounts
   to rows and VAT rates as decimal strings.
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: docs/v4/post-discount-tax.md
 permalink: /laravel-cart/v4/post-discount-tax/
 documentationSnapshot: true
 documentationKey: v4
@@ -67,10 +68,10 @@ application's existing ownership/transaction boundary.
 | B, 10% | 100.00 / 10.00 / 110.00 | 11.00 | 90.00 / 9.00 / 99.00 |
 
 Fixed gross discount 23.20 yields payable 208.80 and VAT 28.80. See the maintained
-[acceptance tests](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/PayableTaxBreakdownTest.php).
+[acceptance tests](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Feature/PayableTaxBreakdownTest.php).
 
 The following canonical source is executed on both built-in drivers. Import CartCoupon
-and inject Cart as in [payable-tax.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/examples/payable-tax.php).
+and inject Cart as in [payable-tax.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/examples/payable-tax.php).
 
 <!-- example:payable-tax:start -->
 
@@ -86,4 +87,4 @@ $allocation = $cart->payableTaxBreakdown();
 
 ---
 
-Imported from [docs/v4/post-discount-tax.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/post-discount-tax.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/post-discount-tax.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/post-discount-tax.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

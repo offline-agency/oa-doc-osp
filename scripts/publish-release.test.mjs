@@ -164,9 +164,9 @@ test('unsuitable tags and clones are refused', () => workspace({}, async site =>
 
 test('dedicated importers are not bypassed', () => workspace({}, async site => {
   site.release('1.0.1', { 'docs/usage.md': usage });
-  const data = site.json('package-sources.json'); data.packages[0].documentation.importer = 'scripts/import-cart.mjs';
+  const data = site.json('package-sources.json'); data.packages[0].documentation.importer = 'scripts/import-braintree.mjs';
   site.put({ 'maintenance/package-sources.json': JSON.stringify(data, null, 2) + '\n' });
-  await site.refuses('1.0.1', /dedicated importer scripts\/import-cart\.mjs/);
+  await site.refuses('1.0.1', /dedicated importer scripts\/import-braintree\.mjs/);
 }));
 
 test('test results come only from the release commit', async () => {

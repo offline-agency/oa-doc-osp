@@ -49,7 +49,7 @@ projects:
     type: Current projects
     maintenanceStatus: maintained
     ecosystem: php
-    release: v4.3.0
+    release: v4.3.1
     requirements: Laravel 12 / 13
     github: offline-agency/laravel-cart
     packagist: offline-agency/laravel-cart

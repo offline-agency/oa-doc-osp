@@ -1,16 +1,15 @@
 ---
 title: "Upgrading"
 description: "Upgrade to released Laravel Cart 4.x from earlier v4 or v3: requirements, migrations and changed guarantees."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/upgrading.md"
 permalink: /laravel-cart/upgrading/
 ---
 
 # Upgrading
 
-> **Release 4.3.0.** This guide describes the selected `4.3.0` release, pinned below. **Since 4.1.0:** built-in atomic live mutations, repricing that preserves and reapplies item coupons, and opt-in live guest-cart transfer. **Since 4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/post-discount-tax/) post-discount allocation per row and VAT rate, and executable adoption recipes. **Since 4.2.1:** product lookups match the [exact string ID](/laravel-cart/product-identity/), so `042` no longer finds product 42. **Since 4.3.0:** PHP 8.6 support, tested with Laravel 13 only. These guarantees must not be assumed for the earlier 4.0.3 release. See the [capability map](/laravel-cart/capabilities/), [storage](/laravel-cart/storage/), [money and tax](/laravel-cart/money-and-tax/) and [authentication](/laravel-cart/authentication/). Public amounts remain floats; legacy VAT methods still precede cart coupons, and the allocation is not fiscal certification.
-
-See [UPGRADE.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/UPGRADE.md) for v3 -> v4 migration, positional API changes,
+See [UPGRADE.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/UPGRADE.md) for v3 -> v4 migration, positional API changes,
 owner migrations and snapshots. This compatible v4 extension requires BCMath to be
 installed explicitly. Repricing now changes the base and reapplies coupons; use
 `update($rowId, ['price' => 20.0])` instead of editing item properties. Item coupon
@@ -20,4 +19,4 @@ accepted changes; direct put remains replacement. Guest transfer requires explic
 
 ---
 
-Imported from [docs/v4/upgrading.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/upgrading.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/upgrading.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/upgrading.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

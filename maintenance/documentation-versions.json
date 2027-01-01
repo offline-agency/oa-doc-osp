@@ -726,13 +726,13 @@
     },
     {
       "name": "offline-agency/laravel-cart",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "documentationKey": "v4",
       "channel": "stable",
       "supportStatus": "Current stable documentation. Package support window is not documented.",
-      "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+      "commit": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
       "repository": "https://github.com/offline-agency/laravel-cart",
-      "verifiedOn": "2026-12-29",
+      "verifiedOn": "2027-01-01",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-bcmath": "*",
@@ -749,11 +749,11 @@
       },
       "distribution": {
         "registry": "Packagist",
-        "version": "4.3.0",
-        "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
-        "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "version": "4.3.1",
+        "sourceReference": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
+        "distReference": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
         "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
-        "verifiedOn": "2026-12-29"
+        "verifiedOn": "2027-01-01"
       },
       "route": "/laravel-cart/v4/",
       "pages": [
@@ -929,6 +929,11 @@
           "version": "4.2.0",
           "commit": "e24c589d4ea02ae571c5c441a2e4886b3d9f2fd2",
           "verifiedOn": "2026-11-23"
+        },
+        {
+          "version": "4.3.0",
+          "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+          "verifiedOn": "2026-12-29"
         }
       ]
     },
@@ -1197,7 +1202,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 0.1.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 0.1.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 0.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "illuminate/support": "5.1.*|5.2.*|5.3.*|5.4.*|5.5.*|5.6.*|5.7.*|5.8.*",
@@ -1231,7 +1236,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 0.1.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 0.1.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 0.1.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1266,7 +1271,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 1.0.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 1.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1301,7 +1306,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 1.0.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 1.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1336,7 +1341,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.2, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 1.0.2, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 1.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1371,7 +1376,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.3, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 1.0.3, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 1.0.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1406,7 +1411,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 1.0.4, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 1.0.4, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 1.0.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1441,7 +1446,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 2.0.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 2.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1476,7 +1481,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 2.0.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 2.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1511,7 +1516,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 2.0.2, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 2.0.2, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 2.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1546,7 +1551,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.0.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1581,7 +1586,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.0.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.0.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1616,7 +1621,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1651,7 +1656,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1686,7 +1691,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.2, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.2, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1721,7 +1726,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.3, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.3, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.3: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1756,7 +1761,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.4, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.4, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.4: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": ">=7.3",
@@ -1791,7 +1796,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.1.5, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.1.5, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.1.5: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -1827,7 +1832,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 3.2.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 3.2.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 3.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "^8.4",
@@ -1863,7 +1868,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.0.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.0.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1905,7 +1910,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.0.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.0.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1947,7 +1952,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.0.2, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.0.2, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.0.2: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -1989,7 +1994,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.1.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.1.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.1.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -2032,7 +2037,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.2.0, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.2.0, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.2.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -2075,7 +2080,7 @@
       "verifiedOn": "2026-12-29",
       "archive": true,
       "archiveKind": "generated-tag",
-      "supportStatus": "Archived tag 4.2.1, generated from the repository; superseded by 4.3.0.",
+      "supportStatus": "Archived tag 4.2.1, generated from the repository; superseded by 4.3.1.",
       "archiveNote": "Archived 4.2.1: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
       "composerRequirements": {
         "php": "~8.4.0 || ~8.5.0",
@@ -6037,6 +6042,49 @@
           "currentRoute": "/laravel-mapserver/",
           "route": "/laravel-mapserver/v0.0.7/",
           "title": "Laravel MapServer — v0.0.7"
+        }
+      ]
+    },
+    {
+      "name": "offline-agency/laravel-cart",
+      "version": "4.3.0",
+      "commit": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+      "repository": "https://github.com/offline-agency/laravel-cart",
+      "verifiedOn": "2027-01-01",
+      "archive": true,
+      "archiveKind": "generated-tag",
+      "supportStatus": "Archived tag 4.3.0, generated from the repository; superseded by 4.3.1.",
+      "archiveNote": "Archived 4.3.0: generated from the repository at this tag (manifest, history and README), not a reviewed guide.",
+      "composerRequirements": {
+        "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
+        "ext-bcmath": "*",
+        "illuminate/auth": "^12.69.2 || ^13.32",
+        "illuminate/console": "^12.69.2 || ^13.32",
+        "illuminate/contracts": "^12.69.2 || ^13.32",
+        "illuminate/database": "^12.69.2 || ^13.32",
+        "illuminate/events": "^12.69.2 || ^13.32",
+        "illuminate/http": "^12.69.2 || ^13.32",
+        "illuminate/session": "^12.69.2 || ^13.32",
+        "illuminate/support": "^12.69.2 || ^13.32",
+        "nesbot/carbon": "^3.8",
+        "nunomaduro/termwind": "^2.3"
+      },
+      "distribution": {
+        "registry": "Packagist",
+        "version": "4.3.0",
+        "sourceReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "distReference": "46d204f2d5a8fb912ec613f30c11eebaa63aa525",
+        "url": "https://repo.packagist.org/p2/offline-agency/laravel-cart.json",
+        "verifiedOn": "2027-01-01"
+      },
+      "route": "/laravel-cart/4.3.0/",
+      "pages": [
+        {
+          "source": "versioned/laravel-cart/4.3.0/index.md",
+          "file": "versioned/laravel-cart/4.3.0/index.md",
+          "currentRoute": "/laravel-cart/",
+          "route": "/laravel-cart/4.3.0/",
+          "title": "Laravel Cart v4 — 4.3.0"
         }
       ]
     }

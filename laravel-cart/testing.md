@@ -1,8 +1,9 @@
 ---
 title: "Testing and documentation checks"
 description: "CartFake, executable examples, regression tests and contributing checks for Laravel Cart."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/testing.md"
 permalink: /laravel-cart/testing/
 ---
 
@@ -46,8 +47,8 @@ shared adoption service, checkout policy and stateless authenticated routes. Sev
 Node negative checks catch stale quick-start, recipe, checkout and tax snippets,
 invalid links/anchors and wrong publish tags. Two harness tests check meaningful
 output and invalid arguments without timing thresholds. Optional real Redis
-session/lock verification is documented in [the Redis session recipe](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/redis-sessions.md).
+session/lock verification is documented in [the Redis session recipe](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/recipes/redis-sessions.md).
 
 ---
 
-Imported from [docs/v4/testing.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/testing.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/testing.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/testing.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2027-01-01",
+  "repository": "https://github.com/offline-agency/laravel-cart",
+  "commit": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
+  "documentation": {
+    "key": "v4",
+    "packageVersion": "4.3.1",
+    "folder": "docs/v4"
+  },
+  "inputs": [
+    {
+      "path": "docs/v4/index.md",
+      "sha256": "17218946c7e4df0b701e25097bbce1e9dd593d4edd4f24d136d1d9e5a6bd5d56"
+    },
+    {
+      "path": "docs/v4/agents.md",
+      "sha256": "3d3eb01ff95bc9d1c5e0e5fb686598d3a4e5f943d6b599ca54e12ff9ecede859"
+    },
+    {
+      "path": "docs/v4/alternatives.md",
+      "sha256": "93d773a455dcbefb1aa00e30f86ccf6cd7534fde93d3dfcd7aa50a7c76970abc"
+    },
+    {
+      "path": "docs/v4/authentication.md",
+      "sha256": "24e74023d53cffe38ab82c5e52e7df7f3fe28b44952e29a9c7c8560429f5fa9d"
+    },
+    {
+      "path": "docs/v4/capabilities.md",
+      "sha256": "615ce6b70b50d38b4ad051c2a9b4ed8e7e483be3aeb01003b21512990bb40995"
+    },
+    {
+      "path": "docs/v4/configuration.md",
+      "sha256": "1ecf3bdb767c5516dfc5a84e62590915a786ada7970886afa1cdfb177b3fee06"
+    },
+    {
+      "path": "docs/v4/coupons.md",
+      "sha256": "a545c63724c04249cac63d0a70d16e6ff226711fc5a0f31d3344253f991fb2c5"
+    },
+    {
+      "path": "docs/v4/installation.md",
+      "sha256": "e4cad6f36767d1df7fa38f786babc83aa1f83de1efc96ba5006965020ddcd380"
+    },
+    {
+      "path": "docs/v4/money-and-tax.md",
+      "sha256": "7e2d212c22418f53a96fa6b59b28885cf18e5cc742687def183bd8d6c540be43"
+    },
+    {
+      "path": "docs/v4/performance.md",
+      "sha256": "8de4844ccbefa3db8f1123c1e0b4c0a359fcac2f3a6b845436576980b5e94654"
+    },
+    {
+      "path": "docs/v4/post-discount-tax.md",
+      "sha256": "863d6931700b19fd2257db5ad9fb90f5a65a7347542d886539776b95dc19306a"
+    },
+    {
+      "path": "docs/v4/product-identity.md",
+      "sha256": "4da77cd16eb11372b389c1eff6e58dec1e65e0442ed0026785fa7afe033c6761"
+    },
+    {
+      "path": "docs/v4/reference.md",
+      "sha256": "214110e350eab7b74f1b5519a99b89cb745f9099022beb15ab84e5a0aadf2db2"
+    },
+    {
+      "path": "docs/v4/storage.md",
+      "sha256": "312595adefbd199e0bf26c0e840697b6d1f0d1436688db4f1d4d129c3b0b815b"
+    },
+    {
+      "path": "docs/v4/testing.md",
+      "sha256": "46a4fadaf09b4139e021543dac6aa5ea6e79de035ff64208822c80119726cec7"
+    },
+    {
+      "path": "docs/v4/troubleshooting.md",
+      "sha256": "c9c76dfc2189cad4c106e49ac22a818fc27dca3eaefff1bfc703230c3408171a"
+    },
+    {
+      "path": "docs/v4/upgrading.md",
+      "sha256": "95804e3200f511378ab01e9b59abdaf2deaf4d3f24d7d0023aaa2b8e88e6e870"
+    },
+    {
+      "path": "docs/v4/usage.md",
+      "sha256": "096a7ea2b7172510d4e3361f466ba5357a98d05bed229fcc92cd6935d5c619f9"
+    }
+  ],
+  "linkedFiles": [
+    ".github/RELEASING.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LARASTAN.md",
+    "LICENSE",
+    "UPGRADE.md",
+    "benchmarks/cart-read.php",
+    "benchmarks/results/2026-10-16-php85-array-session.json",
+    "config/cart.php",
+    "docs/proposals/exact-money.md",
+    "docs/proposals/redis-cart-storage.md",
+    "docs/v4/recipes/api-mobile.md",
+    "docs/v4/recipes/coupons-checkout.md",
+    "docs/v4/recipes/index.md",
+    "docs/v4/recipes/inertia-vue.md",
+    "docs/v4/recipes/livewire.md",
+    "docs/v4/recipes/redis-sessions.md",
+    "docs/v4/recipes/variants-wishlist.md",
+    "examples/CartActions.php",
+    "examples/CheckoutValidation.php",
+    "examples/payable-tax.php",
+    "examples/quick-start.php",
+    "resources/boost/guidelines/core.blade.php",
+    "resources/boost/skills/laravel-cart-development/SKILL.md",
+    "tests/CartItemTest.php",
+    "tests/Feature/AdoptionRecipesTest.php",
+    "tests/Feature/CheckoutValidationRecipeTest.php",
+    "tests/Feature/DocumentationExamplesTest.php",
+    "tests/Feature/GuestTransferTest.php",
+    "tests/Feature/PayableTaxBreakdownTest.php",
+    "tests/Feature/StatelessApiOwnershipTest.php",
+    "tests/Regression/MutationCorrectnessTest.php",
+    "tests/Regression/ProductIdentityTest.php",
+    "tests/Regression/ServerConcurrencyTest.php"
+  ],
+  "outputs": [
+    {
+      "path": "laravel-cart.md",
+      "sourcePath": "docs/v4/index.md",
+      "description": "Laravel 12/13 shopping cart for PHP 8.4 to 8.6: installation, VAT, coupons, persistent carts and released 4.x guarantees.",
+      "sha256": "f506a1d2d6dff05eea7dbd17997901c7b414ca5de6957b211d305b6920c3dc29"
+    },
+    {
+      "path": "laravel-cart/agents.md",
+      "sourcePath": "docs/v4/agents.md",
+      "description": "Optional Laravel Boost integration and neutral manual evaluation guidance; no runtime AI dependency.",
+      "sha256": "50fd42efcddea3a6347aa2d09bb66ebc5cfb906adaa56f9ccda4735ec9c02981"
+    },
+    {
+      "path": "laravel-cart/alternatives.md",
+      "sourcePath": "docs/v4/alternatives.md",
+      "description": "Dated primary-source alternatives and boundaries for choosing a Laravel shopping cart.",
+      "sha256": "8820a7459c7ad70151f972af0db66baf302c29989de1c568f0d3f29d20c10e14"
+    },
+    {
+      "path": "laravel-cart/authentication.md",
+      "sourcePath": "docs/v4/authentication.md",
+      "description": "Since 4.1: opt-in guest-to-user live database cart transfer, login regeneration and legacy snapshot middleware.",
+      "sha256": "10fcda7a5650a36d3cb188d86c99cb8be12dd9355359e244a7aed032262b65ea"
+    },
+    {
+      "path": "laravel-cart/capabilities.md",
+      "sourcePath": "docs/v4/capabilities.md",
+      "description": "Which Laravel Cart release introduced each capability, with maintained examples, executed tests and documented limits.",
+      "sha256": "f7fb3fd9315b70d20210126037cf4b78233bdcee4c03de91de3a8c41623e3a12"
+    },
+    {
+      "path": "laravel-cart/configuration.md",
+      "sourcePath": "docs/v4/configuration.md",
+      "description": "Laravel Cart configuration for drivers, owners, TTL, rounding, limits, events and guest transfer.",
+      "sha256": "b623ae624aa022bbab311a3b2db6562d26dd2799d8adf01b31d445ce907f474b"
+    },
+    {
+      "path": "laravel-cart/coupons.md",
+      "sourcePath": "docs/v4/coupons.md",
+      "description": "Once-per-row item discounts and ordered cart coupons: eligibility, caps and redemption limits.",
+      "sha256": "c94bb39aa037b833138a9d5c778b93cdad97aaf26f5124dfb4ac55e063b6da29"
+    },
+    {
+      "path": "laravel-cart/installation.md",
+      "sourcePath": "docs/v4/installation.md",
+      "description": "Exact PHP, BCMath and Laravel requirements, Composer installation and separate config/live-cart/snapshot publishing commands.",
+      "sha256": "0ec748147ac1bd65ab1939ef52f38c3246a6e7a707fd9fea446feb801fe60660"
+    },
+    {
+      "path": "laravel-cart/money-and-tax.md",
+      "sourcePath": "docs/v4/money-and-tax.md",
+      "description": "Net, gross, VAT, rounding and mixed tax rates; legacy VAT methods precede cart coupons, payableTaxBreakdown() allocates them since 4.2.0.",
+      "sha256": "c2d4d1bd647395aa1605167483be587adfe905108b58f9da3c03d7999f8c0d99"
+    },
+    {
+      "path": "laravel-cart/performance.md",
+      "sourcePath": "docs/v4/performance.md",
+      "description": "Reproducible read-path measurements for Laravel Cart, with the fixture, the recorded environment and their limits.",
+      "sha256": "978aef23bbd31a661dd038c59889178ae84ecc33c8cc2c55b9623fa7db2ea3af"
+    },
+    {
+      "path": "laravel-cart/post-discount-tax.md",
+      "sourcePath": "docs/v4/post-discount-tax.md",
+      "description": "Since 4.2.0: read-only payableTaxBreakdown() allocating cart-coupon discounts to rows and VAT rates as decimal strings.",
+      "sha256": "09e30a54124fb932336d20a3c0a516c43994256cbb868145e00b7d19630e122f"
+    },
+    {
+      "path": "laravel-cart/product-identity.md",
+      "sourcePath": "docs/v4/product-identity.md",
+      "description": "How Laravel Cart matches product IDs since 4.2.1: exact string identity, leading zeros, SKUs, UUIDs and variants.",
+      "sha256": "20719cc4b2bb46ace6addd7d20a9356f23c6ab63c9496a1fd0a91db866ace80d"
+    },
+    {
+      "path": "laravel-cart/reference.md",
+      "sourcePath": "docs/v4/reference.md",
+      "description": "Public Laravel Cart methods, signatures, return types, models, resources, events, commands and exceptions.",
+      "sha256": "f9974bcd04a066e223fb3c8a5f51be40362ac1907f31c894085c5ce2e1ade1e7"
+    },
+    {
+      "path": "laravel-cart/storage.md",
+      "sourcePath": "docs/v4/storage.md",
+      "description": "Persistent database and session carts: owner isolation, TTL, atomic mutation, PostgreSQL/MySQL concurrency and snapshots.",
+      "sha256": "6039ef89d7e7e886aaf6835cb709efb62bc84f04059e45bc5e06502a4b9c61fa"
+    },
+    {
+      "path": "laravel-cart/testing.md",
+      "sourcePath": "docs/v4/testing.md",
+      "description": "CartFake, executable examples, regression tests and contributing checks for Laravel Cart.",
+      "sha256": "884afce900094dcf21943b3f3b873a6c7f63741a435b5eb8b15e4c118a57bc28"
+    },
+    {
+      "path": "laravel-cart/troubleshooting.md",
+      "sourcePath": "docs/v4/troubleshooting.md",
+      "description": "Diagnose invalid prices, cart limits, contention, failed transfer, missing rows and VAT discrepancies.",
+      "sha256": "a9ea11dd247bc63779dbbcfcbee3a082c0d0f7b5f10e9956e4252595dc5b3664"
+    },
+    {
+      "path": "laravel-cart/upgrading.md",
+      "sourcePath": "docs/v4/upgrading.md",
+      "description": "Upgrade to released Laravel Cart 4.x from earlier v4 or v3: requirements, migrations and changed guarantees.",
+      "sha256": "ffa39ae4a530c1cf11c86336b60bc7b35d23bfb8218f72df2997de59eea58d27"
+    },
+    {
+      "path": "laravel-cart/usage.md",
+      "sourcePath": "docs/v4/usage.md",
+      "description": "Executable Laravel Cart quick start with named arguments, repricing, row coupons and expected float totals.",
+      "sha256": "90b7167b3276d801979b438cfaf7cf29bbc0f9dd4179d676cb8fa1970e561d50"
+    },
+    {
+      "path": "laravel-cart/api-and-mobile.md",
+      "sitePage": true,
+      "sha256": "b2ccf4b45a3c5eb7d708eb5b38f8257d66fb7ae403b8377400b6effb2f6dacf4"
+    },
+    {
+      "path": "laravel-cart/choosing.md",
+      "sitePage": true,
+      "sha256": "67137a04b84ecd618f2d96df54a1be93138a2f64de50c336c709917b399bb658"
+    },
+    {
+      "path": "laravel-cart/integrations.md",
+      "sitePage": true,
+      "sha256": "fd29743a765456e3b64491a45d17743eec6b71feb0cdd4cecd6f48657cc0abce"
+    },
+    {
+      "path": "laravel-cart/redis-sessions.md",
+      "sitePage": true,
+      "sha256": "7d7c43759e23c195686a00845f24662a8f42470c98345ff800e0e530f54802d9"
+    },
+    {
+      "path": "laravel-cart/variants-and-wishlist.md",
+      "sitePage": true,
+      "sha256": "d4cfa3b07f9e79333f1ad1625e8085de889864978d22353a3a8a010d81cc483c"
+    }
+  ]
+}

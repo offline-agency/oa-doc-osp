@@ -1,8 +1,9 @@
 ---
 title: "Product identity (lookup fix in 4.2.1)"
 description: "How Laravel Cart matches product IDs since 4.2.1: exact string identity, leading zeros, SKUs, UUIDs and variants."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/product-identity.md"
 permalink: /laravel-cart/product-identity/
 ---
 
@@ -37,10 +38,10 @@ resolver forwards the unchanged key to find() when invoked; application models
 must configure their string primary key or explicitly query a SKU column. Prefer
 a trusted application catalog lookup over exposing a browser-selected model class.
 
-[ProductIdentityTest.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Regression/ProductIdentityTest.php) covers
+[ProductIdentityTest.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Regression/ProductIdentityTest.php) covers
 public lookups, Buyable comparison, zero, leading zeros, large IDs, SKU/UUID/ULID,
 variants/sync and model lookup on both session/database drivers and reloads.
 
 ---
 
-Imported from [docs/v4/product-identity.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/product-identity.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/product-identity.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/product-identity.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

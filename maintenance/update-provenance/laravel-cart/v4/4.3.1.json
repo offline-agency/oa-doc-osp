@@ -1,0 +1,916 @@
+{
+  "name": "offline-agency/laravel-cart",
+  "repository": "https://github.com/offline-agency/laravel-cart",
+  "reference": "4.3.1",
+  "commit": "2b24c5737229fc96824e1341540fe2f6d1ba34ef",
+  "version": "4.3.1",
+  "documentationKey": "v4",
+  "verifiedOn": "2027-01-01",
+  "sourceFiles": [
+    {
+      "path": ".github/RELEASING.md",
+      "sha256": "a4016f13895e4105247e7e28029399e93d5cfc555d6d6d540407e0d7bef50f0c"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "8201b9ee4d4b50b87fc04fc90157b8b6fb44355c2b1ddfc11f1e9f865021e3cc"
+    },
+    {
+      "path": ".github/workflows/release-metadata.yml",
+      "sha256": "ada695089a3e2ca943e3fdf74700f1e6f337ca917f71a1667ce622868d429b83"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "sha256": "12ea95d6d7af6f22d17a8f66c6394040ddd0be3e8704711951f08837dd9dba6c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "38a11d9284282804a200b28de46622cd7f354748bf5aad3304b7ddeb50e2b883"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "2e6328d85cfa479fbfc6048b466762c97f8770d512762fc33fad7a411bb30822"
+    },
+    {
+      "path": "LARASTAN.md",
+      "sha256": "7e24675a4a7ea72b639cf03649666854471d09b4bf904b1bc7de5d0217dde396"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "00a64ca19da2ef1d20cf7369f5d0cfc1bcd885947f3e905815d46449022e915b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6815925bdd90618ec09f1803ec0f3ce7fe2af3f00d6edb3ea9d2d8aeab0688db"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "da99636c320c7c837f20df8483d52a0baf974c944d11a4b1eb4689e020952084"
+    },
+    {
+      "path": "UPGRADE.md",
+      "sha256": "0261eb6c316c57f8ac3c3fa7e7b0bc2df37b845f1e756cfc01a0df9766656fd2"
+    },
+    {
+      "path": "benchmarks/cart-read.php",
+      "sha256": "e401a6f40ec601afbc327809c2df1f47d0faa501477bb1a4d5888f301cc1a9bf"
+    },
+    {
+      "path": "benchmarks/results/2026-10-16-php85-array-session.json",
+      "sha256": "7887b45b9b67eaf8a222bdd888daf5f38c968032b5abcdef3fb3edae97b2b6e3"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "2478ba587fd1d47e901bdf87e208a96cabf00c79873bc94f259a47b4f5f2e14a"
+    },
+    {
+      "path": "config/cart.php",
+      "sha256": "b7dcbd64bca8652f230d333cf889f9fec46d9f63cd271d01c79c96d59a842667"
+    },
+    {
+      "path": "database/migrations/0000_00_00_000000_create_cart_table.php",
+      "sha256": "9272a94a2ae5b6919a60edcd98aaaa528cc6b35d21b6602ce3f7abdc11f09ee8"
+    },
+    {
+      "path": "database/migrations/0001_00_00_000001_add_coupons_column_to_cart_table.php",
+      "sha256": "c702ff684236af3826ff83a37d19f38d7236e27f6abf5e89f7a09f12f8bad594"
+    },
+    {
+      "path": "database/migrations/0002_00_00_000002_create_carts_table.php",
+      "sha256": "9f34b3dfddf12d271f186d427123780a12e4742cc0c0ffd47f2aefe682b5b519"
+    },
+    {
+      "path": "database/migrations/0003_00_00_000003_create_cart_items_table.php",
+      "sha256": "1e39529c733765a74186baf2bd55e1d2912c8a6497e7481efa3b5d6703a5fe5e"
+    },
+    {
+      "path": "database/migrations/0004_00_00_000004_add_meta_column_to_cart_table.php",
+      "sha256": "e8f3e28b935afffb434d41d825b12cec4a71ba17cbf697a58b61c755ac997671"
+    },
+    {
+      "path": "docs/proposals/exact-money.md",
+      "sha256": "57b8ab88850e8bced9299ca2db2331a5404021bac6220337b5ad194cff34c019"
+    },
+    {
+      "path": "docs/proposals/redis-cart-storage.md",
+      "sha256": "420a54ead3bd44fc04ac289ab3d41ea94a7d3ff73beaa5a88070a0bc89684771"
+    },
+    {
+      "path": "docs/v4/agents.md",
+      "sha256": "3d3eb01ff95bc9d1c5e0e5fb686598d3a4e5f943d6b599ca54e12ff9ecede859"
+    },
+    {
+      "path": "docs/v4/alternatives.md",
+      "sha256": "93d773a455dcbefb1aa00e30f86ccf6cd7534fde93d3dfcd7aa50a7c76970abc"
+    },
+    {
+      "path": "docs/v4/authentication.md",
+      "sha256": "24e74023d53cffe38ab82c5e52e7df7f3fe28b44952e29a9c7c8560429f5fa9d"
+    },
+    {
+      "path": "docs/v4/capabilities.md",
+      "sha256": "615ce6b70b50d38b4ad051c2a9b4ed8e7e483be3aeb01003b21512990bb40995"
+    },
+    {
+      "path": "docs/v4/configuration.md",
+      "sha256": "1ecf3bdb767c5516dfc5a84e62590915a786ada7970886afa1cdfb177b3fee06"
+    },
+    {
+      "path": "docs/v4/coupons.md",
+      "sha256": "a545c63724c04249cac63d0a70d16e6ff226711fc5a0f31d3344253f991fb2c5"
+    },
+    {
+      "path": "docs/v4/index.md",
+      "sha256": "17218946c7e4df0b701e25097bbce1e9dd593d4edd4f24d136d1d9e5a6bd5d56"
+    },
+    {
+      "path": "docs/v4/installation.md",
+      "sha256": "e4cad6f36767d1df7fa38f786babc83aa1f83de1efc96ba5006965020ddcd380"
+    },
+    {
+      "path": "docs/v4/money-and-tax.md",
+      "sha256": "7e2d212c22418f53a96fa6b59b28885cf18e5cc742687def183bd8d6c540be43"
+    },
+    {
+      "path": "docs/v4/performance.md",
+      "sha256": "8de4844ccbefa3db8f1123c1e0b4c0a359fcac2f3a6b845436576980b5e94654"
+    },
+    {
+      "path": "docs/v4/post-discount-tax.md",
+      "sha256": "863d6931700b19fd2257db5ad9fb90f5a65a7347542d886539776b95dc19306a"
+    },
+    {
+      "path": "docs/v4/product-identity.md",
+      "sha256": "4da77cd16eb11372b389c1eff6e58dec1e65e0442ed0026785fa7afe033c6761"
+    },
+    {
+      "path": "docs/v4/recipes/api-mobile.md",
+      "sha256": "a5a84e0caab3bc951ec2fb1e47c72ac6ea99346985690b14d94ffd14ddfb20fd"
+    },
+    {
+      "path": "docs/v4/recipes/coupons-checkout.md",
+      "sha256": "872181f4ab103f7291800580e84339967e89d362c98f054e715c678ce4cd7112"
+    },
+    {
+      "path": "docs/v4/recipes/index.md",
+      "sha256": "541466353cd8f8a77ff1173642f83861afd672b45652d5fba57eb2227eb555e0"
+    },
+    {
+      "path": "docs/v4/recipes/inertia-vue.md",
+      "sha256": "a05a88a8b77d3f07bd1dada633cf7086f4eb43344af1670b943aa52e538bcbd8"
+    },
+    {
+      "path": "docs/v4/recipes/livewire.md",
+      "sha256": "66b2fe03d8883e8d3234d436ea36d6cb01e9fcdb2e2ead8a847b04aad485edb5"
+    },
+    {
+      "path": "docs/v4/recipes/redis-sessions.md",
+      "sha256": "d25410b8b658ff4d393f1fadfa32dd287aaba810406c33a2c7cb4f50f262f10f"
+    },
+    {
+      "path": "docs/v4/recipes/variants-wishlist.md",
+      "sha256": "8c6118fbb8ac417740cff0d029d1d52c824cff7ae7a11bd84bbc3c0de4959abf"
+    },
+    {
+      "path": "docs/v4/reference.md",
+      "sha256": "214110e350eab7b74f1b5519a99b89cb745f9099022beb15ab84e5a0aadf2db2"
+    },
+    {
+      "path": "docs/v4/storage.md",
+      "sha256": "312595adefbd199e0bf26c0e840697b6d1f0d1436688db4f1d4d129c3b0b815b"
+    },
+    {
+      "path": "docs/v4/testing.md",
+      "sha256": "46a4fadaf09b4139e021543dac6aa5ea6e79de035ff64208822c80119726cec7"
+    },
+    {
+      "path": "docs/v4/troubleshooting.md",
+      "sha256": "c9c76dfc2189cad4c106e49ac22a818fc27dca3eaefff1bfc703230c3408171a"
+    },
+    {
+      "path": "docs/v4/upgrading.md",
+      "sha256": "95804e3200f511378ab01e9b59abdaf2deaf4d3f24d7d0023aaa2b8e88e6e870"
+    },
+    {
+      "path": "docs/v4/usage.md",
+      "sha256": "096a7ea2b7172510d4e3361f466ba5357a98d05bed229fcc92cd6935d5c619f9"
+    },
+    {
+      "path": "examples/CartActions.php",
+      "sha256": "ca828afb41c014e0e6bcd554e75623cb2216c5f52edd91607b137a74435ac8c6"
+    },
+    {
+      "path": "examples/CheckoutValidation.php",
+      "sha256": "85cd4b92211734de9c326d2d4866a2c7c4be57a93c0a1c5abddc1ae24be03d46"
+    },
+    {
+      "path": "examples/RedisSessionExample.php",
+      "sha256": "8f76e320f999d6e839d584b6beab9a4720ac88aa3cf334be4ea66d8ea04be4ef"
+    },
+    {
+      "path": "examples/payable-tax.php",
+      "sha256": "f863f6d4f7d6e54c73d7a2ad1ee9ee9eb5b609b5059b67c82978b7f351361a6a"
+    },
+    {
+      "path": "examples/quick-start.php",
+      "sha256": "d153023a98277fa6caa9fc016ff3cf71e5551a776c91fb1a94efdbe40f565d91"
+    },
+    {
+      "path": "resources/boost/guidelines/core.blade.php",
+      "sha256": "f892668831b5a2d0321585c1eb7b2060c8fee10b827f07515e0b5734d1c1d20a"
+    },
+    {
+      "path": "resources/boost/skills/laravel-cart-development/SKILL.md",
+      "sha256": "d836b3de08bab24470d31d7e9d5b4ef2677111ed270af79abb80aca46e74965f"
+    },
+    {
+      "path": "scripts/boost-smoke.php",
+      "sha256": "2889a133eef1ee76c10951ed218f72e12f344c48c67342d44ed4169d46d6499d"
+    },
+    {
+      "path": "scripts/consumer-smoke.mjs",
+      "sha256": "7f7579c33fdb53cda5b783294c9966acaf81b9ab632db67f2aa253cb405ab462"
+    },
+    {
+      "path": "scripts/docs.mjs",
+      "sha256": "a54252bb057f09c09d820b3815e02d4a62976bd97dca5d4573c3b3d2952b88da"
+    },
+    {
+      "path": "scripts/release-dry-run.mjs",
+      "sha256": "488b2883a915cad8b03f69985c3ea56622de9494df02a125f2bfe6f29ddd0bce"
+    },
+    {
+      "path": "scripts/test/benchmark.test.mjs",
+      "sha256": "cc6942d8d761a1b2c340a58468db5821a0640b509826b7dd2ed16664c7a46a0f"
+    },
+    {
+      "path": "scripts/test/docs.test.mjs",
+      "sha256": "940da370ec3830af4c08a96f8691eb5e13f2a7066b93f4e2eb8f21748a015356"
+    },
+    {
+      "path": "src/CanBeBought.php",
+      "sha256": "e42ad59852c988617c9bc20b366d8c6f355a8605ecd2326c0227cc6035174118"
+    },
+    {
+      "path": "src/Cart.php",
+      "sha256": "80ad69a897900567285f6ab22247cdeb87be7592aa5dd05e936e220732586b19"
+    },
+    {
+      "path": "src/CartCoupon.php",
+      "sha256": "8608bed71e2c28a9c9973702f98819086866f6d1f729604e36f27511bb7813f1"
+    },
+    {
+      "path": "src/CartItem.php",
+      "sha256": "6489f50b605777134c2c0d08b2d163b4dc6167e7ac36fd27a390b0cb82bf888a"
+    },
+    {
+      "path": "src/CartItemOptions.php",
+      "sha256": "4fb5e4ad2dcdd6c2bb8a3b5db5e07c86e119a8212a2a135d2d7c8222011625a1"
+    },
+    {
+      "path": "src/CartServiceProvider.php",
+      "sha256": "4b9599bd4be901d6c4e25c9303e5a5916171244a030aa69b2d8fafa1a3131c80"
+    },
+    {
+      "path": "src/Console/CartClearCommand.php",
+      "sha256": "67dc86d7d88beaa379c4e380fde2ef0e2f55263417784fedf03e98c6ba6905b7"
+    },
+    {
+      "path": "src/Console/CartExportCommand.php",
+      "sha256": "5a71f850d1aa8a8589309957060d406e5cf2cade1cd87f55ea4d81af442bcca9"
+    },
+    {
+      "path": "src/Console/CartInspectCommand.php",
+      "sha256": "036ef762872f4a894be4faa7a6ac6e63bd364d99ddc249d35aba3b09b4b8fddf"
+    },
+    {
+      "path": "src/Console/CartListCommand.php",
+      "sha256": "080573c6017dab86cfec34263c93208d2ecb460e6d2715e9657c50ca0aaafe47"
+    },
+    {
+      "path": "src/Console/CartMigrateDriverCommand.php",
+      "sha256": "da4188fa545e53d1f3f5fc2910031c3c5f8ca4f21080ef614f2ba22c5ad47cfe"
+    },
+    {
+      "path": "src/Console/CartPruneCommand.php",
+      "sha256": "77e710eb335a62656eff8e45555fcb0d931bedce5a5084f65cd90b0f0f39a707"
+    },
+    {
+      "path": "src/Console/CartStatsCommand.php",
+      "sha256": "e27199720867f5612f339dc13b7a9e97a3c8ba5031058286e4065c63a0563aad"
+    },
+    {
+      "path": "src/Console/Concerns/InteractsWithCartDatabase.php",
+      "sha256": "c4ac97820a8373c95214132b1524f67f69313d169622a1de6f0574c2fe13957e"
+    },
+    {
+      "path": "src/Contracts/AtomicCartStorage.php",
+      "sha256": "c6ebd2448184dba7194034d113b924dc4504f85f134d4830da0a45b0c66b2612"
+    },
+    {
+      "path": "src/Contracts/Buyable.php",
+      "sha256": "bebe134c122ea1d40c07df10cdc2eea6a07ab1aa5936239912165c66acc30383"
+    },
+    {
+      "path": "src/Contracts/CartStorage.php",
+      "sha256": "8bc826d7294ef11f0857590267ba871053556018473f815405b4f92ba8ee575c"
+    },
+    {
+      "path": "src/Contracts/Couponable.php",
+      "sha256": "4c75cc5c088fb0b1e634af8a543dd5f7dc84a6b30a6ebb779cdaa58dce493b88"
+    },
+    {
+      "path": "src/Contracts/FiscalBuyable.php",
+      "sha256": "08d2261ec0b8d17df2fab29a3695e06c8750852367414a6eb2404a3e950c4c2b"
+    },
+    {
+      "path": "src/Enums/CartEventType.php",
+      "sha256": "9cbbb13455b72c46e50a214d77d5a133decb651d35b6c4c3318d24e2f5dc685b"
+    },
+    {
+      "path": "src/Enums/CouponType.php",
+      "sha256": "5784fbd5386133d174751716d332effe4188d71322546fad54ea9f21fc7eea72"
+    },
+    {
+      "path": "src/Events/CartItemAdded.php",
+      "sha256": "ad9d20b2c44984671ff4136fb3f661212f8e75297465fc9206a7fae5b937e1d2"
+    },
+    {
+      "path": "src/Events/CartItemRemoved.php",
+      "sha256": "e88f6b99a16b17fb076eac00fd0ad06e81ef3ce8b789f8addec9e73cca42d1cf"
+    },
+    {
+      "path": "src/Events/CartItemUpdated.php",
+      "sha256": "110fdd10220527a79099e94eaf7664146b3b821f25470a8d31a6667b03a6be4e"
+    },
+    {
+      "path": "src/Events/CartRestored.php",
+      "sha256": "5aab2b3e6715f905a182ebb4c92e27dd5907a8ae37f15c88065d419033ac0f65"
+    },
+    {
+      "path": "src/Events/CartStored.php",
+      "sha256": "cc93984efb1c4224bc4d1ca7e3b55d81ae855164d5aab87c0de62c531c508ee7"
+    },
+    {
+      "path": "src/Events/CouponApplied.php",
+      "sha256": "75853d96d58ff082e2aa13d5cad1acb90814a3265f2ef28307a198dcbf708f67"
+    },
+    {
+      "path": "src/Events/CouponRemoved.php",
+      "sha256": "9a9f5a3ace16918bfcaf46e52b5c6fbecf6287901252a3a1763ff71fcd3b9e96"
+    },
+    {
+      "path": "src/Events/GuestCartTransferFailed.php",
+      "sha256": "bbee13d9674fad0292b38328673137bb54aa3cd35cff33d195c6d08cf9063b5b"
+    },
+    {
+      "path": "src/Events/GuestCartTransferred.php",
+      "sha256": "ebf44c285c564d4a2e90d7cc785c13d6111b200325a67360322faf3853d97220"
+    },
+    {
+      "path": "src/Exceptions/CartAlreadyStoredException.php",
+      "sha256": "4db0aa29e5a756f9fc5631397798a33d01131b17438a2a88286d534f3d1cc53c"
+    },
+    {
+      "path": "src/Exceptions/CartException.php",
+      "sha256": "254efe823567f29a104c5d7f9c2bfc503c14255da2eee6a40a04da27dc411e72"
+    },
+    {
+      "path": "src/Exceptions/CartExpiredException.php",
+      "sha256": "db1bb75831b20757cdaa728cd0cce29674f1012c6fbc1ca2e40af23fc5f0235a"
+    },
+    {
+      "path": "src/Exceptions/CartLimitExceededException.php",
+      "sha256": "49a9d989ccd04df4f5143c73b721413bdfd61492b980367df74eec1db95327b9"
+    },
+    {
+      "path": "src/Exceptions/CartStorageException.php",
+      "sha256": "2db03feb2643e51184fdc5960cdce8cc0f47db9726f1c5da2ed01a11bd33c83d"
+    },
+    {
+      "path": "src/Exceptions/CouponAlreadyAppliedException.php",
+      "sha256": "c8bc181b4757da79803339bd4c9d734a5f4ffab29261904180c4e8ffead05172"
+    },
+    {
+      "path": "src/Exceptions/CouponNotFoundException.php",
+      "sha256": "a30bf94506905587239f0cdcf4c1cff89847ce829ecff23e3e0a31541f4844eb"
+    },
+    {
+      "path": "src/Exceptions/GuestCartTransferException.php",
+      "sha256": "b6365e59f834694e4cfb7d909b83c8e3b8215ed16de733cab349bbe6ee36b056"
+    },
+    {
+      "path": "src/Exceptions/InvalidConfigurationException.php",
+      "sha256": "68f93029e3b286b896137938c916b78069799aff38633b03326c3a86ff281f67"
+    },
+    {
+      "path": "src/Exceptions/InvalidCouponException.php",
+      "sha256": "121ea73797c31e0f6751b9fe18ff5db465a4355cb74cb0fa22ec75daa5d087e8"
+    },
+    {
+      "path": "src/Exceptions/InvalidCouponHashException.php",
+      "sha256": "70dceeee231d1cc71000956740a093650eb9f11ae0dda8c526226881de8a73ce"
+    },
+    {
+      "path": "src/Exceptions/InvalidDriverException.php",
+      "sha256": "79c65a07a94fb889f54402a2876ffbc9c33e229bdfdf6bcc038368d8e45a987e"
+    },
+    {
+      "path": "src/Exceptions/InvalidRowIDException.php",
+      "sha256": "72bfef265b17cdb2bc1115a8702b43e50ac047c5584cca27b0f9769c6256b7ac"
+    },
+    {
+      "path": "src/Exceptions/TaxAllocationException.php",
+      "sha256": "d2e90354845d44c6a8af896ecdef59ba21062ae5b3a853bfa0fbc267b64e691e"
+    },
+    {
+      "path": "src/Exceptions/UnknownModelException.php",
+      "sha256": "89990f168ae7a1b170d422570149b3a9ed97dfc3ceb2282e0293521a05ed5fcf"
+    },
+    {
+      "path": "src/Facades/Cart.php",
+      "sha256": "a607580a2b65d09d0efb4eff39b0907699c49ac48405231617cc3c83df8a84bd"
+    },
+    {
+      "path": "src/Http/Middleware/CartMergeMiddleware.php",
+      "sha256": "fe690a165f7780829b88b5acb0cb93371ddda358a342bd3d69fc2c562c9eb77c"
+    },
+    {
+      "path": "src/Http/Middleware/CartRestoreMiddleware.php",
+      "sha256": "607a79e74cb979370611c53ccacf5a410d5028fbdf4bfe3df964ec553ec92364"
+    },
+    {
+      "path": "src/Http/Middleware/TransferGuestCart.php",
+      "sha256": "282e0f7dac315a397cd8184346d0bae22e638c929966ee97e8f9c1c8d4730637"
+    },
+    {
+      "path": "src/Resources/CartItemResource.php",
+      "sha256": "f049c2a490ac65520935a2a3d115f2027c87b4952979424526a961e2630f788d"
+    },
+    {
+      "path": "src/Resources/CartResource.php",
+      "sha256": "a98bdbcc4d82ec38ed9b9d952206c9b1d68e73f69a18082768ef204e266b80d5"
+    },
+    {
+      "path": "src/Storage/DatabaseStorage.php",
+      "sha256": "6093df515def9eb53fce0132bc181f03bfb865dfdcce2681f761bdd07074ccdb"
+    },
+    {
+      "path": "src/Storage/SessionStorage.php",
+      "sha256": "037d603c84536d4edeeca07bf63adf3dee31cbc5a14cca77205240f611f9e178"
+    },
+    {
+      "path": "src/Storage/StagedStorage.php",
+      "sha256": "80319b28a740e03635d588519340958ec3b9864a6c53a2fe028646f9e5d695d2"
+    },
+    {
+      "path": "src/Support/CartConfig.php",
+      "sha256": "80b71a2c058e08454ee7e766280e3f94f0707efe5f1da6ceb8d1320df6c0c217"
+    },
+    {
+      "path": "src/Support/CartContentCodec.php",
+      "sha256": "afc9eb1c77484fdc19e24aae72ad8372178dcac24d1e595cb8de9a91ee379b64"
+    },
+    {
+      "path": "src/Support/Coerce.php",
+      "sha256": "f35303e6367714bab3cfa481c9ccbc76cbca8afe9b6af556a9eb9886b08277a6"
+    },
+    {
+      "path": "src/Support/CouponData.php",
+      "sha256": "acc50afc9af45b9848afb0f950ecf18fc074c022043ef116706caaa0cc700d63"
+    },
+    {
+      "path": "src/Support/TaxAllocator.php",
+      "sha256": "2a1f7e6d778a567c7e395939c266a4bf241c84f7424f241e2a4bca843d7bff98"
+    },
+    {
+      "path": "src/TaxBreakdown.php",
+      "sha256": "b46dd2bf94aaac2a3c6b65fc4b0b6a71b2f26a742733c89f4628f2e531047032"
+    },
+    {
+      "path": "src/Testing/CartFake.php",
+      "sha256": "511bd3cf5ab0f7165ba415177719332d54200c7395758c4a3632376e5db322e2"
+    },
+    {
+      "path": "src/Testing/RecordingDispatcher.php",
+      "sha256": "5b9d3e5d7de55d0e4b0b7027dccde8f09e14b6cce6a0edd0c077bfd4700b2656"
+    },
+    {
+      "path": "src/Traits/HasDiscount.php",
+      "sha256": "273c380058ea38eaa465ea903dfd86864929b4a311f1a6554fb984f0b5c1a3ca"
+    },
+    {
+      "path": "src/Traits/HasFiscalCodes.php",
+      "sha256": "2b780ece6075edb101f5429f0790a744b7cb280f481f4133f8b1cba7081f51d6"
+    },
+    {
+      "path": "tests/CartAssertions.php",
+      "sha256": "a131d6d6367043b25159554dab3f055618efa58e6e00960305c2c69d2f154fb4"
+    },
+    {
+      "path": "tests/CartItemTest.php",
+      "sha256": "422d0b642355f1a870f0a8895682e289a4d41301689d3737773390296eb2bcf7"
+    },
+    {
+      "path": "tests/CartServiceProviderTest.php",
+      "sha256": "fdd95697ae1a7ee423587d369a20de6e8fc1d48d42da98e65c09420e2c303a8b"
+    },
+    {
+      "path": "tests/CartTest.php",
+      "sha256": "08495d011ccc7a38a53feb680f286c6006071b9587dd53c38f6cd23995044f5c"
+    },
+    {
+      "path": "tests/Coverage/CanBeBoughtTest.php",
+      "sha256": "e28fdd1422eff929072ca585de6c8b5d2431476905c198e0215c0f64d1b102cd"
+    },
+    {
+      "path": "tests/Coverage/CartCoverageTest.php",
+      "sha256": "80af226e0cba0d41151c2ef101f4b3ffd2c1a6e695e440c3509e67649da97824"
+    },
+    {
+      "path": "tests/Coverage/CartExportCommandTest.php",
+      "sha256": "9326f495b0e9e5744f44d02e68c86aa6836cad13cd396110ea6ca216990dbd23"
+    },
+    {
+      "path": "tests/Coverage/CartFakeCoverageTest.php",
+      "sha256": "da01b25ec5289b77f60a27a35b65b411a41df62fbd0983ba7d9d1c69e480e816"
+    },
+    {
+      "path": "tests/Coverage/CartInspectCommandTest.php",
+      "sha256": "73035528a91e11076655c043ba210835b1994b294e281badb7551a6365754bc5"
+    },
+    {
+      "path": "tests/Coverage/CartItemExtraTest.php",
+      "sha256": "bff13816bd0de190469d779d24cd16152389c9240639a83eb83cd61fd381fb28"
+    },
+    {
+      "path": "tests/Coverage/CartListCommandTest.php",
+      "sha256": "e153b9ea1376479cd772fe662c9e3c299925a5b4e8c6477f9765cd08950514bb"
+    },
+    {
+      "path": "tests/Coverage/CartMigrateDriverCommandTest.php",
+      "sha256": "916d4b34010d9a910bf84a3171c52f521f2bcd2a242df294d15a13399d7884bc"
+    },
+    {
+      "path": "tests/Coverage/CartPruneCommandTest.php",
+      "sha256": "862907de144ee2e37bd3361d59321867029801ddd1ba34587988533fec081c2d"
+    },
+    {
+      "path": "tests/Coverage/CartStatsCommandTest.php",
+      "sha256": "a35661951ebe859f0ea7b12fc9b8c59e30814ddc1464c8f6710b1994f38351fa"
+    },
+    {
+      "path": "tests/Coverage/DatabaseStorageTest.php",
+      "sha256": "561ccd4b76f634aeedaaa6f96e4b607b9365f8a337df8effa79cdb90caaa8bad"
+    },
+    {
+      "path": "tests/Coverage/ExceptionsAndResourcesTest.php",
+      "sha256": "b30f31273a05616ed95e2dcd3c9372ff09a06597b522a0d672cda3eb2b439dd4"
+    },
+    {
+      "path": "tests/Coverage/MiddlewareTest.php",
+      "sha256": "6e8958c04bbff5f03c61829e389a41cf418ca48c91f3dd63a6159b2a918ce267"
+    },
+    {
+      "path": "tests/Feature/AdoptionRecipesTest.php",
+      "sha256": "3b7052e5be5d26fb55bacc4e0ab223399a32bc50da6dcd50db9d9637844715c6"
+    },
+    {
+      "path": "tests/Feature/CartCommandTest.php",
+      "sha256": "220fde6c11925977f655899367ce50719795c769936f0acec89797e01335fd6a"
+    },
+    {
+      "path": "tests/Feature/CartCommandsTest.php",
+      "sha256": "79b277987ce19de38e5c8ffb2f1877393ac97cd3b3b6fbd3dbaf75660b5c78e0"
+    },
+    {
+      "path": "tests/Feature/CartCouponTest.php",
+      "sha256": "995a7cabb24b567072b490e745bddc9933dc8942c033814a815031b056926dc4"
+    },
+    {
+      "path": "tests/Feature/CartCouponableTest.php",
+      "sha256": "3d66ee016fe6dc7ec926b53bd11033baaf7f635a75d963bddf8c4ba5c3ce3f76"
+    },
+    {
+      "path": "tests/Feature/CartEventTest.php",
+      "sha256": "9295fea3a87bfba578178d8002c2b8aa2f8a1c003e4124ae2118868b22bbd296"
+    },
+    {
+      "path": "tests/Feature/CartFakeTest.php",
+      "sha256": "30c4308cd4d60b9641437077153133f1ff704a2c9291fbd06657b1e4648087cb"
+    },
+    {
+      "path": "tests/Feature/CartFiscalTest.php",
+      "sha256": "d16370503fbe33c5ea2f12193becc524546ed9862a974e435c3ae65f3691857f"
+    },
+    {
+      "path": "tests/Feature/CartGlobalCouponTest.php",
+      "sha256": "2e67afa74560b31c5bb2557bd6c8a0e9efc55301e90a91d417d0a84cad88ce86"
+    },
+    {
+      "path": "tests/Feature/CartLevelCouponTest.php",
+      "sha256": "3a88860f84eef3482a0a1f60430c43fc10c5c1cc54679d955b3e41cd6d8a1aa6"
+    },
+    {
+      "path": "tests/Feature/CartMiscMethodsTest.php",
+      "sha256": "5aed4b577a15cc7403ef8261cb161d1fc8b043ef91e33082ee286d5decdc4088"
+    },
+    {
+      "path": "tests/Feature/CartOptionsTest.php",
+      "sha256": "01b81ab28dc29e9c2d0d5c18f0d7b18a68f6daebcca08a99a3b204384f9d89bf"
+    },
+    {
+      "path": "tests/Feature/CartPersistenceTest.php",
+      "sha256": "3acec43d858d2805eecc9d791f685084017931faf4d5edb6cd1f44b69fecac8f"
+    },
+    {
+      "path": "tests/Feature/CartRoundingModeTest.php",
+      "sha256": "bef64a167ffe47b7549bfa2990842d093d6d6cd23e9a5e9b1045bdbcddd4fa71"
+    },
+    {
+      "path": "tests/Feature/CartSyncTest.php",
+      "sha256": "612ab58e2cf1a69a1f26535438ada1438496343cf35fa2635c94bd6fba7ce778"
+    },
+    {
+      "path": "tests/Feature/CartUtilityMethodsTest.php",
+      "sha256": "252326b35bb1adae326852b9307088a7cab15eb9b9ea08138ad2e5b709929896"
+    },
+    {
+      "path": "tests/Feature/CheckoutValidationRecipeTest.php",
+      "sha256": "7a6d341933710dc252da32d9c735ba88176dab6778b23ddaa922cc1e811fe72e"
+    },
+    {
+      "path": "tests/Feature/DocumentationExamplesTest.php",
+      "sha256": "ab51a2c5fd52e73b40a8db17e2abf73a9d0697f3f615c0119462ab0f3e6d66a5"
+    },
+    {
+      "path": "tests/Feature/GuestTransferPolicyTest.php",
+      "sha256": "deeaea27095e42ad100967a6d52f48d90074c5bdb4b06a4c33e80ea8f8d01a9f"
+    },
+    {
+      "path": "tests/Feature/GuestTransferTest.php",
+      "sha256": "12f0c4e3c9175dd158b8eedbac910d82f20289f5fe998780c75fc5138dc53ae7"
+    },
+    {
+      "path": "tests/Feature/PayableTaxBreakdownTest.php",
+      "sha256": "70f52532e502fe0bc6ac3bc01775d9e0adeb8734bed9196358fd9f6da793fad8"
+    },
+    {
+      "path": "tests/Feature/StatelessApiOwnershipTest.php",
+      "sha256": "91ea3406b42e43505c8dd453b859cf3861f89ac6ef2157b5a40ae53290d6ca00"
+    },
+    {
+      "path": "tests/FeatureTestCase.php",
+      "sha256": "8b9904eca14d17eab1fceb67aa26da4abede811147b305807ef7f18e7838fbfc"
+    },
+    {
+      "path": "tests/Fixtures/BareBuyable.php",
+      "sha256": "462d96fd211dde7bdf34bd8fc22dbd9178dd7cee0d22d400225b7ea785cf97d1"
+    },
+    {
+      "path": "tests/Fixtures/BuyableProduct.php",
+      "sha256": "327e4ad20c9eff7cf0bfa943d83499ee89095f286cbc402a1bedafd403da2dfb"
+    },
+    {
+      "path": "tests/Fixtures/Codec/CodecModel.php",
+      "sha256": "d98fa0f4e1519b6fa8d36878e9b6522bfce98539c430b8f4814220e2e51e931c"
+    },
+    {
+      "path": "tests/Fixtures/Codec/ExplodingBuyable.php",
+      "sha256": "5aaed4b10a5dfe00d11c6080da9057e064c6b81c6e3000fff48586d035d899a2"
+    },
+    {
+      "path": "tests/Fixtures/Codec/WakeupGadget.php",
+      "sha256": "a808857f8bfa32ee058efba2b28c51a74373572b699bcf94dcea2a0b279df4ff"
+    },
+    {
+      "path": "tests/Fixtures/IdentityLookupModel.php",
+      "sha256": "f9c625b359e8455388704b1632c634b83b26a4b203e809b40d10b2d136671f1f"
+    },
+    {
+      "path": "tests/Fixtures/LegacyStorage.php",
+      "sha256": "a01e80dd45c2e29069e06e6b5e54d03484dee839ed7a4f5afe5997280314f79a"
+    },
+    {
+      "path": "tests/Fixtures/PlainPromo.php",
+      "sha256": "e7c6c79813ea5b2b535522bf3095e192d14a0fc5f4dd13a3c64d0eb0f7109eca"
+    },
+    {
+      "path": "tests/Fixtures/ProductModel.php",
+      "sha256": "988e8d820c38854e71e95a4c5173fc373c15c5ac27f8b74725a8e07a64b6bf42"
+    },
+    {
+      "path": "tests/Fixtures/ProductWithTrait.php",
+      "sha256": "814a6c5adf50623a55a6ed5606cc3a704bcf137b1383c30850c02491bb452443"
+    },
+    {
+      "path": "tests/Fixtures/PromoModel.php",
+      "sha256": "c3553f2dfce9706cbe727f60a2a6d90c3a989efb706ddc4fb99b70d67c0070a9"
+    },
+    {
+      "path": "tests/Pest.php",
+      "sha256": "5e93fe4f9c619064b2efd440c2e6f7ecc37157e9aa9f1a927f1dd16d1fd1c484"
+    },
+    {
+      "path": "tests/Regression/CartLimitAtomicityTest.php",
+      "sha256": "77eed2bfa6e58e8faa65b7953e86f09030bcdeaf6867d3cdb7119065d62cf33d"
+    },
+    {
+      "path": "tests/Regression/CartReferenceOwnerTest.php",
+      "sha256": "27a36fb6ed0f58b085f9c636e0660f135be6e34a02571d4088f84b268358c1de"
+    },
+    {
+      "path": "tests/Regression/DatabaseStorageAtomicityTest.php",
+      "sha256": "f3f30d8cf6667c76ebc1eb75f5ea5039a188ff0f00e3d10ec1d047db2bc3bb08"
+    },
+    {
+      "path": "tests/Regression/DatabaseStorageCacheTest.php",
+      "sha256": "2533b5b0bf607e2e411a99376a453061b0a97cad78c9e470248ab2fb6d2c699a"
+    },
+    {
+      "path": "tests/Regression/DatabaseStorageOwnerTest.php",
+      "sha256": "f6fa5e27d17b776a6ea000983346bb78f04ce69503a9be6071830a15a7c5289a"
+    },
+    {
+      "path": "tests/Regression/DatabaseStorageRemoveTest.php",
+      "sha256": "817bd8455e3e82e44de97c5caaf8a87af0088cd8ab8999746a54946c18a12478"
+    },
+    {
+      "path": "tests/Regression/DatabaseStorageRoundTripTest.php",
+      "sha256": "8ee7b79b9836a65a613b611efb373366a01dfd3816b7622c24555fcd6ecf53b3"
+    },
+    {
+      "path": "tests/Regression/Issue35MinimalItemTest.php",
+      "sha256": "cffd43c85aa68b2769bacba314a86a9292bf48ce319f6be2335d65fd222d4c74"
+    },
+    {
+      "path": "tests/Regression/LegacyCartContentCodecTest.php",
+      "sha256": "a428c5a7be8cecd93ffb6c4ee91fb426093df46cc6e83d64f25af107747331dd"
+    },
+    {
+      "path": "tests/Regression/LegacyStoreInstancesTest.php",
+      "sha256": "2f62fc91002a038859cdd983b437595879d5c22a4eff4e931ccc568a5cdc8a59"
+    },
+    {
+      "path": "tests/Regression/MutationCorrectnessTest.php",
+      "sha256": "447f6d66d051db015f9baf88947a720214be782ca3b28c5480ca466b88dc5efc"
+    },
+    {
+      "path": "tests/Regression/ProductIdentityTest.php",
+      "sha256": "077edde465e97374f6ad9a2cd32cde410afcfd535328f9e836f357e855222296"
+    },
+    {
+      "path": "tests/Regression/PruneInstanceFilterTest.php",
+      "sha256": "7424418955cc2fdff24b2a50db38b493317994f15eb0d6b8acd661f41a654e85"
+    },
+    {
+      "path": "tests/Regression/PublishedMigrationsTest.php",
+      "sha256": "a2c33786743ebe350e2fb08d0c0ffacea55bd82d56bc76c150a23a1ee056f92c"
+    },
+    {
+      "path": "tests/Regression/ServerConcurrencyTest.php",
+      "sha256": "c839421b4ff2d6049a2d6fdcc13df78001a1313228a4e730f620fc6183c8420c"
+    },
+    {
+      "path": "tests/Regression/SnapshotMutationAtomicityTest.php",
+      "sha256": "2c68ca73f1f828de12249815a3367df92053e91e4cdf197ad0d005cfa2c59496"
+    },
+    {
+      "path": "tests/Regression/TypedBoundariesTest.php",
+      "sha256": "20dbe2907e53a2eca9d482de13062c7902d7917a3cbf564df254d495dd5d367f"
+    },
+    {
+      "path": "tests/Unit/CartCouponTest.php",
+      "sha256": "d3525bd049b20b826bb1cac3abe33a670117b6e35af368b97d523cfc74f77ea8"
+    },
+    {
+      "path": "tests/Unit/CouponTypeTest.php",
+      "sha256": "c838396749c2a9f10919c30c2935c8bff378e6cd85cc859bd3b036308c980467"
+    },
+    {
+      "path": "tests/Unit/HasDiscountTest.php",
+      "sha256": "846685a5d226968d736f28e973fbc9924351faf69fce2c14fdb565bc20a2275a"
+    },
+    {
+      "path": "tests/phpstan/pest-functions.stub",
+      "sha256": "a75170d4271e9902425d0d63e28cedf1b406c23c2d9bcc2f72f965b6cf4c554e"
+    }
+  ],
+  "generatedPages": [
+    {
+      "path": "versioned/laravel-cart/v4/index.md",
+      "route": "/laravel-cart/v4/",
+      "sha256": "ef3ae9e2654e5d27341b5df1acc32d8cbb7bb603a7ab0736f822968838ae7eeb"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/agents.md",
+      "route": "/laravel-cart/v4/agents/",
+      "sha256": "f08e75618c2ef5f9a82e0d755dba6d3bdbe4826c0e0ea21936e2a31570268074"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/alternatives.md",
+      "route": "/laravel-cart/v4/alternatives/",
+      "sha256": "2909ea9efc349abf49808f5beb104f5698a4b640c08a9c1c4be7b23b5d6b572a"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/api-and-mobile.md",
+      "route": "/laravel-cart/v4/api-and-mobile/",
+      "sha256": "31f2cd6ee965dad073f007d868e44d82861e48ef9aea8c3a7ccb436b1adbef66"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/authentication.md",
+      "route": "/laravel-cart/v4/authentication/",
+      "sha256": "8d89dbe68f963bd9c1b2ab369db10a46809fb1d8191f95c7a15487d68408fada"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/capabilities.md",
+      "route": "/laravel-cart/v4/capabilities/",
+      "sha256": "72384a6064636c4459306582c3d5d1ed9a8797508b008f75db988b2a1347469a"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/choosing.md",
+      "route": "/laravel-cart/v4/choosing/",
+      "sha256": "69a7b2fb061fdd54df27b2ced5edc46ef3eb5a72bf1a8d68af014f3b7ebd674f"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/configuration.md",
+      "route": "/laravel-cart/v4/configuration/",
+      "sha256": "b44f7021a3ede5a06c0225d8dc6308767344ffedb5dc6ea24ccf07ad6c6dca8f"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/coupons.md",
+      "route": "/laravel-cart/v4/coupons/",
+      "sha256": "8a5ddcbd733ba4df1e914d005a2673cc39b37f0aad7e5894a22f2d778d9e7b35"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/installation.md",
+      "route": "/laravel-cart/v4/installation/",
+      "sha256": "70059811af9abba3d477b68b99e91cfa04ee45ae7f0771c83fe437ebf0a7dd76"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/integrations.md",
+      "route": "/laravel-cart/v4/integrations/",
+      "sha256": "1a4f575bf193a472e32fac9c6dce93e886c61e93b72372870af2878172cd3289"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/money-and-tax.md",
+      "route": "/laravel-cart/v4/money-and-tax/",
+      "sha256": "29526d4c60fef664cbde92aecc4a81a4d2c7ab2636889819b366125c74d2061e"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/performance.md",
+      "route": "/laravel-cart/v4/performance/",
+      "sha256": "0c125aabccb64361804edb6fde669286b0fbe867406acd177ea286417c8f3c15"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/post-discount-tax.md",
+      "route": "/laravel-cart/v4/post-discount-tax/",
+      "sha256": "87be9663d0920958a6cd38f2ceadd9c5b26109ca87caa0a485a28d60dd8dcb01"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/product-identity.md",
+      "route": "/laravel-cart/v4/product-identity/",
+      "sha256": "e3b7245e4b710562a51daf03e859aa0d379eb0d40594e5c2f321be0c588fa4dc"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/redis-sessions.md",
+      "route": "/laravel-cart/v4/redis-sessions/",
+      "sha256": "b56d0d4ab6c152f7eaff02fc297af3b883cf5b241cabb1922eb8160fe435e32b"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/reference.md",
+      "route": "/laravel-cart/v4/reference/",
+      "sha256": "f2b96d8b71d5e4b96b26013c77be8d2eb901b3ae295ff7367698d2c6e0908f23"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/storage.md",
+      "route": "/laravel-cart/v4/storage/",
+      "sha256": "7b6ddd2544952bb2c43b1a578713eb746f721cfbaccd8866b222721912a401e4"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/testing.md",
+      "route": "/laravel-cart/v4/testing/",
+      "sha256": "fc0d2d378cec82792254e719c1b7dde07f4e07eb10805b097a2c4c75fd472317"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/troubleshooting.md",
+      "route": "/laravel-cart/v4/troubleshooting/",
+      "sha256": "d93f580b6b303166757276126a93bb5e9a850066a4b52f3a9b3064f202930512"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/upgrading.md",
+      "route": "/laravel-cart/v4/upgrading/",
+      "sha256": "02daad6a6bc9a8ab4cb7228e3ffc54de33beb317d295b8ebdd6474585c50ec7a"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/usage.md",
+      "route": "/laravel-cart/v4/usage/",
+      "sha256": "74cecc449826815fbf24f32e64d0f7964565bf8c30b266bf4a41e1574dd30e8b"
+    },
+    {
+      "path": "versioned/laravel-cart/v4/variants-and-wishlist.md",
+      "route": "/laravel-cart/v4/variants-and-wishlist/",
+      "sha256": "d013baac8a85fcbd6d0652f43efd0c29e1f238f375c2668dfbd9c9f70ef43b59"
+    }
+  ]
+}

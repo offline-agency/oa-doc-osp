@@ -1,8 +1,8 @@
 ---
 title: Variants, wishlist and Buyable models
-description: Validated options, product identity, wishlist instances and the released 4.3.0 Buyable contract.
-packageVersion: '4.3.0'
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+description: Validated options, product identity, wishlist instances and the released 4.3.1 Buyable contract.
+packageVersion: '4.3.1'
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
 ---
 
 # Variants, wishlist and Buyable models
@@ -10,7 +10,7 @@ sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
 Requires PHP 8.4, 8.5 or 8.6 (8.6 with Laravel 13), BCMath and supported Laravel 12/13 dependencies:
 
 ```sh
-composer require offline-agency/laravel-cart:4.3.0
+composer require offline-agency/laravel-cart:4.3.1
 ```
 
 Default session storage needs no package tables. For database carts, [publish the live-cart migrations](/laravel-cart/installation/).
@@ -107,4 +107,4 @@ The second argument selects quantity (default 1), overriding `getQty()`. Options
 
 Recheck current authorization, variant availability, stock, prices, tax and coupons at checkout. The package reserves no inventory. Cart-level coupons are not allocated into VAT buckets, and amounts are floats; see [money and tax](/laravel-cart/money-and-tax/).
 
-Source: [Buyable contract](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Contracts/Buyable.php), [CanBeBought getters](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/CanBeBought.php), [variant and repricing regressions](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Regression/MutationCorrectnessTest.php), [options tests](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/CartOptionsTest.php).
+Source: [Buyable contract](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/src/Contracts/Buyable.php), [CanBeBought getters](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/src/CanBeBought.php), [variant and repricing regressions](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Regression/MutationCorrectnessTest.php), [options tests](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Feature/CartOptionsTest.php).

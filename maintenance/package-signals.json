@@ -4,8 +4,8 @@
   "collectedOn": "2026-12-30",
   "packages": {
     "laravel-cart": {
-      "latest": "4.3.0",
-      "releasedOn": "2026-12-24",
+      "latest": "4.3.1",
+      "releasedOn": "2027-01-01",
       "downloads": 1981,
       "stars": 2
     },
