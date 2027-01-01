@@ -44,9 +44,16 @@ test('a lower version never replaces the recorded one', async () => {
   const { signals, problems } = await update({ a: entry('1.2.0') }, [source('a', '1.2.0')], responses({ releases: [release('1.1.0')], stars: 3, versions: [{ version: '1.1.0' }], downloads: 100 }));
   assert.deepEqual(signals.packages.a, entry('1.2.0')); assert.match(problems[0], /1\.1\.0, older than the recorded 1\.2\.0/);
 });
-test('the same version keeps its recorded name and date', async () => {
-  const { changed } = await update({ a: entry('v1.2.0') }, [source('a', 'v1.2.0')], responses({ releases: [release('1.2.0')], stars: 3, versions: [{ version: '1.2.0' }], downloads: 100 }));
-  assert.equal(changed, false);
+test('the same version keeps its recorded name and takes the GitHub release date', async () => {
+  const versions = [{ version: '1.2.0', time: '2026-01-20T00:00:00+00:00' }], run = (releases, recorded = {}) => update({ a: entry('v1.2.0', recorded) }, [source('a', 'v1.2.0')], responses({ releases, stars: 3, versions, downloads: 100 }));
+  const corrected = await run([release('1.2.0')]);
+  assert.equal(corrected.changed, true); assert.deepEqual(corrected.signals.packages.a, entry('v1.2.0', { releasedOn: '2026-02-03' }));
+  assert.equal((await run([release('1.2.0')], { releasedOn: '2026-02-03' })).changed, false);
+  // Without a GitHub release the commit date fills a gap but never replaces a recorded date.
+  for (const releases of [undefined, []]) {
+    assert.equal((await run(releases)).changed, false);
+    assert.equal((await run(releases, { releasedOn: null })).signals.packages.a.releasedOn, '2026-01-20');
+  }
 });
 test('a package outside Packagist follows GitHub and has no downloads', async () => {
   const request = responses({ releases: [release('v1.3.0')], stars: 0 });
@@ -56,7 +63,7 @@ test('a package outside Packagist follows GitHub and has no downloads', async ()
 });
 test('a GitHub tag that Packagist does not offer is not a release', async () => {
   const request = responses({ releases: [release('1.0.2'), release('1.0.0')], stars: 3, versions: [{ version: '1.0.0' }], downloads: 100 });
-  assert.equal((await update({ a: entry('1.0.0') }, [source('a', '1.0.0')], request)).changed, false);
+  assert.equal((await update({ a: entry('1.0.0', { releasedOn: '2026-02-03' }) }, [source('a', '1.0.0')], request)).changed, false);
 });
 test('invalid signals are reported', () => {
   const sources = [source('a', '1.2.0')], errors = packages => validateSignals(file(packages), sources);

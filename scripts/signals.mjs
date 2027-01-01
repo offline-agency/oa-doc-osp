@@ -55,8 +55,8 @@ export async function collect(source, request) {
   // Readers can only install what the registry offers, so a GitHub-only tag is not a release of a Packagist package.
   const available = onPackagist(source) ? packagist : github, release = available && newest(available);
   if (available && !release) problems.push(`${slug}: no stable release found`);
-  const date = release && (github?.find(item => isStable(item.version) && !compareVersions(item.version, release.version))?.date || release.date);
-  return { release: release && { version: release.version, date: isDate(date) ? date : null }, stars, downloads, problems };
+  const published = release && github?.find(item => isStable(item.version) && !compareVersions(item.version, release.version))?.date, date = published || release?.date;
+  return { release: release && { version: release.version, date: isDate(date) ? date : null, published: isDate(published) }, stars, downloads, problems };
 }
 
 export async function updateSignals(signals, sources, request, today) {
@@ -68,7 +68,8 @@ export async function updateSignals(signals, sources, request, today) {
     const order = found.release ? compareVersions(found.release.version, previous.latest) : 0;
     if (order > 0) Object.assign(next, { latest: found.release.version, releasedOn: found.release.date });
     else if (order < 0) problems.push(`${slug}: found ${found.release.version}, older than the recorded ${previous.latest}; kept`);
-    else if (found.release) next.releasedOn ??= found.release.date;
+    // Packagist only knows the commit date, so a recorded date is corrected from the GitHub release alone.
+    else if (found.release) next.releasedOn = found.release.published ? found.release.date : previous.releasedOn ?? found.release.date;
     next.downloads = found.downloads ?? previous.downloads;
     next.stars = found.stars ?? previous.stars;
     packages[slug] = next;
