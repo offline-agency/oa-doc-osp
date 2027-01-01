@@ -261,36 +261,15 @@ projects:
     requirements: PHP 8.4+
     github: offline-agency/php-shapefile
     packagist: offline-agency/php-shapefile
-work:
-  - title: Environmental monitoring for major infrastructure
-    product: R3Ambiente
-    link: >-
-      https://offlineagency.it/blog/r3ambiente-si-rinnova-il-software-di-monitoraggio-ambientale-per-grandi-opere-e-piu-sicuro-moderno-e-accessibile-23/?utm_source=docs&utm_medium=referral&utm_campaign=r3ambiente
-    image: /images/work/r3ambiente.jpg
-    imageAlt: Aerial view of a port construction site with cranes and containers
-    logo: /images/work/r3ambiente-logo.svg
-    text: >-
-      Web software to collect, validate and consult monitoring data before,
-      during and after construction, on an integrated WebGIS, compliant with
-      D.Lgs. 152/2006 and 104/2017.
-    tags:
-      - WebGIS
-      - ARPA · ISPRA
-      - Digital twin
-  - title: Integrated land management for public administrations
-    product: UrbanSpaces
-    link: >-
-      https://offlineagency.it/blog/urban-spaces-al-pitch-day-ditedi-10/?utm_source=docs&utm_medium=referral&utm_campaign=urbanspaces
-    image: /images/work/urbanspaces.jpg
-    imageAlt: Panoramic view of a town with green fields and mountains
-    logo: /images/work/urbanspaces-logo.png
-    text: >-
-      One web application that brings together topographic, cadastral, address
-      and planning data.
-    tags:
-      - Cadastre
-      - Urban planning certificates
-      - With R3GIS
+support:
+  title: Need help with your project?
+  text: >-
+    We build and maintain these packages. We can also help you integrate them,
+    extend them or develop custom software around them.
+  note: >-
+    This is a professional service. For bugs and feature requests, open an issue
+    in the package's GitHub repository.
+  link: https://offlineagency.it/en/contact/?utm_source=docs&utm_medium=referral&utm_campaign=home#write-message
 ---
 
 <div>

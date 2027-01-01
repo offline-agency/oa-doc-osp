@@ -139,16 +139,9 @@ const hasSignals = project => project.downloads || project.stars || project.rece
         </div>
       </section>
 
-      <section v-if="data.work" class="our-work" aria-labelledby="our-work">
-        <h2 id="our-work">From our work</h2>
-        <ul>
-          <li v-for="item in data.work" :key="item.product">
-            <p class="kicker">{{ item.product }}, a product by OFFLINE</p>
-            <h3>{{ item.title }}</h3>
-            <p>{{ item.text }}</p>
-            <p><ExternalLink :href="item.link">Discover how we built it</ExternalLink></p>
-          </li>
-        </ul>
+      <section v-if="data.support" class="support" aria-labelledby="support-title">
+        <div><h2 id="support-title">{{ data.support.title }}</h2><p>{{ data.support.text }}</p><p class="support-note">{{ data.support.note }}</p></div>
+        <ExternalLink class="button secondary" :href="data.support.link">Talk to us</ExternalLink>
       </section>
     </div>
   </main>

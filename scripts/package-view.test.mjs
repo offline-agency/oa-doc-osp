@@ -59,6 +59,16 @@ test('unknown relations, stale news and missing sections are reported', () => {
   const broken = [{ name: 'offline-agency/a', selectedTag: '2.0.0', catalog: { topic: 'Data', replaces: 'offline-agency/none', news: { version: '1.0.0' }, upgrade: { target: '#gone' } } }];
   assert.equal(validateRelations(broken, () => new Set()).length, 3);
 });
+test('production use is optional, validated and limited to the current guide', () => {
+  const listed = structuredClone(sources), entry = listed.find(item => item.name === mongo).catalog, used = [{ name: 'Example', url: 'https://example.com/', note: 'sync' }, { name: 'Other' }];
+  const at = route => packageView(versionContext(route, releases, listed), listed, fixed);
+  const invalid = value => { entry.usedIn = value; return validateRelations(listed, source => new Set([source.catalog.upgrade.target.slice(1)])).filter(error => error.endsWith('invalid usedIn')).length; };
+  for (const value of [undefined, []]) { assert.equal(invalid(value), 0); assert.equal(at('/laravel-mongo-auto-sync/').usedIn, null); }
+  for (const value of ['Example', [{}], [{ name: 'A', url: 'http://a' }], [{ name: 'A', note: '' }], [{ name: 'A', client: 'B' }]]) assert.equal(invalid(value), 1);
+  assert.equal(invalid(used), 0);
+  assert.deepEqual(at('/laravel-mongo-auto-sync/').usedIn, used); assert.equal(at('/laravel-mongo-auto-sync/3.1.1/').usedIn, null);
+  assert.ok(homeProjects(catalog(listed).projects, listed, releases, fixed).every(card => !('usedIn' in card)));
+});
 test('copied Markdown has absolute links outside code', () => {
   assert.equal(markdownCopy('---\ntitle: x\n---\n\n[a](/b/)\n```md\n[a](/b/)\n```\n[c](/d/)'), '[a](https://docs.offlineagency.com/b/)\n```md\n[a](/b/)\n```\n[c](https://docs.offlineagency.com/d/)');
 });
