@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "note": "Last known public figures. The browser refreshes downloads and stars; \"latest\" newer than the documented release shows the delay notice. null means unknown and is never displayed.",
-  "collectedOn": "2026-12-30",
+  "collectedOn": "2027-01-01",
   "packages": {
     "laravel-cart": {
       "latest": "4.3.1",
       "releasedOn": "2027-01-01",
-      "downloads": 1981,
+      "downloads": 1994,
       "stars": 2
     },
     "laravel-webex": {
@@ -17,8 +17,8 @@
     },
     "laravel-fatture-in-cloud-v2": {
       "latest": "3.0.1",
-      "releasedOn": "2026-04-02",
-      "downloads": 5013,
+      "releasedOn": "2026-05-25",
+      "downloads": 5036,
       "stars": 4
     },
     "laravel-aruba-sms": {
@@ -30,7 +30,7 @@
     "laravel-mongo-auto-sync": {
       "latest": "v4.6.0",
       "releasedOn": "2026-12-16",
-      "downloads": 724,
+      "downloads": 743,
       "stars": 16
     },
     "laravel-bank-of-italy": {
@@ -49,19 +49,19 @@
       "latest": "v0.3.0",
       "releasedOn": "2026-12-08",
       "downloads": 1,
-      "stars": null
+      "stars": 0
     },
     "laravel-mapserver": {
       "latest": "v0.0.8",
       "releasedOn": "2026-12-11",
       "downloads": 44,
-      "stars": null
+      "stars": 0
     },
     "php-shapefile": {
       "latest": "v1.0.0",
       "releasedOn": "2026-12-10",
       "downloads": 4,
-      "stars": null
+      "stars": 0
     },
     "vue3-burger-menu": {
       "latest": "1.1.2",
@@ -84,7 +84,7 @@
     "laravel-email-chef": {
       "latest": "2.0.0",
       "releasedOn": "2026-04-07",
-      "downloads": 321,
+      "downloads": 333,
       "stars": 0
     },
     "image-puzzle": {
