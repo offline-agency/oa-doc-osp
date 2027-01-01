@@ -7,7 +7,27 @@ VuePress 2 is a release candidate with possible API changes; this is an explicit
 maintained-runtime decision, not a stable-release claim. Exact pins and a frozen
 lockfile bound upgrade drift. See [the migration record](vuepress-migration.md).
 
-## Dependency audit
+## Audit update, 2027-01-01
+
+After updating dependencies within their allowed ranges, `npm audit` reports:
+
+| Severity | Affected packages |
+| --- | ---: |
+| Critical | 0 |
+| High | 24 |
+| Moderate | 1 |
+
+- **Source:** the advisories concern `domutils`, `parse5` and `css-what`. They arrive through
+  `@vuepress/helper -> cheerio 1.2.0`; the other entries are packages that depend on them.
+- **Fix:** none is compatible today. `cheerio` 1.2.0 is the latest release and requires the affected
+  major versions. VuePress 2.0.0-rc.33 still depends on it, so upgrading VuePress would not help.
+- **Exposure:** the packages are used only while building the site, on Markdown from this repository.
+  `npm audit --omit=dev` reports zero. This limits the exposure; it does not remove the findings.
+- **sprintf-js:** the advisory described below was withdrawn on 2026-10-22 and is no longer reported.
+
+Run the audit again when `cheerio` or `@vuepress/helper` publishes a new release.
+
+## Dependency audit, 2026-10-16
 
 `npm audit --json` completed with a vulnerability exit status and reported:
 

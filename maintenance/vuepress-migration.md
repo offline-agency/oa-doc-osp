@@ -20,6 +20,8 @@ Primary references checked on 2026-10-16:
 
 ## Exact toolchain
 
+These were the pins at migration time. `package.json` holds the current ones.
+
 | Package | Pin |
 | --- | --- |
 | vuepress | 2.0.0-rc.31 |
