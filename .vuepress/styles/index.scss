@@ -40,7 +40,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* Shared controls */
 .oa-site select {
-  width: 100%; height: 44px; padding: 0 10px; border: 1px solid var(--oa-input-line); border-radius: 4px; background-color: #fff; color: var(--oa-ink); font-size: 16px; box-sizing: border-box;
+  width: 100%; height: 44px; padding: 0 40px 0 14px; border: 1px solid var(--oa-input-line); border-radius: 4px; color: var(--oa-ink); font-size: 16px; text-overflow: ellipsis; box-sizing: border-box; appearance: none;
+  // The native arrow ignores padding; this is the "down" path of UiIcon in --oa-ink.
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d2a36' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 16px;
+  @media (forced-colors: active) { appearance: auto; padding-right: 10px; background-image: none; }
 }
 .oa-site .button {
   display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 17px; border: 1px solid var(--oa-brand); border-radius: 4px;
@@ -191,7 +194,7 @@ html.oa-js .sub-headings:not(.open) { display: none; }
 .install-command, .doc-body div[class*='language-'] { position: relative; border-radius: 6px; background: var(--oa-code); color: #fff; }
 .install-command { display: flex; align-items: center; margin-top: 18px; padding: 5px 5px 5px 0;
   pre { flex: 1; min-width: 0; min-height: 44px; margin: 0 12px 0 0; padding: 11px 0 11px 18px; overflow-x: auto; background: none; font: 15px/22px var(--code-font-family); box-sizing: border-box; }
-  code { padding: 0; background: none; color: #fff; font: inherit; white-space: pre; } }
+  code { padding: 0; background: none; color: #fff; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; } }
 .copy-code { min-width: 70px; padding: 6px 14px; border: 1px solid #8fa1ae; border-radius: 4px; background: var(--oa-code); color: #fff; font-size: 15px !important; line-height: 22px; cursor: pointer;
   &:hover { background: #34444f; } html:not(.oa-js) & { display: none; } }
 .install-command .copy-code { flex: none; min-height: 44px; }
@@ -224,10 +227,11 @@ html.oa-js .sub-headings:not(.open) { display: none; }
   blockquote { margin: 18px 0; padding: 4px 18px; border-left: 3px solid var(--oa-input-line); color: var(--oa-text); }
   div[class*='language-'] {
     margin: 0 0 20px; overflow: hidden;
-    &::before { content: attr(data-ext); position: static; display: block; width: auto; height: 46px; padding: 0 18px; border-bottom: 1px solid #42515e; color: #d5dde3; font: 15px/46px var(--font-family); text-align: left; opacity: 1; }
+    // !important: the registered copy plugin hides this label on hover.
+    &::before { content: attr(data-ext); position: static; display: block !important; width: auto; height: 46px; padding: 0 18px; border-bottom: 1px solid #42515e; color: #d5dde3; font: 15px/46px var(--font-family); text-align: left; opacity: 1; }
     &[data-title]::before { content: attr(data-title); }
     pre { margin: 0; padding: 18px; overflow-x: auto; background: transparent; font-size: 15px; line-height: 1.65; }
-    pre code { padding: 0; background: none; color: #eef2f5; font-family: var(--code-font-family); }
+    pre code { padding: 0; background: none; color: #eef2f5; font-family: var(--code-font-family); white-space: pre-wrap; overflow-wrap: anywhere; }
     .line-numbers { display: none; }
     .token.comment, .token.prolog, .token.cdata { color: #a9b8c4; }
     .copy-code { position: absolute; top: 5px; right: 5px; z-index: 1; }
