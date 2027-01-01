@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { currentOverviews, projectFacts } from './site-metadata.mjs';
+import { currentOverviews, projectFacts, phpVersions, releaseName } from './site-metadata.mjs';
 const release = (version, extra = {}) => ({ name: 'offline-agency/example', version, commit: version[0].repeat(40), route: `/example/${version}/`,
   pages: [{ title: 'Example', route: `/example/${version}/`, currentRoute: '/example/', source: 'example.md' }, { title: 'Usage', route: `/example/${version}/usage/`, currentRoute: '/example/usage/', source: 'example/usage.md' }], ...extra });
 const releases = [release('2.0.0'), release('1.0.0')];
@@ -17,4 +17,14 @@ test('older releases keep their own facts and subpages have none', () => {
 });
 test('versioned compatibility lines have no unversioned overview', () => {
   assert.deepEqual(currentOverviews([release('2.0.0', { documentationKey: 'v2' })], sources), []);
+});
+test('another major drops the line from the package name, API versions stay', () => {
+  const name = (title, version) => releaseName({ version, pages: [{ title }] });
+  assert.equal(name('Example v4 — 1.0.0', '1.0.0'), 'Example'); assert.equal(name('Example v4 — v0.1.0', 'v0.1.0'), 'Example');
+  assert.equal(name('Example v4 — 4.0.1', '4.0.1'), 'Example v4'); assert.equal(name('Example API v2 — 1.0.0', '1.0.0'), 'Example API v2');
+});
+test('whole PHP minor lines are listed, other constraints stay as declared', () => {
+  assert.equal(phpVersions('~8.4.0 || ~8.5.0 || ~8.6.0'), '8.4 / 8.5 / 8.6');
+  for (const value of ['^8.4', '^8.2|^8.3', '~8.4.1', '>=7.4']) assert.equal(phpVersions(value), value);
+  assert.equal(phpVersions(undefined), null);
 });

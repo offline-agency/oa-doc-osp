@@ -14,7 +14,7 @@ const status = computed(() => ({ previous: ['Previous version', 'older'], archiv
 const title = computed(() => {
   if (!facts.value) return page.value.heading?.text || page.value.title
   const { version, state } = view.value || {}, heading = state === 'legacy' ? facts.value.heading.split(' — ')[0] : facts.value.heading
-  return older.value && version && !heading.includes(version.replace(/^v/, '')) ? `${heading} ${version}` : heading
+  return older.value && version && !heading.includes(version.replace(/^v/, '')) ? `${heading.replace(/(?<!\bAPI) v\d+(\.\d+)*$/, '')} ${version}` : heading
 })
 const lead = computed(() => view.value?.lead ? view.value.lead : view.value?.state === 'archive' ? null : view.value?.state === 'current' ? facts.value?.purpose || frontmatter.value.description : frontmatter.value.description)
 const strip = computed(() => {

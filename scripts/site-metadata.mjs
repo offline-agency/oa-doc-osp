@@ -14,13 +14,18 @@ export const socialImage = { url: `${origin}/og-default.png`, width: 1200, heigh
 
 const versionSuffix = / — (?:stable )?(?:v[\d.]+ · )?v?\d[\w.-]*$/;
 export const baseTitle = title => String(title || '').replace(/^Archived [^ ]+ — /, '').replace(versionSuffix, '').trim();
+// "Laravel Cart v4" names the current line: a page about another major drops it. "API v2" is part of a product name.
+export function releaseName(release) {
+  const name = baseTitle(release.pages[0].title), line = name.match(/(?<!\bAPI) v(\d+)(?:\.\d+)*$/);
+  return line && line[1] !== release.version.match(/\d+/)?.[0] ? name.slice(0, line.index) : name;
+}
 export const releaseFor = (route, releases) => releases.find(release => release.pages.some(page => page.route === route));
 // Unversioned overviews (/laravel-webex/) show the selected release; versioned lines redirect instead.
 export const currentOverviews = (releases, sources) => releases.filter(release => !release.documentationKey && sources.some(source => source.name === release.name && source.selectedTag === release.version))
   .map(release => ({ release, ...release.pages.find(page => page.route === release.route) }));
 const lineLabel = (release, context) => context?.archive ? `${release.version} archive` : context?.key && context.key !== release.version ? context.key : release.version;
 function packageName(release, context) {
-  const name = baseTitle(release.pages[0].title), line = lineLabel(release, context);
+  const name = releaseName(release), line = lineLabel(release, context);
   return name.endsWith(` ${line}`) ? name : `${name} ${line}`;
 }
 
@@ -43,7 +48,7 @@ export function breadcrumbs({ route, title, label }, context, releases, sources 
   // "Fatture in Cloud API v1 — historical integration": the status tag already says the second part.
   const short = name => source?.catalog ? name.split(' — ')[0] : name;
   if (release) {
-    const name = short(baseTitle(release.pages[0].title));
+    const name = short(releaseName(release));
     const current = context.channel === 'next' || source && source.selectedTag === release.version && source.commit === release.commit;
     if (current) items.push({ name, url: origin + release.route });
     else items.push({ name, url: origin + (source?.route || release.route), otherVersion: true }, { name: /^\d/.test(release.version) ? `v${release.version}` : release.version, url: origin + release.route });
@@ -81,10 +86,10 @@ export function projectFacts(route, context, releases, sources, history = {}) {
     ciResult: trust.ciResult && pinned === source.commit ? trust.ciResult : null,
     verifiedOn: trust.verifiedOn,
     revisedOn: history[route]?.changedOn || null,
-    heading: baseTitle(release.pages[0].title),
+    heading: releaseName(release),
     status: release.commit === source.commit ? statusLabels[source.catalog?.maintenanceStatus] || null : 'Older release',
     technology: technologyLabels[source.catalog?.ecosystem] || null,
-    php: release.composerRequirements?.php || null,
+    php: phpVersions(release.composerRequirements?.php),
     laravel: laravelLines(release.composerRequirements),
     packagist: source.distribution?.registry === 'Packagist' ? source.name : null,
     github: source.repository.replace('https://github.com/', ''),
@@ -100,6 +105,13 @@ export function laravelLines(requirements = {}) {
   const lines = constraint.split(/\|\|?/).map(part => part.trim().replace(/^[\^~>=<\s]+/, '').split('.')).filter(([major]) => /^\d+$/.test(major))
     .map(([major, minor]) => Number(major) < 6 && minor && minor !== '0' && minor !== '*' ? `${major}.${minor}` : major);
   return lines.length ? [...new Set(lines)] : null;
+}
+
+// "~8.4.0 || ~8.5.0" lists whole minor lines: "8.4 / 8.5". Other constraints stay as declared.
+export function phpVersions(constraint) {
+  if (!constraint) return null;
+  const lines = constraint.split(/\|\|?/).map(part => part.trim().match(/^~(\d+\.\d+)\.0$/)?.[1]);
+  return lines.every(Boolean) ? lines.join(' / ') : constraint;
 }
 
 const programmingLanguage = { php: 'PHP', javascript: 'JavaScript' };
@@ -120,7 +132,7 @@ export function structuredData(page, { canonical, title, description, crumbs, fa
     const id = `${origin}${release.route}#software`;
     webPage.about = { '@id': id };
     graph.push({
-      '@type': 'SoftwareSourceCode', '@id': id, name: source.catalog?.title || baseTitle(release.pages[0].title),
+      '@type': 'SoftwareSourceCode', '@id': id, name: source.catalog?.title || releaseName(release),
       codeRepository: source.repository, ...(facts.release ? { version: facts.release } : {}),
       ...(facts.license ? { license: facts.license.url } : {}),
       ...(programmingLanguage[source.catalog?.ecosystem] ? { programmingLanguage: programmingLanguage[source.catalog.ecosystem] } : {}),

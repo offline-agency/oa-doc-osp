@@ -36,3 +36,10 @@ test('decodes escaped attributes and percent-encoded fragments', async () => {
   await writeFile(join(root, 'index.html'), '<link rel="canonical" href="https://docs.offlineagency.com/"><a href="/laravel-cart/?a=1&amp;b=2#%76at">Cart</a>');
   assert.deepEqual(await checkSite(root), []);
 });
+test('rejects a container marker printed as text', async () => {
+  const root = await fixture();
+  await writeFile(join(root, 'index.html'), '<p>::: v-pre</p>');
+  assert.ok((await checkSite(root)).some(error => error.includes(':::')));
+  await writeFile(join(root, 'index.html'), '<p>Use <code>:::</code> here</p><pre>::: tip</pre>');
+  assert.deepEqual(await checkSite(root), []);
+});

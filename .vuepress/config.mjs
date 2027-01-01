@@ -11,7 +11,7 @@ import footnote from 'markdown-it-footnote'
 import { pagePolicy } from '../scripts/site-publication.mjs'
 import { catalog } from '../scripts/catalog.mjs'
 import { groupedNav, homeProjects, installCommand, isLastOfLine, laravelRange, markdownCopy, packageView, versionGroups } from '../scripts/package-view.mjs'
-import { baseTitle, headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
+import { baseTitle, releaseName, headTitle, breadcrumbs, projectFacts, structuredData, jsonLd, socialHead, releaseFor } from '../scripts/site-metadata.mjs'
 
 const require = createRequire(import.meta.url)
 const { versionContext } = require('../scripts/documentation-versions.cjs')
@@ -45,6 +45,12 @@ const publication = {
     const route = page.frontmatter.permalink || page.path
     const context = versionContext(route, versions.releases, sources.packages)
     const policy = pagePolicy(route, context, versions.redirects || [])
+    const described = context?.snapshot && releaseFor(route, versions.releases)
+    if (described) {
+      const name = baseTitle(described.pages[0].title), own = releaseName(described)
+      page.title = page.title.replace(name, own)
+      if (page.frontmatter.description) page.frontmatter.description = page.frontmatter.description.replace(name, own)
+    }
     if (context?.archive) page.title = `Archived ${context.version} — ${page.title}`
     page.data.documentationVersion = context
     page.data.documentationSeo = policy
@@ -132,6 +138,8 @@ export default defineUserConfig({
       isSearchable: page => page.frontmatter.search !== false && !(page.data.documentationVersion && !page.data.documentationVersion.snapshot) && !versions.redirects?.some(item => item.route === page.path),
       getExtraFields: page => [page.path.replaceAll('/', ' ').replaceAll('-', ' '), page.data.documentationVersion?.package || '', page.frontmatter.description || '', page.data.documentationVersion?.version || '', page.data.documentationVersion?.key || ''],
     }),
+    // Archived READMEs are wrapped in "::: v-pre": VuePress 2 has no such container, so the markers were printed and {{ }} was compiled.
+    markdownContainerPlugin({ type: 'v-pre', before: () => '<div v-pre>\n', after: () => '</div>\n' }),
     markdownContainerPlugin({ type: 'right', before: () => '<div class="custom-block right">', after: () => '</div>' }),
     markdownContainerPlugin({ type: 'theorem', before: info => `<div class="custom-block theorem"><p class="custom-block-title">${escape(info)}</p>`, after: () => '</div>' }),
   ],

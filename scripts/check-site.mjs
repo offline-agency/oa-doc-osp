@@ -23,6 +23,7 @@ export async function checkSite(root, policies = {}) {
       const href = canonical[0][0].match(/\bhref=["']([^"']+)["']/)?.[1];
       if (href !== (policies[pagePath]?.canonical || base.href)) errors.push(`${name}: canonical ${href} must be ${base.href}`);
     }
+    if (/<p\b[^>]*>\s*:::/.test(body)) errors.push(`${name}: unrendered ":::" container`);
     for (const tag of body.matchAll(/<(?:a|img|script|link|source)\b[^>]*>/g)) {
       const attribute = tag[0].match(/\b(?:href|src)=["']([^"']+)["']/);
       if (!attribute) continue;
