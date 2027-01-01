@@ -135,6 +135,7 @@ The columns around a guide are built by `scripts/package-view.mjs` from two regi
 | `contact` | Question shown above "Talk to us" | Leave out to hide the box, as for legacy packages. The link carries the package name in `utm_campaign` |
 | `news` | `{ version, text }` for "New in vX" | `version` must equal `selectedTag`, so update or remove it with every new pin. Hidden six months after the release and while the guide is behind |
 | `upgrade` | `{ from, target }` for "Upgrade from X" | `target` is a heading of the guide (`#upgrade-from-3-x`) or a site route. `check-site.mjs` fails when the heading does not exist |
+| `usedIn` | List of `{ name, url, note }` for "Used in production" in the title band of the current guide; `url` (HTTPS) and `note` are optional | Add only uses confirmed by the CTO. Never name a client or a client project without approval. Leave out to show nothing |
 | `replaces` | Full name of the package this one replaces | Both guides show the relation. The name must be in the catalog |
 
 **`package-signals.json`** holds the last known public figures of each package: `latest` stable release, its `releasedOn` date, `downloads` and `stars`. Use `null` for a figure that is not known: it is never displayed. The browser refreshes downloads and stars, and falls back to these values. When `latest` is newer than the documented `selectedTag`, the guide shows "vX is out" and the version bars show the delay. `latest` older than `selectedTag` fails the tests, so refresh this file when you change a pin. Set `collectedOn` to the date of the reading.

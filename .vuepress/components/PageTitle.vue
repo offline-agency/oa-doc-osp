@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { usePageData, usePageFrontmatter } from 'vuepress/client'
 import PageBreadcrumbs from './PageBreadcrumbs.vue'
 import VersionNotices from './VersionNotices.vue'
+import ExternalLink from './ExternalLink.vue'
 // Title band. Package overviews add status, summary, release facts and the install command.
 const page = usePageData()
 const frontmatter = usePageFrontmatter()
@@ -41,6 +42,7 @@ const strip = computed(() => {
       <dl v-if="strip.length" class="package-strip">
         <div v-for="item in strip" :key="item.label"><dt>{{ item.label }}</dt><dd><a v-if="item.href" :href="item.href">{{ item.value }}</a><template v-else>{{ item.value }}</template></dd></div>
       </dl>
+      <p v-if="view?.usedIn" class="used-in"><span>Used in production: </span><template v-for="(item, i) in view.usedIn" :key="item.name">{{ i ? ', ' : '' }}<ExternalLink v-if="item.url" :href="item.url">{{ item.name }}</ExternalLink><template v-else>{{ item.name }}</template>{{ item.note ? ` (${item.note})` : '' }}</template></p>
       <div v-if="view?.install" class="install-command">
         <pre tabindex="0"><code>{{ view.install }}</code></pre>
         <button type="button" class="copy-code" aria-label="Copy install command">Copy</button>

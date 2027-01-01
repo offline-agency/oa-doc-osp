@@ -4,13 +4,13 @@
   "pages": {
     "/": {
       "file": "README.md",
-      "sha256": "d44dc64b02b0064318e0a1d8687d414dca3e9cab02b4f06f86325a2e16cdcda6",
+      "sha256": "3cac196c1d9af0c508755c5ce772808bb0dc96d9371622cc0f30e726864c03d0",
       "changedOn": "2027-01-01"
     },
     "/open-source-philosophy/": {
       "file": "open-source-philosophy.md",
-      "sha256": "442eff9293484c65ed646cda1fffaaa8d9cfc13ff82732dc3ee4c9c353be29de",
-      "changedOn": "2026-10-16"
+      "sha256": "abe36a79461ba0295c1d51827a740d61ba379f5b5d344624fb78958691bb8a6e",
+      "changedOn": "2027-01-01"
     },
     "/laravel-cart/": {
       "file": "laravel-cart.md",

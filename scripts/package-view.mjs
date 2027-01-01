@@ -92,6 +92,7 @@ export function packageView(context, sources, signals, now = Date.now()) {
     upgrade: catalog.upgrade && ['current', 'previous'].includes(state) ? { from: catalog.upgrade.from, current: versionLabel(source.selectedTag).split('.')[0], text: notes.upgrade || null, href: catalog.upgrade.target.startsWith('/') ? catalog.upgrade.target : guide + catalog.upgrade.target, local: state === 'current' && catalog.upgrade.target.startsWith('#') ? catalog.upgrade.target : null } : null,
     replaces: catalog.replaces && state === 'current' ? { ...related(catalog.replaces), text: NOTES[slugOf(catalog.replaces)]?.replaced || null } : null,
     replacedBy: replacement ? { ...related(replacement.name), text: summary(replacement), migrate: notes.migrate ? guide + notes.migrate : null } : null,
+    usedIn: state === 'current' && catalog.usedIn?.length ? catalog.usedIn : null,
     contact: ['current', 'next'].includes(state) && catalog.contact ? { question: catalog.contact, url: `https://offlineagency.it/en/contact/?utm_source=docs&utm_medium=referral&utm_campaign=${context.package}#write-message` } : null,
   };
 }
@@ -145,9 +146,10 @@ export function groupedNav(root, pages) {
 export function validateRelations(sources, headingIds) {
   const errors = [];
   for (const source of sources.filter(item => item.catalog)) {
-    const { replaces, upgrade, news, topic } = source.catalog;
+    const { replaces, upgrade, news, topic, usedIn = [] } = source.catalog;
     if (!topic) errors.push(`${source.name}: missing catalog topic`);
     if (replaces && !sources.some(item => item.name === replaces && item.catalog)) errors.push(`${source.name}: replaces an unknown package ${replaces}`);
+    if (!Array.isArray(usedIn) || usedIn.some(item => !item?.name?.trim?.() || (item.url !== undefined && !/^https:\/\/\S+$/.test(item.url)) || (item.note !== undefined && !item.note?.trim?.()) || Object.keys(item).some(key => !['name', 'url', 'note'].includes(key)))) errors.push(`${source.name}: invalid usedIn`);
     if (news && news.version !== source.selectedTag) errors.push(`${source.name}: news describes ${news.version}, not ${source.selectedTag}`);
     if (upgrade?.target.startsWith('#') && !headingIds(source).has(upgrade.target.slice(1))) errors.push(`${source.name}: missing upgrade section ${upgrade.target}`);
   }

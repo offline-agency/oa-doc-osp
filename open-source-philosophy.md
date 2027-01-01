@@ -40,6 +40,8 @@ Corrections to this documentation site are welcome through its [issue tracker](h
 
 Open source needs ongoing maintenance and prioritisation. A permissive license grants rights to use and modify the code; it does not include a support agreement. Where a repository commits to supported versions or to acknowledging security reports within a set time, that commitment is stated in its own policy; no general support agreement is published. If our packages are useful to you, you can support their maintenance through [GitHub Sponsors](https://github.com/sponsors/offline-agency).
 
+OFFLINE also develops its own products: [R3Ambiente](https://r3ambiente.it/en/?utm_source=docs&utm_medium=referral&utm_campaign=r3ambiente), environmental monitoring for major infrastructure, and [UrbanSpaces](https://urbanspaces.it/?utm_source=docs&utm_medium=referral&utm_campaign=urbanspaces) (in Italian), integrated land management for public administrations. They are not among the packages documented here.
+
 ## Choosing responsibly
 
 Our goal is to offer useful building blocks that teams can evaluate with confidence. Choose a package because it fits your requirements, after reading its documented limitations — not because of a promise that it is the right answer to every problem. A package is a component of your application, not a guarantee of compliance or suitability.
