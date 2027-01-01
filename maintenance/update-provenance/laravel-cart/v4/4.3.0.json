@@ -800,17 +800,17 @@
     {
       "path": "versioned/laravel-cart/v4/index.md",
       "route": "/laravel-cart/v4/",
-      "sha256": "a0356fc3fc962993626e09197986a579668e67af4c559e512c9a7d47f4d6409b"
+      "sha256": "a32426c338b0bb2c17449287f53d9e191ccd228afec2e6b0626d9a3b8f50fe53"
     },
     {
       "path": "versioned/laravel-cart/v4/agents.md",
       "route": "/laravel-cart/v4/agents/",
-      "sha256": "c26a77223b85ee0b2c1cd270729ac0b0404657a38257384f7c235c7397bb3502"
+      "sha256": "206ff812ddc284319b93dbda9e0bf18b2fb0b3311fb6d1d0f928b8ef3012d0b5"
     },
     {
       "path": "versioned/laravel-cart/v4/alternatives.md",
       "route": "/laravel-cart/v4/alternatives/",
-      "sha256": "ea454e0a3c5d653efe7f0d9aa52025356348827b621edeed26b944b6bc09f9d3"
+      "sha256": "39089e7d5bf57548070e9e4402a8c9bca8a1f05f110b93fb8fbbffc150f95269"
     },
     {
       "path": "versioned/laravel-cart/v4/api-and-mobile.md",
@@ -820,12 +820,12 @@
     {
       "path": "versioned/laravel-cart/v4/authentication.md",
       "route": "/laravel-cart/v4/authentication/",
-      "sha256": "0e1055ffdcd25a82517094ebc240ea881ee9b00baf0f3b37b94231c11770e4fa"
+      "sha256": "21f29b970b9682f59f6ee86e5209f9661fdb41395fa1d4867ab5aa247277647f"
     },
     {
       "path": "versioned/laravel-cart/v4/capabilities.md",
       "route": "/laravel-cart/v4/capabilities/",
-      "sha256": "30031ccd3c5e71787c06997581993499e273f963a576a68ce653aa68ace12c1e"
+      "sha256": "e5de5627b1baf4f2ecf2d7cef0929521ddea46cf9cdd9c2240c9aea8daf42270"
     },
     {
       "path": "versioned/laravel-cart/v4/choosing.md",
@@ -835,17 +835,17 @@
     {
       "path": "versioned/laravel-cart/v4/configuration.md",
       "route": "/laravel-cart/v4/configuration/",
-      "sha256": "2aa5d0c9d160925ae0b1cf9e7cd744cd58850df21b899da466abe1050f1e9822"
+      "sha256": "df0989571a8feb8a70b443d5c5d0dad777f533981b6d4a966cc81359361c29cd"
     },
     {
       "path": "versioned/laravel-cart/v4/coupons.md",
       "route": "/laravel-cart/v4/coupons/",
-      "sha256": "6eecc24bdbc0f1af6427084b979eeb4d2008d5106ae56358ee10d43179ea5f77"
+      "sha256": "3a919a9233609499359b12a676d95fc452a981efe5cd52eb6ae6ab810e9c7613"
     },
     {
       "path": "versioned/laravel-cart/v4/installation.md",
       "route": "/laravel-cart/v4/installation/",
-      "sha256": "951ce880c7a2b0bdd38f9ff67cb0e89b75b9b340a35a120d0553bdbd00b6b9ee"
+      "sha256": "a980f37d1c6a481bac7946be722edd2c99232ce170c3d16939a0472d7966980e"
     },
     {
       "path": "versioned/laravel-cart/v4/integrations.md",
@@ -855,22 +855,22 @@
     {
       "path": "versioned/laravel-cart/v4/money-and-tax.md",
       "route": "/laravel-cart/v4/money-and-tax/",
-      "sha256": "4fbd8224f9ef4999d7e41b40bea78845d9517d8a98f09e0eb9737e7269a0ed74"
+      "sha256": "dc866cf11bcf421a4811d194b62c17bf29c7b0d9aab446d5ad89a719ac9f79ff"
     },
     {
       "path": "versioned/laravel-cart/v4/performance.md",
       "route": "/laravel-cart/v4/performance/",
-      "sha256": "19d093ba0869ea8378c99c9ef61cf13bead2ff6ef829811046252ccc4cc099a9"
+      "sha256": "a3ba4de7c85d54462401ca76f1f9a8dd1adcb065cbdcb649ea2ab66552ff8f74"
     },
     {
       "path": "versioned/laravel-cart/v4/post-discount-tax.md",
       "route": "/laravel-cart/v4/post-discount-tax/",
-      "sha256": "3e4043932c7135fef5c0feb274cfced087ba263b827d8e35078d4abd4814bd5b"
+      "sha256": "88ca7541ade9dec11330b4c2fecd4c3bd73fb0975b7ab5e1fd85a94e7e7d99e4"
     },
     {
       "path": "versioned/laravel-cart/v4/product-identity.md",
       "route": "/laravel-cart/v4/product-identity/",
-      "sha256": "1b573607291e53ea1edddf6fbcb0eb88247da9d9e30be7a4b8edf6b30e021d9a"
+      "sha256": "1573a8d2736ddd28d89a5ed46e578838127cd3864291b9527011be853e2c3ce4"
     },
     {
       "path": "versioned/laravel-cart/v4/redis-sessions.md",
@@ -880,32 +880,32 @@
     {
       "path": "versioned/laravel-cart/v4/reference.md",
       "route": "/laravel-cart/v4/reference/",
-      "sha256": "d894f20e78c07163ac789f0576327f41c66e22106a627a53bfab5c700475f7c1"
+      "sha256": "adc4add85d6c2840dc81bbfa61b7171087fa75895817899f26fafaa38f2bd167"
     },
     {
       "path": "versioned/laravel-cart/v4/storage.md",
       "route": "/laravel-cart/v4/storage/",
-      "sha256": "42a46e0feed96a304c88671c8622891b114788df204e24e25cb327ee6997a239"
+      "sha256": "88a583cb205991be6a03104ca43e13fdff68f7440daec90320350b5e01f93cae"
     },
     {
       "path": "versioned/laravel-cart/v4/testing.md",
       "route": "/laravel-cart/v4/testing/",
-      "sha256": "4a229bdd5f17d95cdff0eb6aa2fd41aaeb5f76b52f19b3cae96d9585b44a2f26"
+      "sha256": "1ee6d6a13cc60a3b505372d29c06656d1a143d2eae4631798e39a7459e68cb70"
     },
     {
       "path": "versioned/laravel-cart/v4/troubleshooting.md",
       "route": "/laravel-cart/v4/troubleshooting/",
-      "sha256": "0cb85cd574c365d825c444f09355633fadf2ebce6540ce10c2f08013a5d4ecea"
+      "sha256": "48ab0a2a1835b05a653da93ab753c0fe44291364db40bcfc42087c287776b6ac"
     },
     {
       "path": "versioned/laravel-cart/v4/upgrading.md",
       "route": "/laravel-cart/v4/upgrading/",
-      "sha256": "9e2611c410bfd0bfb15ee6fcac71d1b960ef30fc4c85483ab11782be60e4faf8"
+      "sha256": "f08bc0091c24bf23b78c71268406b4d925d232cca2e45cdb76dbaf7dbf15ef66"
     },
     {
       "path": "versioned/laravel-cart/v4/usage.md",
       "route": "/laravel-cart/v4/usage/",
-      "sha256": "2aed5c65307ccda0d193a71836e62b0f3bf1958a85d625477cb1fa0a5c55fa8a"
+      "sha256": "27d2ba67de30f1352caab6e165fd617cdef8ae3c853ef7bef18230493ba176d5"
     },
     {
       "path": "versioned/laravel-cart/v4/variants-and-wishlist.md",

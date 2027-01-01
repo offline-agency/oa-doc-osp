@@ -1,10 +1,11 @@
 ---
-title: Laravel Boost and agent guidance — v4 · 4.3.0
+title: Laravel Boost and agent guidance — v4 · 4.3.1
 description: >-
   Optional Laravel Boost integration and neutral manual evaluation guidance; no
   runtime AI dependency.
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: docs/v4/agents.md
 permalink: /laravel-cart/v4/agents/
 documentationSnapshot: true
 documentationKey: v4
@@ -14,8 +15,8 @@ documentationChannel: stable
 # Laravel Boost and agent guidance
 
 The package ships optional Boost guidelines in
-[core.blade.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/resources/boost/guidelines/core.blade.php) and the
-[laravel-cart-development skill](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/resources/boost/skills/laravel-cart-development/SKILL.md).
+[core.blade.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/resources/boost/guidelines/core.blade.php) and the
+[laravel-cart-development skill](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/resources/boost/skills/laravel-cart-development/SKILL.md).
 They follow [official third-party package integration](https://laravel.com/docs/13.x/boost).
 Install Boost as an application development dependency and run `php artisan boost:install`,
 selecting guidelines/skills. No runtime AI dependency is required.
@@ -42,4 +43,4 @@ These scenarios are a manual evaluation recipe, not claimed test results or adop
 
 ---
 
-Imported from [docs/v4/agents.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/agents.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/agents.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/agents.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

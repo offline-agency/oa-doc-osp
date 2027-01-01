@@ -57,7 +57,7 @@ The registry `package-sources.json` drives homepage cards/categories, navigation
 
 | Project | Documentation key | Exact source | Policy |
 | --- | --- | --- | --- |
-| Laravel Cart | `v4` | `4.1.0` | Current stable; since4.1 guarantees explicit |
+| Laravel Cart | `v4` | `4.3.1` | Current stable; since4.1 guarantees explicit |
 | SPID Laravel Trentino | `v2` | `v2.3.0` | Latest verified stable release in major 2 |
 | Filament SPID | `v1`, `v0.1` | `1.0.0`, `0.1.8` | v1 current; v0.1 frozen reference for existing installs (unsupported, not installable: its fork branch is gone). `trust.releases` overrides facts missing at 0.1.8 |
 | Laravel Email Chef | `v2`, `v1` | `2.0.0`, `1.0.5` | v2 current; v1 frozen superseded reference (Illuminate 9 or older) |
@@ -86,7 +86,7 @@ npm run docs:update -- --package spid-laravel-trentino --reference /path/to/read
 npm run docs:verify
 ```
 
-`--apply` checks the exact tag's peeled commit, never substitutes HEAD, hashes recorded inputs and saves a deterministic report under `update-provenance/`. Builds and `docs:update --check` use committed snapshots only; they never fetch moving branches, install upstream dependencies or select “latest”. Cart's adapter imports all14 docs/v4 guides and the marked executable example from the published4.1 tag, plus five explicit site recipes; it corrects two verified upstream wording defects. Braintree's adapter imports its complete upstream guides and an export index. Both retain pinned raw inputs for offline drift checks. Site-specific corrections are explicit transforms/integration notes.
+`--apply` checks the exact tag's peeled commit, never substitutes HEAD, hashes recorded inputs and saves a deterministic report under `update-provenance/`. Builds and `docs:update --check` use committed snapshots only; they never fetch moving branches, install upstream dependencies or select “latest”. Cart uses the common importer described below. Braintree's adapter imports its complete upstream guides and an export index. Each importer retains pinned raw inputs for offline drift checks. Site-specific corrections are explicit transforms/integration notes.
 
 For a **minor/patch release**, verify publication, update that project's selected tag/SHA, distribution evidence, verification date, root frontmatter and source-based guidance; then run the command above. It refreshes the same compatibility tree and records previous pins. A same-version tag cannot silently move to another SHA. Existing historical major trees stay frozen.
 
@@ -111,7 +111,7 @@ It never commits, pushes or publishes: review the diff, including the sentences 
 - **Guide kept in the package:** set `documentation.importer` to `scripts/import-docs.mjs` and `documentation.docs.path` to its folder, such as `docs/v{major}`. `exclude`, `sitePages` and `additions` are optional and described at the top of `import-docs.mjs`. Imported pages carry `importedFrom`, so "Edit on GitHub" opens the file in the package and the page says "Imported from vX".
 - **New major:** it opens a new line and keeps the previous one online.
 
-Laravel Cart still uses its own importer, so the command refuses it for now. Legacy packages, `odps-validator`, `vue3-burger-menu`, `pgr_dmmsy` and `braintree-vue3` are updated by hand.
+Laravel Cart is the first package set up this way: `cart-adapters/` holds its whole site pages and `cart-additions/` the sections appended to imported pages. Legacy packages, `odps-validator`, `vue3-burger-menu`, `pgr_dmmsy` and `braintree-vue3` are updated by hand.
 
 The low-level `docs:version -- --package NAME --refresh` remains available for site-authored corrections and existing exact-tag guides; `node scripts/catalog.mjs` regenerates only homepage cards/categories while preserving other home fields and prose. `docs:check` rejects stale catalog/import/snapshot content. Historical corrections must use their own source version.
 

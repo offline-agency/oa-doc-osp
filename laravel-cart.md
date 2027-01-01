@@ -1,46 +1,47 @@
 ---
 title: "Laravel Cart v4"
 description: "Laravel 12/13 shopping cart for PHP 8.4 to 8.6: installation, VAT, coupons, persistent carts and released 4.x guarantees."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/index.md"
 permalink: /laravel-cart/
 ---
 
 # Laravel Cart v4
-
-> **Release 4.3.0.** This guide describes the selected `4.3.0` release, pinned below. **Since 4.1.0:** built-in atomic live mutations, repricing that preserves and reapplies item coupons, and opt-in live guest-cart transfer. **Since 4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/post-discount-tax/) post-discount allocation per row and VAT rate, and executable adoption recipes. **Since 4.2.1:** product lookups match the [exact string ID](/laravel-cart/product-identity/), so `042` no longer finds product 42. **Since 4.3.0:** PHP 8.6 support, tested with Laravel 13 only. These guarantees must not be assumed for the earlier 4.0.3 release. See the [capability map](/laravel-cart/capabilities/), [storage](/laravel-cart/storage/), [money and tax](/laravel-cart/money-and-tax/) and [authentication](/laravel-cart/authentication/). Public amounts remain floats; legacy VAT methods still precede cart coupons, and the allocation is not fiscal certification.
 
 A Laravel shopping cart with VAT, item/cart coupons, session or database persistence,
 resources and testing helpers. It fits applications that own their catalog and checkout.
 Choose a full commerce framework when you also need inventory, orders, payments,
 shipping or a redemption ledger. No production adoption or comparative performance is claimed.
 
-- [Capabilities and release availability](/laravel-cart/capabilities/), [adoption recipes](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/index.md)
+- [Capabilities and release availability](/laravel-cart/capabilities/), [adoption recipes](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/recipes/index.md)
 - [Post-discount tax allocation](/laravel-cart/post-discount-tax/)
 - [Installation](/laravel-cart/installation/) and [configuration](/laravel-cart/configuration/)
 - [Usage and executable example](/laravel-cart/usage/), [full API reference](/laravel-cart/reference/)
-- [Product identity](/laravel-cart/product-identity/), [server coupon/checkout policy](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/coupons-checkout.md)
+- [Product identity](/laravel-cart/product-identity/), [server coupon/checkout policy](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/recipes/coupons-checkout.md)
 - [Money and tax](/laravel-cart/money-and-tax/), [coupons](/laravel-cart/coupons/)
 - [Storage and atomic mutations](/laravel-cart/storage/), [authentication](/laravel-cart/authentication/)
 - [Testing](/laravel-cart/testing/), [upgrading](/laravel-cart/upgrading/), [troubleshooting](/laravel-cart/troubleshooting/)
-- [Read-path measurements](/laravel-cart/performance/), [Redis design proposal](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/proposals/redis-cart-storage.md), [Money design proposal](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/proposals/exact-money.md)
+- [Read-path measurements](/laravel-cart/performance/), [Redis design proposal](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/proposals/redis-cart-storage.md), [Money design proposal](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/proposals/exact-money.md)
 - [Agent integration](/laravel-cart/agents/), [dated alternatives](/laravel-cart/alternatives/)
 
-PHP 8.6 support ships in 4.3.0; 4.0.0 to 4.2.1 support PHP 8.4 and 8.5.
-See the capability map for per-feature availability.
+## What changed across 4.x
 
+- **4.3.0:** PHP 8.6 support, tested with Laravel 13 only; 4.0.0 to 4.2.1 support PHP 8.4 and 8.5.
+- **4.2.1:** product lookups match the [exact string ID](/laravel-cart/product-identity/), so `042` no longer finds product 42.
+- **4.2.0:** read-only [payableTaxBreakdown()](/laravel-cart/post-discount-tax/) allocates cart-coupon discounts per row and VAT rate.
+- **4.1.0:** [atomic live mutations](/laravel-cart/storage/), repricing that keeps and reapplies item coupons, and opt-in [guest cart transfer](/laravel-cart/authentication/).
 
-- [Historical site documentation](/laravel-cart/legacy/)
-- [Archived 4.0.3 release documentation](/laravel-cart/4.0.3/)
-- [Site URL migration map](/laravel-cart/url-migration/)
-
+Do not assume these guarantees on earlier releases; see the [capability map](/laravel-cart/capabilities/).
+Public amounts remain floats, legacy VAT methods are still calculated before cart coupons,
+and the tax allocation is not a fiscal certification.
 
 ## Install and try it
 
 Requires PHP `~8.4.0 || ~8.5.0 || ~8.6.0`, BCMath and Illuminate `^12.69.2 || ^13.32`.
 
 ```sh
-composer require offline-agency/laravel-cart:4.3.0
+composer require offline-agency/laravel-cart:4.3.1
 ```
 
 In a configured Laravel application, use an isolated demo instance with synthetic trusted catalog values. The snippet below is extracted from the released executable example; its two-driver test verifies the expected total.
@@ -58,7 +59,7 @@ $cart->addCoupon(new CartCoupon(hash: 'welcome', code: 'WELCOME', type: 'fixed',
 $payable = $cart->total(); // 45.36; item tax breakdown is before this cart coupon.
 ```
 
-[Executable example](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/examples/quick-start.php) · [Session and database assertions](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/DocumentationExamplesTest.php)
+[Executable example](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/examples/quick-start.php) · [Session and database assertions](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Feature/DocumentationExamplesTest.php)
 
 ## Choose a practical guide
 
@@ -68,6 +69,12 @@ $payable = $cart->total(); // 45.36; item tax breakdown is before this cart coup
 - [Authenticated API and mobile carts](/laravel-cart/api-and-mobile/)
 - [Redis-backed Laravel sessions versus a cart driver](/laravel-cart/redis-sessions/)
 
+## Earlier documentation
+
+- [Historical site documentation](/laravel-cart/legacy/)
+- [Archived 4.0.3 release documentation](/laravel-cart/4.0.3/)
+- [Site URL migration map](/laravel-cart/url-migration/)
+
 ---
 
-Imported from [docs/v4/index.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/index.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/index.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/index.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

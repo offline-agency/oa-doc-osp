@@ -1,10 +1,11 @@
 ---
-title: Reproducible read-path measurements — v4 · 4.3.0
+title: Reproducible read-path measurements — v4 · 4.3.1
 description: >-
   Reproducible read-path measurements for Laravel Cart, with the fixture, the
   recorded environment and their limits.
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: docs/v4/performance.md
 permalink: /laravel-cart/v4/performance/
 documentationSnapshot: true
 documentationKey: v4
@@ -25,7 +26,7 @@ composer bench -- --rows=100 --coupons=5 --iterations=10 --samples=3
 composer bench:smoke
 ```
 
-[cart-read.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/benchmarks/cart-read.php) seeds outside measurement: 100 distinct
+[cart-read.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/benchmarks/cart-read.php) seeds outside measurement: 100 distinct
 SKU rows, quantities cycling 1/2/3, net 10 / VAT 2.20, and five sequential 1% cart
 coupons by default. The fixture is directly seeded into SessionStorage to isolate
 reads; it does not measure public mutation throughput. The engine is Laravel's array
@@ -37,7 +38,7 @@ and timed iterations. This is object-cold/in-process-warm, not an OS/database co
 start. Bootstrap/seed time is separate. Environment, PHP/Laravel version, architecture,
 OPcache CLI setting and process peak memory are recorded in the JSON.
 
-[Raw local measurements](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/benchmarks/results/2026-10-16-php85-array-session.json)
+[Raw local measurements](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/benchmarks/results/2026-10-16-php85-array-session.json)
 were recorded on PHP 8.5.10/Laravel 13.36.0, Darwin arm64, OPcache CLI disabled.
 Repeat on your own environment; these observations are not production latency,
 throughput guarantees or proof of superiority. No competing package was installed.
@@ -50,4 +51,4 @@ evidence, not a performance comparison.
 
 ---
 
-Imported from [docs/v4/performance.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/performance.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/performance.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/performance.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

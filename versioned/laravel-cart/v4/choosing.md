@@ -1,8 +1,8 @@
 ---
-title: Choosing Laravel Cart — v4 · 4.3.0
-description: 'Fit, limits and dated alternatives for Laravel Cart 4.3.0.'
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+title: Choosing Laravel Cart — v4 · 4.3.1
+description: 'Fit, limits and dated alternatives for Laravel Cart 4.3.1.'
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
 permalink: /laravel-cart/v4/choosing/
 documentationSnapshot: true
 documentationKey: v4
@@ -16,7 +16,7 @@ Laravel Cart fits Laravel applications that need cart rows, variants, VAT amount
 Start with PHP `~8.4.0 || ~8.5.0 || ~8.6.0`, BCMath and Illuminate `^12.69.2 || ^13.32`:
 
 ```sh
-composer require offline-agency/laravel-cart:4.3.0
+composer require offline-agency/laravel-cart:4.3.1
 ```
 
 See [installation](/laravel-cart/v4/installation/) for publishing configuration and the migrations appropriate to your chosen storage. Default session storage needs no package tables.
@@ -46,11 +46,11 @@ These are declared capabilities and release metadata from primary package listin
 
 | Package | Evidence to evaluate |
 | --- | --- |
-| `offline-agency/laravel-cart` 4.3.0 | The source pinned here: VAT amounts, once-per-row coupons, cart coupons, session/database live carts and explicit snapshots. PHP 8.4 to 8.6, with 8.6 tested on Laravel 13 only; Laravel 12/13 at the floors above. |
+| `offline-agency/laravel-cart` 4.3.1 | The source pinned here: VAT amounts, once-per-row coupons, cart coupons, session/database live carts and explicit snapshots. PHP 8.4 to 8.6, with 8.6 tested on Laravel 13 only; Laravel 12/13 at the floors above. |
 | `wearepixel/laravel-cart` 3.0.0 | Its listing declares PHP `>=8.3` and Illuminate 11/12/13. Evaluate its documented conditions and storage model against your requirements. [Primary listing](https://packagist.org/packages/wearepixel/laravel-cart). |
 | `hardevine/shoppingcart` 3.4 | Its listing declares Illuminate support through 12 and documents item options, tax rates and explicit database persistence. [Primary listing](https://packagist.org/packages/hardevine/shoppingcart). |
 | `darryldecode/cart` 4.2.6 | Its listing declares PHP `>=7.3` and Illuminate support through 12; documentation covers conditions and session binding. [Primary listing](https://packagist.org/packages/darryldecode/cart). |
 
 The alternatives were not installed or integration-tested for this guide. If you need an order/inventory/payment platform, evaluate a commerce framework or dedicated services as a separate decision.
 
-Source: [4.3.0 installation contract](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/installation.md), [money/tax contract](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/money-and-tax.md), [mutation regressions](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Regression/MutationCorrectnessTest.php).
+Source: [4.3.1 installation contract](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/installation.md), [money/tax contract](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/money-and-tax.md), [mutation regressions](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Regression/MutationCorrectnessTest.php).

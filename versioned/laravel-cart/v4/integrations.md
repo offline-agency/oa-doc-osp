@@ -1,10 +1,10 @@
 ---
-title: Livewire and Inertia recipes — v4 · 4.3.0
+title: Livewire and Inertia recipes — v4 · 4.3.1
 description: >-
   Minimal server actions and Vue UI scaffolding using the released Laravel Cart
-  4.3.0 API.
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+  4.3.1 API.
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
 permalink: /laravel-cart/v4/integrations/
 documentationSnapshot: true
 documentationKey: v4
@@ -13,12 +13,12 @@ documentationChannel: stable
 
 # Livewire and Inertia recipes
 
-These are application scaffolding and UI fragments. They use the released 4.3.0 API; they are not installed endpoints or framework integrations tested in Livewire/Inertia. The release also ships upstream [Livewire](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/livewire.md) and [Inertia/Vue](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/recipes/inertia-vue.md) recipes whose shared service is tested; their UI and controller fragments are illustrative too. Use them inside an application that already has the chosen frontend stack configured. The package requires neither stack.
+These are application scaffolding and UI fragments. They use the released 4.3.1 API; they are not installed endpoints or framework integrations tested in Livewire/Inertia. The release also ships upstream [Livewire](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/recipes/livewire.md) and [Inertia/Vue](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/recipes/inertia-vue.md) recipes whose shared service is tested; their UI and controller fragments are illustrative too. Use them inside an application that already has the chosen frontend stack configured. The package requires neither stack.
 
 Requires PHP 8.4, 8.5 or 8.6 (8.6 with Laravel 13), BCMath and supported Laravel 12/13 dependencies:
 
 ```sh
-composer require offline-agency/laravel-cart:4.3.0
+composer require offline-agency/laravel-cart:4.3.1
 ```
 
 See [installation](/laravel-cart/v4/installation/) for exact dependency floors and optional migrations. Default session carts need no package tables.
@@ -205,4 +205,4 @@ The POST redirects to GET `/cart`; Inertia receives newly calculated server prop
 
 For JSON responses and token guards use [API/mobile resources](/laravel-cart/v4/api-and-mobile/). For database login transitions use the opt-in [guest-transfer middleware](/laravel-cart/v4/authentication/), introduced in 4.1.0; saved `store()`/`restore()` snapshots are separate.
 
-Source: [canonical executable 4.3.0 example](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/examples/quick-start.php), [its two-driver tests](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/tests/Feature/DocumentationExamplesTest.php), [Cart API](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/src/Cart.php). The frontend scaffolding above is site-specific and has not been tested in Livewire or Inertia.
+Source: [canonical executable 4.3.1 example](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/examples/quick-start.php), [its two-driver tests](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/tests/Feature/DocumentationExamplesTest.php), [Cart API](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/src/Cart.php). The frontend scaffolding above is site-specific and has not been tested in Livewire or Inertia.

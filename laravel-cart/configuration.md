@@ -1,14 +1,15 @@
 ---
 title: "Configuration"
 description: "Laravel Cart configuration for drivers, owners, TTL, rounding, limits, events and guest transfer."
-packageVersion: "4.3.0"
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: "4.3.1"
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: "docs/v4/configuration.md"
 permalink: /laravel-cart/configuration/
 ---
 
 # Configuration
 
-The canonical defaults are [config/cart.php](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/config/cart.php). Configure the
+The canonical defaults are [config/cart.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/config/cart.php). Configure the
 storage driver, connection, `carts_table`, `cart_items_table`, snapshot `table`,
 user foreign key column/type, TTL in minutes, format decimals/rounding, tax defaults,
 limits and optional guest transfer. Use distinct instances for distinct carts;
@@ -19,10 +20,9 @@ exclusive input is net. Explicit VAT bypasses these defaults. Updates with `pric
 always mean net. See [money](/laravel-cart/money-and-tax/). `min_total` is a checkout predicate
 (`meetsMinimum()`); maximum limits reject mutations.
 
-
 ## Released configuration defaults
 
-This block is imported from the same release as this guide. Publish the config before changing application settings; configure owner schema before running its migrations. The [full API reference](/laravel-cart/reference/#configuration-reference) describes the related operations.
+These are the defaults of [config/cart.php](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/config/cart.php) in the documented release. Publish the config before changing application settings; configure owner schema before running its migrations. The [full API reference](/laravel-cart/reference/#configuration-reference) describes the related operations.
 
 ```php
 <?php
@@ -213,4 +213,4 @@ return [
 
 ---
 
-Imported from [docs/v4/configuration.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/configuration.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/configuration.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/configuration.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).

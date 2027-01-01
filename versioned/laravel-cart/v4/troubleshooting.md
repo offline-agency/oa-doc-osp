@@ -1,10 +1,11 @@
 ---
-title: Troubleshooting — v4 · 4.3.0
+title: Troubleshooting — v4 · 4.3.1
 description: >-
   Diagnose invalid prices, cart limits, contention, failed transfer, missing
   rows and VAT discrepancies.
-packageVersion: 4.3.0
-sourceCommit: 46d204f2d5a8fb912ec613f30c11eebaa63aa525
+packageVersion: 4.3.1
+sourceCommit: 2b24c5737229fc96824e1341540fe2f6d1ba34ef
+importedFrom: docs/v4/troubleshooting.md
 permalink: /laravel-cart/v4/troubleshooting/
 documentationSnapshot: true
 documentationKey: v4
@@ -37,4 +38,4 @@ vatBreakdown() as an equivalent final payable-tax fallback.
 
 ---
 
-Imported from [docs/v4/troubleshooting.md](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/docs/v4/troubleshooting.md) at `46d204f2d5a8fb912ec613f30c11eebaa63aa525` (release `4.3.0`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/46d204f2d5a8fb912ec613f30c11eebaa63aa525/LICENSE) retained in the frozen import.
+Imported from [docs/v4/troubleshooting.md](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/docs/v4/troubleshooting.md) at `2b24c5737229fc96824e1341540fe2f6d1ba34ef` (release `4.3.1`). Upstream [MIT license](https://github.com/offline-agency/laravel-cart/blob/2b24c5737229fc96824e1341540fe2f6d1ba34ef/LICENSE).
