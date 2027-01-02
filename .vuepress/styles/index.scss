@@ -58,7 +58,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: var(--oa-ink); font-size: 16px; appearance: none; &::-webkit-search-cancel-button { display: none; } &::placeholder { color: var(--oa-muted); opacity: 1; } }
 }
 .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; }
-.tag {
+// Prism marks HTML tags with "token tag".
+.tag:where(:not(.token)) {
   padding: 4px 8px; border-radius: 3px; background: #e9edf0; color: var(--oa-ink); font-size: 15px; line-height: 1.2;
   &.plain { background: #fff; }
   &.maintained { background: var(--oa-selected); color: var(--oa-brand-dark); }
@@ -227,6 +228,8 @@ html.oa-js .sub-headings:not(.open) { display: none; }
   tr:last-child td { border-bottom: 0; }
   @media (min-width: 720px) { table.stacked { display: table; } }
   blockquote { margin: 18px 0; padding: 4px 18px; border-left: 3px solid var(--oa-input-line); color: var(--oa-text); }
+  // Code blocks without a language have no wrapper.
+  :not([class*='language-']) > pre { margin: 0 0 20px; padding: 16px 18px; overflow-x: auto; border-radius: 6px; background: var(--oa-code); color: #eef2f5; font: 15px/1.65 var(--code-font-family); code { padding: 0; background: none; color: inherit; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; } }
   div[class*='language-'] {
     margin: 0 0 20px; overflow: hidden;
     // !important: the registered copy plugin hides this label on hover.
