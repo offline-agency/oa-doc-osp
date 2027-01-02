@@ -64,8 +64,8 @@
     },
     "/braintree-vue3/": {
       "file": "braintree-vue3.md",
-      "sha256": "543cbe35a2f116a71dfd155a32c9e963f632f540f164cde8f62c4cd8fe68d727",
-      "changedOn": "2026-10-16"
+      "sha256": "106345c4b0d7fcc96af766b077eb9086713eec2519e8f83fce0566331543d61a",
+      "changedOn": "2027-01-02"
     },
     "/vue3-burger-menu/": {
       "file": "vue3-burger-menu.md",
@@ -229,53 +229,53 @@
     },
     "/braintree-vue3/next/": {
       "file": "versioned/braintree-vue3/next/index.md",
-      "sha256": "6461ec8be09045635dbd63358224ed7dcbec09b41e8f7029685af145ca43808f",
-      "changedOn": "2026-10-16"
+      "sha256": "9e401945aa9570703af578768516a76fa5ceeef59fb575c2cc2d767c91c1b827",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/api/": {
       "file": "versioned/braintree-vue3/next/api.md",
-      "sha256": "453e57e3ff2b1308c82e330469fd332c9f8cc4b857a7120dc6ea0ae87702d9e3",
-      "changedOn": "2026-10-16"
+      "sha256": "5912dea57c24871dcccbfa57399e3f20171e4e756ab024242b0f8de9f7440592",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/data-collector/": {
       "file": "versioned/braintree-vue3/next/data-collector.md",
-      "sha256": "7cf540cced2f24cb9d9e02f470b2effc5b1a3fe9bf7317488a5a6edaf18ed7cf",
-      "changedOn": "2026-10-16"
+      "sha256": "defd4e09a5731bc9640cacc5705cee6e17d2d2131372fa95cee7f8bb663ffb0a",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/getting-started/": {
       "file": "versioned/braintree-vue3/next/getting-started.md",
-      "sha256": "fbfe5c10eee7cecb0a2089d53063f528d56015dccb0d798c1b98b1fa8226aef0",
-      "changedOn": "2026-10-16"
+      "sha256": "c4614ad9a1be77b65204879e56e34ddd9f64c047ce048be899818abb6c04f4f7",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/hosted-fields/": {
       "file": "versioned/braintree-vue3/next/hosted-fields.md",
-      "sha256": "1d05fa87c433a2745821c1c24e38baad70f3d4396739b8b8669fb43644c662a8",
-      "changedOn": "2026-10-16"
+      "sha256": "a87381741e3703fcefa9fb9ecdb1b240db8498cf81c326f18b0c3efbd7d91f31",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/installation/": {
       "file": "versioned/braintree-vue3/next/installation.md",
-      "sha256": "e62091c2a556398d15f74eed7631ee11d50513c04d343d0100d07c00a39a2002",
-      "changedOn": "2026-10-16"
+      "sha256": "b8459833ce874d43cb122082538a06ffe77338b5f425cf53d580deab6e18c43e",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/integration/": {
       "file": "versioned/braintree-vue3/next/integration.md",
-      "sha256": "df4ab0a434191ffb5f92ca9dd757b0693e0b612e406235ac340925d5de32841e",
-      "changedOn": "2026-10-16"
+      "sha256": "51c0ff768aebdef4352f40d8ce17716217de0eadac03804167efef94df92c87f",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/paypal/": {
       "file": "versioned/braintree-vue3/next/paypal.md",
-      "sha256": "f5d83c3189c723417841d004fe5f3d967ef969796a08ede05bf917fda7c4b3e0",
-      "changedOn": "2026-10-16"
+      "sha256": "0d68f2a0d2f9e8f20019842bfc61ac53e14259df0c32d6c298589f2d02ed115a",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/three-d-secure/": {
       "file": "versioned/braintree-vue3/next/three-d-secure.md",
-      "sha256": "5a9223485bc3d7ecfba3e7243b3e78532de81def9cfd259b0deb8453ab303345",
-      "changedOn": "2026-10-16"
+      "sha256": "dee59fb8bec130e7ea9b918d7e1f05b9e4058edaa84e22d603db3b2c303be4d1",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/next/venmo/": {
       "file": "versioned/braintree-vue3/next/venmo.md",
-      "sha256": "e17df85b0f36f29265dc551fc19cab32f71b3ed2275353d3a8056476ba3515ab",
-      "changedOn": "2026-10-16"
+      "sha256": "af0c6c1458933874ba03ddbd93955b65a327040e0da5ca939b4afefe29263c61",
+      "changedOn": "2027-01-02"
     },
     "/laravel-cart/v4/": {
       "file": "versioned/laravel-cart/v4/index.md",
@@ -1244,48 +1244,48 @@
     },
     "/braintree-vue3/api/": {
       "file": "braintree-vue3/api.md",
-      "sha256": "f532e488bcad655287453c455e26948d5ceb00976b8612aaef5e0cd54cb6e1bb",
-      "changedOn": "2026-10-16"
+      "sha256": "3a25e8f113480038635f11e0c5febca7807777e85f1d816e382430a1f231dc99",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/data-collector/": {
       "file": "braintree-vue3/data-collector.md",
-      "sha256": "395992527af0fb8980a00b0f189dbe0996e20f3bcfca7137e7bcb38cea22ece2",
-      "changedOn": "2026-10-16"
+      "sha256": "1994e46b8946c4ad1323e5781bc062fa49d530242f26cf76c5e329cc3a7e3931",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/getting-started/": {
       "file": "braintree-vue3/getting-started.md",
-      "sha256": "a7d69faeaa59314fc3197ccc77b1b62f33985a1e47cf65bf7306f70ddbb05fe1",
-      "changedOn": "2026-10-16"
+      "sha256": "e36989117c4a881e141320fe6d5c60f62c3004df1e610c2c7195dcb4e41301a4",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/hosted-fields/": {
       "file": "braintree-vue3/hosted-fields.md",
-      "sha256": "1163b4faa92f6baec750a9554ec1b3f484a58735baf26c8091d0fc9349b055aa",
-      "changedOn": "2026-10-16"
+      "sha256": "c1d8ed834996c7626ff4840a64dcfa0d288b83eb0b01e073b4d748b63358912e",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/installation/": {
       "file": "braintree-vue3/installation.md",
-      "sha256": "8d259a2044df44dbec0dd86cddb1312dae7622195cd4f3a064ec447bf0534b57",
-      "changedOn": "2026-10-16"
+      "sha256": "5ff42c6854b127a906d2b706f5972df05b4162305f72a56c3e3dd13b6cc224f1",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/integration/": {
       "file": "braintree-vue3/integration.md",
-      "sha256": "a919e3ae943fdc83bbc462590724aa9017ceea14a1e154903ae4b14e5a28823d",
-      "changedOn": "2026-10-16"
+      "sha256": "c503cdeff491698a069ca80d08a464a2c116c101170c55a756b2f185f952c82a",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/paypal/": {
       "file": "braintree-vue3/paypal.md",
-      "sha256": "279374295b58cdd43214a403789a6f7e20153bbe919d950f692a5a9e5406c05b",
-      "changedOn": "2026-10-16"
+      "sha256": "ee5ae4e70d91b964b7a8758292a81a4e2bb4fef34a6f468a1c5157d69b30f891",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/three-d-secure/": {
       "file": "braintree-vue3/three-d-secure.md",
-      "sha256": "542ab5ae66e00d26a27416d09455c3e6847553be3893633dc53b5cb35c3a95c4",
-      "changedOn": "2026-10-16"
+      "sha256": "53f3bda2f644617a5a6720a310b0d852899a6098e11ca35eb0a163cfbfff7d97",
+      "changedOn": "2027-01-02"
     },
     "/braintree-vue3/venmo/": {
       "file": "braintree-vue3/venmo.md",
-      "sha256": "4a0b01bb928bb70c8ca0f1aba665a139e5a02f16b49b41754526184b1af5c9c0",
-      "changedOn": "2026-10-16"
+      "sha256": "492803bf107414a087d1ebbdcaa66018aa318dc59d29a8f429806ac64230880f",
+      "changedOn": "2027-01-02"
     },
     "/vue3-burger-menu/reference/": {
       "file": "vue3-burger-menu/reference.md",

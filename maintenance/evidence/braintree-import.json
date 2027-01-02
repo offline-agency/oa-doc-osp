@@ -171,53 +171,53 @@
     {
       "path": "braintree-vue3/data-collector.md",
       "sourcePath": "docs/guide/data-collector.md",
-      "sha256": "395992527af0fb8980a00b0f189dbe0996e20f3bcfca7137e7bcb38cea22ece2"
+      "sha256": "1994e46b8946c4ad1323e5781bc062fa49d530242f26cf76c5e329cc3a7e3931"
     },
     {
       "path": "braintree-vue3/getting-started.md",
       "sourcePath": "docs/guide/getting-started.md",
-      "sha256": "a7d69faeaa59314fc3197ccc77b1b62f33985a1e47cf65bf7306f70ddbb05fe1"
+      "sha256": "e36989117c4a881e141320fe6d5c60f62c3004df1e610c2c7195dcb4e41301a4"
     },
     {
       "path": "braintree-vue3/hosted-fields.md",
       "sourcePath": "docs/guide/hosted-fields.md",
-      "sha256": "1163b4faa92f6baec750a9554ec1b3f484a58735baf26c8091d0fc9349b055aa"
+      "sha256": "c1d8ed834996c7626ff4840a64dcfa0d288b83eb0b01e073b4d748b63358912e"
     },
     {
       "path": "braintree-vue3/installation.md",
       "sourcePath": "docs/guide/installation.md",
-      "sha256": "8d259a2044df44dbec0dd86cddb1312dae7622195cd4f3a064ec447bf0534b57"
+      "sha256": "5ff42c6854b127a906d2b706f5972df05b4162305f72a56c3e3dd13b6cc224f1"
     },
     {
       "path": "braintree-vue3/paypal.md",
       "sourcePath": "docs/guide/paypal.md",
-      "sha256": "279374295b58cdd43214a403789a6f7e20153bbe919d950f692a5a9e5406c05b"
+      "sha256": "ee5ae4e70d91b964b7a8758292a81a4e2bb4fef34a6f468a1c5157d69b30f891"
     },
     {
       "path": "braintree-vue3/three-d-secure.md",
       "sourcePath": "docs/guide/three-d-secure.md",
-      "sha256": "542ab5ae66e00d26a27416d09455c3e6847553be3893633dc53b5cb35c3a95c4"
+      "sha256": "53f3bda2f644617a5a6720a310b0d852899a6098e11ca35eb0a163cfbfff7d97"
     },
     {
       "path": "braintree-vue3/venmo.md",
       "sourcePath": "docs/guide/venmo.md",
-      "sha256": "4a0b01bb928bb70c8ca0f1aba665a139e5a02f16b49b41754526184b1af5c9c0"
+      "sha256": "492803bf107414a087d1ebbdcaa66018aa318dc59d29a8f429806ac64230880f"
     },
     {
       "path": "braintree-vue3/api.md",
       "sourcePath": "src/index.ts",
-      "sha256": "f532e488bcad655287453c455e26948d5ceb00976b8612aaef5e0cd54cb6e1bb"
+      "sha256": "3a25e8f113480038635f11e0c5febca7807777e85f1d816e382430a1f231dc99"
     },
     {
       "path": "braintree-vue3.md",
       "sourcePath": "docs/index.md",
-      "sha256": "543cbe35a2f116a71dfd155a32c9e963f632f540f164cde8f62c4cd8fe68d727"
+      "sha256": "106345c4b0d7fcc96af766b077eb9086713eec2519e8f83fce0566331543d61a"
     }
   ],
   "adapters": [
     {
       "path": "braintree-vue3/integration.md",
-      "sha256": "a919e3ae943fdc83bbc462590724aa9017ceea14a1e154903ae4b14e5a28823d"
+      "sha256": "c503cdeff491698a069ca80d08a464a2c116c101170c55a756b2f185f952c82a"
     }
   ],
   "api": {

@@ -44,4 +44,4 @@ Upstream configures TypeDoc with `typedoc-plugin-markdown` and `typedoc-vitepres
 
 ---
 
-Adapted from [offline-agency/braintree-vue3, src/index.ts](https://github.com/offline-agency/braintree-vue3/blob/ff99c39e9fd45e6fe43440f8c3b7bcda58e01775/src/index.ts) at `ff99c39e9fd45e6fe43440f8c3b7bcda58e01775`. The manifest declares MIT; this snapshot contains no standalone LICENSE file. Site adaptations are recorded in [integration notes](/braintree-vue3/next/integration/).
+Adapted from [offline-agency/braintree-vue3, src/index.ts](https://github.com/offline-agency/braintree-vue3/blob/ff99c39e9fd45e6fe43440f8c3b7bcda58e01775/src/index.ts) at `ff99c39e9fd45e6fe43440f8c3b7bcda58e01775`. Released under the [MIT license](https://github.com/offline-agency/braintree-vue3/blob/fa558812dd35a86b11fbdddcc4bad801841cb173/LICENSE), a file added after this snapshot. Site adaptations are recorded in [integration notes](/braintree-vue3/next/integration/).
