@@ -2734,7 +2734,11 @@
         "verifiedOn": "2026-10-16",
         "publisher": "OFFLINE Agency",
         "issues": "https://github.com/offline-agency/braintree-vue3/issues",
-        "license": null,
+        "license": {
+          "spdx": "MIT",
+          "path": "LICENSE",
+          "commit": "fa558812dd35a86b11fbdddcc4bad801841cb173"
+        },
         "changelog": "CHANGELOG.md",
         "contributing": null,
         "security": null,

@@ -67,7 +67,8 @@ export function projectFacts(route, context, releases, sources, history = {}) {
   // Older lines can lack files the current release has; per-version overrides keep links truthful.
   const trust = { ...source.trust, ...source.trust.releases?.[release.version] };
   const pinned = release.commit;
-  const file = path => path ? `${source.repository}/blob/${pinned}/${path}` : null;
+  const file = (path, commit = pinned) => path ? `${source.repository}/blob/${commit}/${path}` : null;
+  // license.commit: a license file added after the documented commit.
   return {
     purpose: trust.purpose || source.catalog?.details || null,
     publisher: { name: trust.publisher, url: 'https://github.com/offline-agency' },
@@ -76,7 +77,7 @@ export function projectFacts(route, context, releases, sources, history = {}) {
     commit: pinned,
     release: context.channel === 'next' ? null : release.version,
     releaseUrl: context.channel === 'next' ? null : `${source.repository}/releases/tag/${release.version}`,
-    license: trust.license ? { spdx: trust.license.spdx, url: file(trust.license.path) } : null,
+    license: trust.license ? { spdx: trust.license.spdx, url: file(trust.license.path, trust.license.commit) } : null,
     changelog: file(trust.changelog),
     contributing: file(trust.contributing),
     security: file(trust.security),

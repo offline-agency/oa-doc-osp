@@ -130,4 +130,4 @@ Run browser integrations on the client after mount, with application-specific lo
 
 The pinned repository has Vitest/jsdom tests with mocked SDK boundaries, plus typecheck/build/publint/attw scripts and CI workflow definitions. Their presence is not evidence of a passing remote run. This guide's local Node 24 fixture executed the actual client/hosted-fields source with synthetic Vue lifecycle and SDK boundaries: initialization, duplicate-call guard, reinitialization, initialization failure, not-ready failure and mock tokenization passed. It made no network request and exercised no payment provider. The full upstream suite and package build were not run. The separate TypeDoc/typecheck attempt is recorded in the import findings.
 
-The manifest declares MIT; this source snapshot contains no standalone `LICENSE` file. Check licensing material before redistribution.
+Braintree Vue 3 is released under the [MIT license](https://github.com/offline-agency/braintree-vue3/blob/fa558812dd35a86b11fbdddcc4bad801841cb173/LICENSE). The `LICENSE` file was added after the commit documented here, which declares MIT only in its manifest.
