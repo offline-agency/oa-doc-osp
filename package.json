@@ -17,7 +17,7 @@
     "url": "git+https://github.com/offline-agency/oa-doc-osp.git"
   },
   "author": "OFFLINE Agency",
-  "license": "ISC",
+  "license": "(MIT AND CC-BY-4.0)",
   "homepage": "https://docs.offlineagency.com/",
   "devDependencies": {
     "@fontsource-variable/roboto": "6.0.1",

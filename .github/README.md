@@ -55,6 +55,23 @@ npm run docs:preview
 
 To document a new release or add a package, follow the [maintenance guide](../maintenance/README.md).
 
+## License
+
+| What | License |
+| --- | --- |
+| Site code and scripts, and the code examples in the guides | [MIT](../LICENSE) |
+| Text of the guides and images made for them | [CC BY 4.0](../LICENSE-docs) |
+
+To reuse a guide, credit OFFLINE Agency, link to the page and to the license, and say if you changed the text.
+
+These licenses do not cover:
+
+- **Names, logos and trademarks** of OFFLINE Agency, its products and third parties.
+- **Material from package repositories**, such as README files and changelogs in `versioned/`, imported guides and their examples. It keeps the license of the package it comes from, when there is one.
+- **Third-party files** that carry their own license, such as `.vuepress/public/assets/vue3-burger-menu/v1/LICENSE.txt`.
+
+The packages are licensed separately: each guide shows the license of its package, or says when there is none.
+
 ## Need help with a project?
 
 We can help you integrate or extend these packages, or develop custom software around them. This is a professional service: [talk to us](https://offlineagency.it/en/contact/?utm_source=github&utm_medium=referral&utm_campaign=oa-doc-osp#write-message).
